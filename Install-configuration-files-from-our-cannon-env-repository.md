@@ -1,0 +1,1 @@
+We have created a repository of configuration files (`cannon-env`) that you can use to initialize and customize your Cannon login environment.  For installation instructions, please see our [`cannon-env` repository README file](https://github.com/Harvard-ACMG/cannon-env#readme).
