@@ -2,7 +2,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 
 ## Table of Contents
 
-  - [First-time setup for new Harvard-ACMG group members](first-time-setup.md)
+  - [First time setup instructions for new Harvard ACMG members](First time setup instructions for new Harvard ACMG members)
 
   - Getting started on the FASRC Cannon cluster
     - [Set up SSH keys for accessing Cannon and other remote machines](setting-up-ssh-keys.md)
