@@ -2,7 +2,7 @@
 
 SLURM requires accurate information about the resources your job will require so that it can effectively schedule jobs. Therefore, you will want to provide a best estimate for the amount of time and memory required for your simulation. Requesting too much will adversely affect your job's priority in the queue. On the other hand, insufficient time or memory will cause your job to crash abruptly.
 
-FASRC Research Computing recommends over-asking for your first job and then adjusting the time and memory requests for all subsequent jobs. The `sacct` command [described above](using-slurm-on-cannon-3.md#sacct) can provide you with that information (look for `Elapsed` and `MaxRSS` in the output). 
+FASRC Research Computing recommends over-asking for your first job and then adjusting the time and memory requests for all subsequent jobs. The `sacct` command [described in Part 3](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-3)#sacct) can provide you with that information (look for `Elapsed` and `MaxRSS` in the output). 
 
 To run GEOS-Chem in an interactive session or in the queue, all of the memory should be on the same node. That is why you need to use `-N 1` in the call to `srun` and in the `SBATCH` commands.
 
