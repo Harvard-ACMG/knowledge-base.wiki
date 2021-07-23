@@ -18,7 +18,7 @@ scontrol show partition shared
 
 and you'd see that the default time limit is 10 minutes and the maximum time limit is 7 days. In that case, you can cancel the job and resubmit using a smaller time limit.
 
-As described above, you could also [use the Slurm dry-run option](using-slurm-on-cannon-2.md#Check%20when%20your%20job%20will%20start) to ask SLURM when it thinks your job will begin executing, based on the current conditions.
+As described above, you could also [use the Slurm dry-run option](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)#Check%20when%20your%20job%20will%20start) to ask SLURM when it thinks your job will begin executing, based on the current conditions.
 
 ## Check your fairshare score
 
