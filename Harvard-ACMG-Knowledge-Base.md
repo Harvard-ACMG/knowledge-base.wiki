@@ -1,5 +1,3 @@
-# Harvard-ACMG Knowledge Base
-
 The Harvard-ACMG Knowledge Base contains information about getting started with local computational resources.  We hope that new Harvard-ACMG members will find this information useful.
 
 ## Table of Contents
