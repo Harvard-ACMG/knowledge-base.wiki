@@ -2,7 +2,7 @@ The Jacob Group has its own dedicated printer. It is located in the copier room 
 
 The printer information is:
 
-  - Name: `jacobsgroup-prn`
+  - Name: **jacobsgroup-prn**
   - Driver: **Xerox Phaser 6280DN**
 
 You also have the option of printing to the Pierce Hall printer `prc-1flr-clr2`. For a complete list of public printers available see <https://www.seas.harvard.edu/computing-office/printing/public-network-printers>.
