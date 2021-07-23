@@ -7,25 +7,23 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
   - Getting started on the FASRC Cannon cluster
     - [Set up SSH keys for accessing Cannon and other remote machines](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines)
     - [Install configuration files from our `cannon-env` repository](https://github.com/Harvard-ACMG/knowledge-base/wiki/Install-configuration-files-from-our-cannon-env-repository)
-    - [List of local resources on Cannon](local-resources-on-cannon.md)
-    - [Know how to prevent RSI injury](prevent-rsi-injury.md)
+    - [List of local resources on Cannon](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon)
+    - [Know how to prevent RSI injury](https://github.com/Harvard-ACMG/knowledge-base/wiki/Know-how-to-prevent-repetitive-strain-injury)
 
   - Using the Slurm scheduler to submit jobs on Cannon
-    - [Part 1: Partitions, Interactive jobs](using-slurm-on-cannon-1.md)
-    - [Part 2: Batch jobs](using-slurm-on-cannon-2.md)
-    - [Part 3: Check the status of jobs](using-slurm-on-cannon-3.md)
-    - [Part 4: Requesting time & memory, Fairshare](using-slurm-on-cannon-4.md)
+    - [Part 1: Partitions, Interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1))
+    - [Part 2: Batch jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2))
+    - [Part 3: Check the status of jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-3))
+    - [Part 4: Requesting time & memory, Fairshare](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(part-4))
      
   - Harvard-ACMG resources
-    - [Access local printers](access-local-printers.md)
-    - [Subscribe to email lists](email-lists.md)
-    - [Book the Jacob-group conference Room (P110E)](book-the-conference-room.md)
+    - [Access local printers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Accessing-local-printers)
+    - [Subscribe to email lists](https://github.com/Harvard-ACMG/knowledge-base/wiki/Subscribe-to-email-lists)
+    - [Book the Jacob-group conference Room (P110E)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Book-a-meeting-in-the-Jacob-group-conference-room-(Pierce-110E))
 
-  - [Whom may I contact for assistance?](getting-help.md)
+  - [Whom may I contact for assistance?](https://github.com/Harvard-ACMG/knowledge-base/wiki/Whom-can-I-contact-for-assistance%3F)
 
-  - Other resources
-    - [FASRC documentation page](https://docs.rc.fas.harvard.edu)
-    - [Cannon Cluster Quick Start Guide](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/)
+  - [Additional resources](https://github.com/Harvard-ACMG/knowledge-base/wiki/Additional-resources)
 
 ## Reporting incorrect or outdated content
 
