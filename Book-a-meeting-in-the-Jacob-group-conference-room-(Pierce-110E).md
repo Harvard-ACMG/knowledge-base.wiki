@@ -45,7 +45,7 @@ You can view events on the calendar in several ways.
 
 You can find a read-only link to the Jacob group conference room calendar on the front page of the Jacob group web site (<http://acmg.seas.harvard.edu>):
 
-![Calendar view](https://github.com/Harvard-ACMG/knowledge-base/blob/main/(images/calendar.png?raw=true)
+![Calendar view](https://github.com/Harvard-ACMG/knowledge-base/blob/main/images/calendar.png?raw=true)
 
 Clicking on the link will display all events in month view by default.
 
