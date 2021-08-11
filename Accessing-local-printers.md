@@ -5,6 +5,8 @@ The printer information is:
   - Name: **jacobsgroup-prn**
   - Driver: **Xerox Phaser 6280DN**
 
+The best way to access this printer is to manually install the printer driver on your PC or Mac.  Visit this website for driver downloads: <https://www.support.xerox.com/en-us/product/phaser-6280/downloads>
+
 You also have the option of printing to the Pierce Hall printer `prc-1flr-clr2`. For a complete list of public printers available see <https://www.seas.harvard.edu/computing-office/printing/public-network-printers>.
 
 To add SEAS printers to your PC or Mac, follow the directions on the SEAS Computing page: <http://www.seas.harvard.edu/computing-office/printing>.
