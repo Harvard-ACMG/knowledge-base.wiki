@@ -4,7 +4,9 @@ Recall that the **huce_intel** and **huce_cascade** partitions have no time or m
 
 Our rule of thumb is that if you need to use a large amount of computational resources to please alert the group by sending a quick message to the #fasrc-cluster channel of the Harvard-ACMG Slack Workspace.
 
-Some useful aliases for checking the available nodes and CPUs on the HUCE partitions can be found in [our sample .bashrc file](https://github.com/Harvard-ACMG/cannon-env/blob/main/root/.bashrc):
+Also note that the group is allocated 100 TB in `/n/holyscratch01/jacob_lab`, so please be mindful of the disk space you are using and remove or archive files as soon as possible. 
+
+Some useful aliases for checking the available nodes and CPUs on the HUCE partitions and disk space can be found in [our sample .bashrc file](https://github.com/Harvard-ACMG/cannon-env/blob/main/root/.bashrc):
 
 ```
 # List all jobs running by user (e.g. "sq -u $USER") or
