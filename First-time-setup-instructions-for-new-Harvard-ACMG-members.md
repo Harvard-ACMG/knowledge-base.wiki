@@ -1,8 +1,14 @@
 The main computer system that we utilize is **Cannon**, a 60K+ core computer cluster supported by the FAS Division of Science, Research Computing Group at Harvard University.
 
-This page describes how to get set up on Cannon.  Also please be sure to check out the FASRC documentation page (https://docs.rc.fas.harvard.edu), including the [Cannon Cluster Quick Start Guide](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/).  The FASRC documentation is comprehensive and updated frequently to keep pace with system upgrades.
+This page describes the steps that you need to do to get set up as a new user in the Harvard-ACMG group, and to use the Harvard Cannon cluster.  Please also check out the following resources:
+
+  - [Harvard University Information Technology (HUIT)](https://huit.harvard.edu) 
+  - [FAS Research Computing (FASRC) documentation](https://docs.rc.fas.harvard.edu), which contains up-to-date information and documentation for the Cannon cluster.
+  - The [Cannon Cluster Quick Start Guide](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/), which will help you get up and running on Cannon.
 
 ## Apply for computer accounts
+
+Here are the steps that you will need to take in order to get an computer account on Cannon:
 
   1. Apply for a Harvard ID at Holyoke Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
 
