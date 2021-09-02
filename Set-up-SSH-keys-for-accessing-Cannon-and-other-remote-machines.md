@@ -120,6 +120,6 @@ The settings in the SSH configuration follow do the following:
 
   - `ServerAliveCountMax 6`: This tells SSH to disconnect the connection if it does not receive a reply from a  "Server Alive" message 6 times in a row.
 
-  - `ForwardAgent yes`: Enables SSH agent forwarding.  When you log in from a PC or Mac to Cannon, and then log in from Cannon to a third machine, then the private key will be forwarded.  As long as you have the public key on the third machine, you should be able to log into the third machine without specifying a password.
+  - `ForwardAgent yes`: Enables SSH agent forwarding.  When you log in from a PC or Mac to Cannon, and then log in from Cannon to a third machine, then the private key will be forwarded.  As long as you have the public key on the third machine, you should be able to log into the third machine without having to retype your password.
 
   - `ForwardX11Trusted yes`: Enables trusted X11 forwarding.  If you log into Cannon with `ssh -Y`, then you can open X11 applications such as `xterm`, `emacs`, `ncview`, etc.
