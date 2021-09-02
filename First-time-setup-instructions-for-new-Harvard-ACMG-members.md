@@ -6,7 +6,7 @@ This page describes the steps that you need to do to get set up as a new user in
   - [FAS Research Computing (FASRC) documentation](https://docs.rc.fas.harvard.edu), which contains up-to-date information and documentation for the Cannon cluster.
   - The [Cannon Cluster Quick Start Guide](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/), which will help you get up and running on Cannon.
 
-## Apply for computer accounts
+## Apply for a Cannon account
 
 Here are the steps that you will need to take in order to get an computer account on Cannon:
 
