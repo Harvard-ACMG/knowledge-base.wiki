@@ -76,4 +76,4 @@ We recommend that you install the following applications on your PC or Mac.  All
 
   3. [Filezilla](https://docs.rc.fas.harvard.edu/kb/sftp-file-transfer/).  You can easily transfer data between your PC or Mac and Cannon with this program.
 
-  4. [Driver for the jacobsgroup-prn.seas.harvad.edu printer](accessing-local-printers.md).
+  4. [Xerox printer driver](accessing-local-printers.md) for the jacobsgroup-prn.seas.harvard.edu printer.
