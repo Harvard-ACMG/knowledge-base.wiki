@@ -56,7 +56,7 @@ You will be prompted to type your password and two-factor code.  For more inform
 
 Clone a copy of the [cannon-env](https://github.com/Harvard-ACMG/cannon-env) repository to your home directory.  You can then copy these scripts to your home directory and further modify them.
 
-For more information, please see our chapters on [Startup Scripts](cannon-environment-config.md) and [Environment files](cannon-environment-files.md)
+For more information, please see our chapters on [Startup Scripts](cannon-environment-config.md) and [Environment files](cannon-environment-files.md).
 
 ## Install applications for your PC or Mac
 
@@ -72,4 +72,4 @@ See the SEAS Office of Computing [web services page](https://www.seas.harvard.ed
 
 ## Sign up for email lists
 
-See our [Subscribe to Email Lists](email-lists.md) page for more information how to sign up for the Harvard-ACMG GEOS-Chem email lists.
+See our [Subscribe to Email Lists](email-lists.md) page for more information how to sign up for the Harvard-ACMG GEOS-Chem email lists.  You can also ask the GEOS-Chem Support Team to assist you with this.
