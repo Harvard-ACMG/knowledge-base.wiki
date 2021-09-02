@@ -72,4 +72,6 @@ Microsoft Office 365 and other related apps (e.g. Teams) are available from the 
 
 Harvard Dropbox enterprise version is available from the [HUIT Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928). Harvard Dropbox has virtually unlimited storage, and may be installed on up to 3 devices.
 
+Install the [Filezilla FTP program](https://docs.rc.fas.harvard.edu/kb/sftp-file-transfer/) to transfer data between your PC/Mac/Linux machine and Cannon.
+
 Please see our [Accessing Local Printers](accessing-local-printers.md) page for instructons on how to install the driver for the Jacob group office printer.
