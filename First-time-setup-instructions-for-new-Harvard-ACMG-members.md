@@ -58,9 +58,9 @@ Clone a copy of the [cannon-env](https://github.com/Harvard-ACMG/cannon-env) rep
 
 For more information, please see our chapters on [Startup Scripts](cannon-environment-config.md) and [Environment files](cannon-environment-files.md)
 
-## Install software on your PC or Mac
+## Install applications for your PC or Mac
 
-You can download Microsoft Office and other related apps through Harvard University Information Technology (HUIT).  You can install these apps on up to 5 devices from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).
+Microsoft Office 365 and other related apps (e.g. Teams) are available from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).  You can install these apps on up to 5 devices.
 
 Harvard also has an enterprise version of Dropbox, which has a virtually unlimited data storage limit.  You may install Harvard Dropbox on up to 3 devices. For installation instructions, please see the [Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928).
 
