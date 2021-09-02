@@ -10,7 +10,7 @@ This page describes the steps that you need to do to get set up as a new user in
 
 Here are the steps that you will need to take in order to get an computer account on Cannon:
 
-  1. Apply for a Harvard ID at Holyoke Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
+  1. Apply for a Harvard ID at Smith Campus Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
 
   2. Claim your Harvard Key. See <http://reference.iam.harvard.edu/>.
 
