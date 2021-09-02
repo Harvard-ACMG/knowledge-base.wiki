@@ -58,14 +58,6 @@ Clone a copy of the [cannon-env](https://github.com/Harvard-ACMG/cannon-env) rep
 
 For more information, please see our chapters on [Startup Scripts](cannon-environment-config.md) and [Environment files](cannon-environment-files.md).
 
-## Install applications for your PC or Mac
-
-Microsoft Office 365 and other related apps (e.g. Teams) are available from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).  You can install these apps on up to 5 devices.
-
-Harvard Dropbox enterprise version is available from the [HUIT Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928). Harvard Dropbox has virtually unlimited storage, and may be installed on up to 3 devices.
-
-Please see our [Accessing Local Printers](accessing-local-printers.md) page for instructons on how to install the driver for the Jacob group office printer.
-
 ## Set up your personal website
 
 See the SEAS Office of Computing [web services page](https://www.seas.harvard.edu/office-computing/web-services) for instructions on setting up a SEAS-based website where you can display your research.
@@ -73,3 +65,11 @@ See the SEAS Office of Computing [web services page](https://www.seas.harvard.ed
 ## Sign up for email lists
 
 See our [Subscribe to Email Lists](email-lists.md) page for more information how to sign up for the Harvard-ACMG GEOS-Chem email lists.  You can also ask the GEOS-Chem Support Team to assist you with this.
+
+## Install applications for your PC or Mac
+
+Microsoft Office 365 and other related apps (e.g. Teams) are available from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).  You can install these apps on up to 5 devices.
+
+Harvard Dropbox enterprise version is available from the [HUIT Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928). Harvard Dropbox has virtually unlimited storage, and may be installed on up to 3 devices.
+
+Please see our [Accessing Local Printers](accessing-local-printers.md) page for instructons on how to install the driver for the Jacob group office printer.
