@@ -56,7 +56,7 @@ To access Cannon from another Linux-based machine, open a terminal window (xterm
 ```
 ssh YOUR-USERNAME@login.rc.fas.harvard.edu
 ```
-You will be prompted to type your password and two-factor code.  For more information, [please visit this page on the FASRC documentation site](https://docs.rc.fas.harvard.edu/kb/terminal-access/#Connecting_via_SSH)
+You will be prompted to type your password and two-factor code.  For more information, [please visit this page on the FASRC documentation site](https://docs.rc.fas.harvard.edu/kb/terminal-access/#Connecting_via_SSH).
 
 ## Download startup scripts and software environment files
 
