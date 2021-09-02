@@ -94,3 +94,32 @@ Then to log in to a second system from Cannon, type:
 The login to the second machine still relies on the private key on your Linux PC or Mac (the agent refers back to the previous link in the chain, so your private key never leaves your PC). If you wanted to enable X11 forwarding you could use the `-X` or `-Y` command in addition to `-A`.
 
 All you need to access any remote Linux system is your public key in `~/.ssh/authorized_keys` on that system. If several systems share a home directory, placing a public key on one will give you access to all.
+
+## Create a SSH configuration file
+
+We recommend that you create an SSH configuration file, which can specify certain parameters for your SSH connections.  A typical SSH configuration file looks like this: 
+
+```
+Host *
+  ServerAliveCountMax 6
+  ServerAliveInterval 240
+  ForwardAgent        yes
+  ForwardX11Trusted   yes
+```
+
+This file should be placed in the same folder where your private key is stored.  
+
+  - On a Mac, this should be named `/Users/YOUR-USER-NAME/.ssh/config`.  
+    - Also be sure to make this file read-only to you with this command: `chmod 600 /Users/YOUR-USER-NAME/.ssh/config`.
+
+  - On a PC (MobaXterm), this should be named `C:\Users\YOUR-USER-NAME\.ssh\config`.
+
+The settings in the SSH configuration follow do the following:
+
+  - `ServerAliveInterval 240`: This will tell SSH to send a "Server Alive" message (i.e. a null packet) every 240 seconds (4 minutes) in order to keep the connection alive.  This should prevent terminal sessions from being disconnected if you step away from the computer for several minutes.
+
+  - `ServerAliveCountMax 6`: This tells SSH to disconnect the connection if it does not receive a reply from a  "Server Alive" message 6 times in a row.
+
+  - `ForwardAgent yes`: Enables SSH agent forwarding.  When you log in from a PC or Mac to Cannon, and then log in from Cannon to a third machine, then the private key will be forwarded.  As long as you have the public key on the third machine, you should be able to log into the third machine without specifying a password.
+
+  - `ForwardX11Trusted yes`: Enables trusted X11 forwarding.  If you log into Cannon with `ssh -Y`, then you can open X11 applications such as `xterm`, `emacs`, `ncview`, etc.
