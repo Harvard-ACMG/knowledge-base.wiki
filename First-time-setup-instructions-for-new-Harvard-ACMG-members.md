@@ -4,7 +4,7 @@ This page describes how to get set up on Cannon.  Also please be sure to check o
 
 ## Apply for computer accounts
 
-  1. Apply for a Harvard ID at Holyoke Center. This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
+  1. Apply for a Harvard ID at Holyoke Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
 
   2. Claim your Harvard Key. See <http://reference.iam.harvard.edu/>.
 
@@ -58,9 +58,13 @@ Clone a copy of the [cannon-env](https://github.com/Harvard-ACMG/cannon-env) rep
 
 For more information, please see our chapters on [Startup Scripts](cannon-environment-config.md) and [Environment files](cannon-environment-files.md)
 
-## Set up printer drivers on your PC or Mac
+## Install software on your PC or Mac
 
-For more information on setting up printer drivers on your PC or Mac, see our [Accessing Local Printers](accessing-local-printers.md) page.
+You can download Microsoft Office and other related apps through Harvard University Information Technology (HUIT).  You can install these apps on up to 5 devices from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).
+
+Harvard also has an enterprise version of Dropbox, which has a virtually unlimited data storage limit.  You may install Harvard Dropbox on up to 3 devices. For installation instructions, please see the [Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928).
+
+Please see our [Accessing Local Printers](accessing-local-printers.md) page for instructons on how to install the driver for the Jacob group office printer.
 
 ## Set up your personal website
 
