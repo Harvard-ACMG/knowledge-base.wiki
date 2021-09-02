@@ -68,10 +68,12 @@ See our [Subscribe to Email Lists](email-lists.md) page for more information how
 
 ## Install applications for your PC or Mac
 
-Microsoft Office 365 and other related apps (e.g. Teams) are available from the [HUIT Microsoft 365 download page](https://huit.harvard.edu/microsoft-365).  You can install these apps on up to 5 devices.
+We recommend that you install the following applications on your PC or Mac.  All of these are free downloads.
 
-Harvard Dropbox enterprise version is available from the [HUIT Getting Started with Harvard Dropbox page](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928). Harvard Dropbox has virtually unlimited storage, and may be installed on up to 3 devices.
+  1. [Microsoft Office365 and related apps](https://huit.harvard.edu/microsoft-365), available from HUIT.  You can install these apps on up to 5 devices.
+ 
+  2. [Harvard Dropbox](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928), also available via HUIT.  You can install Harvard Dropbox on up to 3 devices, and you can store much more data than the free personal Dropbox version.
 
-Install the [Filezilla FTP program](https://docs.rc.fas.harvard.edu/kb/sftp-file-transfer/) to transfer data between your PC/Mac/Linux computer and Cannon.
+  3. [Filezilla](https://docs.rc.fas.harvard.edu/kb/sftp-file-transfer/).  You can easily transfer data between your PC or Mac and Cannon with this program.
 
-Please see our [Accessing Local Printers](accessing-local-printers.md) page for instructons on how to install the driver for the Jacob group office printer.
+  4. [Driver for the jacobsgroup-prn.seas.harvad.edu printer](accessing-local-printers.md).
