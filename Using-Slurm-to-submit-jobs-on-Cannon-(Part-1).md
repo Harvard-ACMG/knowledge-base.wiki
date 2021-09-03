@@ -138,10 +138,4 @@ where `<NUMBER-OF-CORES>` is the new number of cores that you want to use.
 
 ### Problem with Cannon interactive sessions freezing up
 
-Cannon interactive sessions tend to freeze if you do not type anything at the Unix prompt for a long time.  To prevent this behavior, add this text to your `~/.ssh/config` file (or create it if it does not exist):
-```
-Host *
- ServerAliveCountMax 6
- ServerAliveInterval 240
-```
-This will cause a packet to be sent every 240 seconds = 4 minutes to the interactive job, which should be sufficient to keep it alive.
+Cannon interactive sessions tend to freeze if you do not type anything at the Unix prompt for a long time.  [Follow these steps]( https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#create-a-ssh-configuration-file) to prevent this behavior.
