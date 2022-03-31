@@ -2,17 +2,13 @@
 We have collated a few resources for getting started with Linux.
 
   - [Linux resources for Harvard-ACMG users](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
-  - [Using bash functions in scripts](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
-
-You can also find a lot of third-party information online with information about Linux.  Here are just a few:
-
   - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
   - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
   - [Summary of Unix commands (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
   - [A Brief Introduction to Unix (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
   - [The 15 Essential Unix commands (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
 
-There are also several videos about Linux commands on Youtube (too many to count).  Search for "Linux command line" and see what comes up.
+You can also find a lot of third-party information online with information about Linux (including Youtube videos).
 
 ### What's in a name?
 
@@ -21,6 +17,21 @@ Q. Some of the links above refer to **Linux** and others to **Unix**.  What's go
 A. **Unix** was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  Over time, a number of Unix flavors (e.g. IRIX for Silicon Graphics machines, Solaris for Sun machines, AIX for IBM machines, UNICOS for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
 
 **Linux** refers to any Unix-like operating system that specifically uses the Linux kernel (named for its inventor, Linus Torvalds).  Thus, Linux is technially a subset of Unix. But in common usage the terms Linux and Unix are bandied about interchangeably.
+
+## The bash shell and bash scripting
+
+One of the nice features of Linux is that you can highly customize your environment.  You can also write **scripts** to perform several commands (such as copying files or running programs) sequentially.  This will save you the trouble of having to type the same commands over and over at the command-line prompt.  
+
+There are several Unix shells that you can use, but we recommend using **bash**.  Here are some resources that you can use to learn more about the bash shell:
+
+  - [_What is the .bashrc file_ on SuperUser](http://superuser.com/questions/49289/what-is-the-bashrc-file)
+  - [_The Bash Shell Startup Files_ (by _Beyond Linux from Scratch_)](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/profile.html)
+  - [_LinuxCommand.org_ interactive tutorial](http://linuxcommand.org/)
+  - [How to use the Unix alias command](http://www.linfo.org/alias.html)
+  - [_Bash Guide for Beginners_ (by tldp.org)](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/)
+  - [_Bash programming: Introduction How-To_ (from tldp.org)](https://tldp.org/LDP/abs/html/)
+  - [_Advanced Bash scripting_ (by tldp.org)](http://www.tldp.org/LDP/abs/html/)
+  - [_Using bash functions in scripts_ (by Bob Yantosca)](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
 
 ## Git
 
