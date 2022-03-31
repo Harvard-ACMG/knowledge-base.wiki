@@ -1,0 +1,12 @@
+## General resources
+We invite group users to add links to resources for inverse modeling here.
+
+## Integrated Methane Inversion
+The [Integrated Methane Inversion (IMI)](https://imi.seas.harvard.edu) is a user-friendly, cloud-based facility for estimating regional methane emissions by analytical inversion of satellite observations from the TROPOspheric Monitoring Instrument (TROPOMI). It enables researchers and stakeholders to infer methane emissions at 0.25° × 0.3125° (≈ 25 × 25 km2) resolution from [TROPOMI satellite data resident on the Amazon Web Services (AWS) cloud](https://registry.opendata.aws/sentinel5p/), without requiring expert knowledge of inverse methods or cumbersome data download.
+
+The IMI uses the [GEOS-Chem](http://geos-chem.org) 3-D chemical transport model, also resident on AWS, as the forward model for the inversion. 
+
+For more information, please visit https://imi.seas.harvard.edu.
+
+## References
+  - [Rodgers, C. (2000). _Inverse methods for atmospheric sounding: Theory and practice_](https://library.wmo.int/doc_num.php?explnum_id=1654).
