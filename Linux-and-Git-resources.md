@@ -29,7 +29,7 @@ There are several Unix shells that you can use, but we recommend using **bash**.
   - [_LinuxCommand.org_ interactive tutorial](http://linuxcommand.org/)
   - [How to use the Unix alias command](http://www.linfo.org/alias.html)
   - [_Bash Guide for Beginners_ (by tldp.org)](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/)
-  - [_Bash programming: Introduction How-To_ (from tldp.org)](https://tldp.org/LDP/abs/html/)
+  - [_Bash programming for beginners_ (by tldp.org)](https://tldp.org/LDP/Bash-Beginners-Guide/html/index.html/)
   - [_Advanced Bash scripting_ (by tldp.org)](http://www.tldp.org/LDP/abs/html/)
   - [_Using bash functions in scripts_ (by Bob Yantosca)](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
 
