@@ -18,7 +18,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Part 4: Requesting time & memory, Fairshare](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(part-4))
 
   - Resources for modeling and data analysis
-     - Linux and Git
+     - [Linux and Git](https://github.com/Harvard-ACMG/knowledge-base/wiki/Linux-and-Git-resources)
      - AWS cloud
      - Programming languages
      - Machine learning and data assimilation
