@@ -18,9 +18,9 @@ There are also several videos about Linux commands on Youtube (too many to count
 
 Q. Some of the links above refer to **Linux** and others to **Unix**.  What's going on?
 
-A. Unix was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  Over time, a number of Unix flavors (e.g. IRIX for Silicon Graphics machines, Solaris for Sun machines, AIX for IBM machines, UNICOS for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
+A. **Unix** was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  Over time, a number of Unix flavors (e.g. IRIX for Silicon Graphics machines, Solaris for Sun machines, AIX for IBM machines, UNICOS for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
 
-Linux refers to any Unix-like operating system that specifically uses the Linux kernel (named for its inventor, Linus Torvalds).  Thus, Linux is technially a subset of Unix. But in common usage the terms Linux and Unix are bandied about interchangeably.
+**Linux** refers to any Unix-like operating system that specifically uses the Linux kernel (named for its inventor, Linus Torvalds).  Thus, Linux is technially a subset of Unix. But in common usage the terms Linux and Unix are bandied about interchangeably.
 
 ## Git
 
