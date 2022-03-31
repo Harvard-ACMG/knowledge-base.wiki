@@ -1,12 +1,26 @@
 ## Linux
-We have collated several useful references for getting started with Linux:
+We have collated several useful references for getting started with Linux.
 
   - [Linux resources for Harvard-ACMG users](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
   - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
   - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
   - [Using bash functions in scripts](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
 
+You can also find a lot of third-party information online with information about Unix.  Here are just a few:
+
+  - [Summary of Unix commands (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
+  - [A Brief Introduction to Unix (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
+  - [The 15 Essential Unix commands (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
+
 There are also several videos about Linux commands on Youtube (too many to count).  Search for "Linux command line" and see what comes up.
+
+### What's in a name?
+
+Q. Some of the links above refer to **Linux** and others to **Unix**.  What's going on?
+
+A. Unix was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  Over time, a number of Unix flavors (e.g. IRIX for Silicon Graphics, Solaris for Sun machines, AIX for IBM machines, UNICOS for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
+
+Linux refers to any Unix-like operating system that specifically uses the Linux kernel (named for its inventor, Linus Torvalds).  Thus, Linux is technially a subset of Unix. But in common usage the terms Linux and Unix are bandied about interchangeably.
 
 ## Git
 
