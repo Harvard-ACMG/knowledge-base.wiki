@@ -19,7 +19,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 
   - Resources for modeling and data analysis
      - [Linux and Git](https://github.com/Harvard-ACMG/knowledge-base/wiki/Linux-and-Git-resources)
-     - AWS cloud
+     - [AWS cloud](https://github.com/Harvard-ACMG/knowledge-base/wiki/AWS-cloud-computing-resources)
      - Programming languages
      - Machine learning and data assimilation
      - [Inverse modeling and methods](https://github.com/Harvard-ACMG/knowledge-base/wiki/Inverse-modeling-and-methods)
