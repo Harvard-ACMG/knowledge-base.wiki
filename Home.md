@@ -22,7 +22,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
      - AWS cloud
      - Programming languages
      - Machine learning and data assimilation
-     - Inverse modeling
+     - [Inverse modeling and methods](https://github.com/Harvard-ACMG/knowledge-base/wiki/Inverse-modeling-and-methods)
      
   - Harvard-ACMG local resources
     - [Specialties of Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit?usp=sharing)
