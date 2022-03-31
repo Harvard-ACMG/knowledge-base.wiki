@@ -1,2 +1,0 @@
-Resources for using the aws cloud can be found in the [shared drive:](https://drive.google.com/drive/folders/1_wXDWBkLzNjf7j2NxgUpOHnbY0AIVMNN)
-* [minimizing aws costs](https://docs.google.com/document/d/1GStN3Mcf3SlYEGsj8N77oHpfXjt0G_pThdPFRwCoE44/edit#)
