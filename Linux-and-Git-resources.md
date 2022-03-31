@@ -1,13 +1,13 @@
 ## Linux
-We have collated several useful references for getting started with Linux.
+We have collated a few resources for getting started with Linux.
 
   - [Linux resources for Harvard-ACMG users](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
-  - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
-  - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
   - [Using bash functions in scripts](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
 
 You can also find a lot of third-party information online with information about Unix.  Here are just a few:
 
+  - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
+  - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
   - [Summary of Unix commands (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
   - [A Brief Introduction to Unix (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
   - [The 15 Essential Unix commands (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
@@ -37,4 +37,3 @@ We use Github to store the GEOS-Chem source code, as well as source code for rel
   - [Creating issues on Github](https://www.youtube.com/watch?v=dFBhdotYVf8)
   - [Searching for Github issues and pull requests](https://www.youtube.com/watch?v=EiZC2vaXNnU)
   - [Subscribing to Github notifications](https://www.youtube.com/watch?v=RuH6zeYuzuY)
-
