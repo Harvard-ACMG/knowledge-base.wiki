@@ -16,8 +16,16 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Part 2: Batch jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2))
     - [Part 3: Check the status of jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-3))
     - [Part 4: Requesting time & memory, Fairshare](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(part-4))
+
+  - Resources for modeling and data analysis
+     - Linux and Git
+     - AWS cloud
+     - Programming languages
+     - Machine learning and data assimilation
+     - Inverse modeling
      
-  - Harvard-ACMG resources
+  - Harvard-ACMG local resources
+    - [Specialties of Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit?usp=sharing)
     - [Access local printers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Accessing-local-printers)
     - [Subscribe to email lists](https://github.com/Harvard-ACMG/knowledge-base/wiki/Subscribe-to-email-lists)
     - [Book the Jacob-group conference Room (P110E)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Book-a-meeting-in-the-Jacob-group-conference-room-(Pierce-110E))
