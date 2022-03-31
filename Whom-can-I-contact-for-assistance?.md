@@ -41,7 +41,6 @@ The GEOS-Chem Support Team has also created several user manuals for GEOS-Chem a
   - HEMCO manual: https://hemco.readthedocs.io
   - GCPy manual: https://gcpy.readthedocs.io
 
+## Technical skills
 
-
-
-
+We have created a [list of technical skills possessed by Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit#gid=0). This will help you figure out who in the group may be able to assist you with a specific task (such as Fortran programming or inverse modeling, etc.)
