@@ -20,9 +20,11 @@ A. **Unix** was originally one of the first time-sharing operating systems, orig
 
 ## The bash shell and bash scripting
 
-One of the nice features of Linux is that you can highly customize your environment.  You can also write **scripts** to perform several commands (such as copying files or running programs) sequentially.  This will save you the trouble of having to type the same commands over and over at the command-line prompt.  
+One of the nice features of Linux is that you can highly customize your environment by selecting a different user interface, or **shell**.  While there are several Unix shells that you can pick from, we recommend using **bash**, which is the de-facto standard on most HPC computing systems.
 
-There are several Unix shells that you can use, but we recommend using **bash**.  Here are some resources that you can use to learn more about the bash shell:
+You can also write **shell scripts** to perform several commands (such as copying files or running programs) sequentially.  This will save you the trouble of having to type the same commands over and over at the command-line prompt. 
+
+Here are some resources that you can use to learn more about the bash shell:
 
   - [_What is the .bashrc file_ on SuperUser](http://superuser.com/questions/49289/what-is-the-bashrc-file)
   - [_The Bash Shell Startup Files_ (by _Beyond Linux from Scratch_)](http://www.linuxfromscratch.org/blfs/view/svn/postlfs/profile.html)
