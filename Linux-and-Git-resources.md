@@ -4,7 +4,7 @@ We have collated a few resources for getting started with Linux.
   - [Linux resources for Harvard-ACMG users](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
   - [Using bash functions in scripts](https://drive.google.com/file/d/1RMe-wwHt4XCn2fiOZVG34YVSeDe9dbNT/view?usp=sharing)
 
-You can also find a lot of third-party information online with information about Unix.  Here are just a few:
+You can also find a lot of third-party information online with information about Linux.  Here are just a few:
 
   - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
   - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
