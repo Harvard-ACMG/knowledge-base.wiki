@@ -3,6 +3,12 @@ Many numerically-intensive science applications (such as GEOS-Chem) are written 
 
   - [_GNU Fortran Compiler_ page on the GEOS-Chem wiki](http://wiki.geos-chem.org/GNU_Fortran_compiler)
   - [_Intel Fortran Compiler_ page on the GEOS-Chem wiki](http://wiki.geos-chem.org/Intel_Fortran_Compiler)
+  - [FortranTutorial.com](http://www.fortrantutorial.com/)
+  - [_Introduction to Modern Fortran_ (by Cambridge Univ, UK)](http://people.ds.cam.ac.uk/nmm1/Fortran/index.html)
+  - [Fortran tutorial (by Victor Decyk, UCLA](http://exodus.physics.ucla.edu/Fortran95/PSTIResearchLecSeries1.html)
+  - [_Fortran 90 for the Fortran 77 programmer_](https://www.nsc.liu.se/~boein/f77to90/f77to90.html)
+  - [_Using OpenMP parallelization with Fortran_ (by openmp.org)](http://openmp.org/wp/2008/11/sc08-openmp-hands-on-tutorial-available/)
+  - [General Fortran information (by Jacob Williams)](http://degenerateconic.com/fortran/)
 
 ## Python
 We use GCPy and other Python code to analyze and visualize output from GEOS-Chem simulations.  Python, which is open-source, contains many packages that are suitable for scientific applications.
