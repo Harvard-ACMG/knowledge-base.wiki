@@ -1,10 +1,8 @@
 ## Be mindful when submitting jobs
 
-Recall that the **huce_intel** and **huce_cascade** partitions have no time or memory limits.  This can be a both blessing and a curse at the same time.  While it is possible to submit many long simulations to these queues, we discourage this in practice.  If you submit a large number of jobs you may end up blocking other users' jobs from running.
+Recall that the **huce_intel** and **huce_cascade** partitions have no time or memory limits.  This can be a both blessing and a curse at the same time.  While it is possible to submit many long simulations to these queues, we discourage this in practice. When possible, we recommend splitting up simulations into shorter periods to allow other users' jobs to get picked up. In addition, we ask that you be mindful when submitting a large number of jobs to the queue, as you may end up blocking other group members' jobs from running. You can always use job dependencies or job arrays to submit jobs in stages. Our rule of thumb is that if you need to use a large amount of computational resources to please alert the group by sending a quick message to the #fasrc-cluster channel of the Harvard-ACMG Slack Workspace.
 
-Our rule of thumb is that if you need to use a large amount of computational resources to please alert the group by sending a quick message to the #fasrc-cluster channel of the Harvard-ACMG Slack Workspace.
-
-Also note that the group is allocated 100 TB in `/n/holyscratch01/jacob_lab`, so please be mindful of the disk space you are using and remove or archive files as soon as possible. 
+Also note that the group is allocated 100 TB in `/n/holyscratch01/jacob_lab`, so please be aware of the disk space you are using and remove or archive files as soon as possible. 
 
 Some useful aliases for checking the available nodes and CPUs on the HUCE partitions and disk space can be found in [our sample .bashrc file](https://github.com/Harvard-ACMG/cannon-env/blob/main/root/.bashrc):
 
