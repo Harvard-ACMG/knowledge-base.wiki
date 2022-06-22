@@ -47,3 +47,11 @@ Each indentation level of an ordered list starts 2 spaces, followed by a number,
 
   ... etc ... 
 ```
+
+## Adding links to other Harvard-ACMG wiki pages
+
+To link to other pages on the Harvard-ACMG wiki, use the same hyperlink syntax shown above with the full URL of the wiki page.  For example, to link to this page, use:
+
+```console
+[Adding links to external documents](https://github.com/Harvard-ACMG/knowledge-base/wiki/Adding-links-to-external-documents)
+```
