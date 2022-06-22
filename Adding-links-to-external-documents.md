@@ -24,7 +24,7 @@ I am the very model of a modern [Major General](https://major-general.org).
 
 ### Bullet lists
 
-Each indentation level of a bullet list starts 2 spaces, followed by the `-` character, and then another space.
+Each indentation level of a bullet list starts with 2 spaces, followed by the `-` character, and then another space.
 
 ```console
   - [Text 1 goes here](URL 1 goes here)
@@ -37,7 +37,7 @@ Each indentation level of a bullet list starts 2 spaces, followed by the `-` cha
 
 ### Ordered lists
 
-Each indentation level of an ordered list starts 2 spaces, followed by a number, and then another space.
+Each indentation level of an ordered list starts with 2 spaces, followed by a number, and then another space.
 
 ```console
   1. [Text 1 goes here](URL 1 goes here)
