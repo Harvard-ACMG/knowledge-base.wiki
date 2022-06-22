@@ -1,5 +1,7 @@
 This wiki uses [Github Markdown syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), which is a simple text-based markup. It is the same markup that you use when submitting new Github issues.
 
+To start editing any wiki page, click on the `Edit` button at the top right of the browser window.
+
 ## Hyperlink syntax
 
 To add a link to an external document, use this syntax:
