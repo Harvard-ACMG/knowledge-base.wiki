@@ -29,7 +29,7 @@ NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing
 
 The Jacob Group has long-term storage space in:
 ```
-/n/seasasfs02/
+/n/jacob_lab/Lab/seasasfs02/
 ```
 Each Jacob Group user has a folder in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up.
 
