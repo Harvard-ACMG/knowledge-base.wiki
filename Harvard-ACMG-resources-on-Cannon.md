@@ -37,6 +37,6 @@ Each Jacob Group user has a folder in that location with a quota of 500 GB. Ther
 
 The GEOS-Chem data directories are located at:
 ```
-/n/holylfs/EXTERNAL_REPOS/GEOS-CHEM/gcgrid/data/ExtData
+/n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
 The first time you create a GEOS-Chem run directory, you will be asked to supply this path.  It will be stored in your `~/.geoschem/config` file for subsequent use.
