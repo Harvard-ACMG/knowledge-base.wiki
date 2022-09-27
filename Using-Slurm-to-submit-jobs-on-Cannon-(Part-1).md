@@ -24,57 +24,32 @@ Before we go too much further, please take a moment to [review some of the more 
 
 ## Requesting interactive jobs
 
-When you log into Cannon, you will be placed into a login node.  The login nodes are sufficient for light computation, but for more CPU-intensive tasks (e.g. running GEOS-Chem in interactive mode, compiling with more than one processor, running IDL scripts), you should request an interactive job.
+When you log into Cannon, you will be placed into a login node.  The login nodes are sufficient for light computation, but for more CPU-intensive tasks (e.g. running GEOS-Chem in interactive mode, compiling with more than one processor, running IDL scripts), you should request resources with the SLURM `salloc` command, and then log into the resources provided with `ssh`.
 
-### Method 1: Requesting interactive jobs with the interactive\_openmp script
-
-**NOTE: This is the recommended method of starting an interactive session**
-
-For your convenience, the GEOS-Chem Support Team has created a script called `interactive_openmp` that will issue the Slurm `srun` command (see below) with all of the proper options for you. You may download `interactive_openmp` from the [`cannon-env` repository of startup scripts](https://github.com/Harvard-ACMG/cannon-env). Make sure to copy `interactive_openmp` into your `~/bin` directory on Cannon.
-
-The `interactive_openmp` script takes up to 4 arguments:
-
-| \# | Argument                                                                              | Type     | Units   |
-| -- | ------------------------------------------------------------------------------------- | -------- | ------- |
-| 1  | \# of cores for the interactive session                                               | Required | \-      |
-| 2  | Total memory for the entire job                                                       | Required | MB      |
-| 3  | Length of time for the interactive session to run                                     | Required | minutes |
-| 4  | Name of the SLURM partition (default = `test`) | Optional | \-      |
-
-The first 3 arguments are mandatory. If you omit the 4th argument, the
-interactive session will run on the `test` partition.
-
-Here are some examples of how you can use `interactive_openmp` to start interactive sessions:
-
-#### Example: Interactive job (4 cores, 8GB memory, 2 hours)
+### Example: Interactive job (4 cores, 8GB memory, 2 hours)
 ``` 
-interactive_openmp 4 8000 120                     
+salloc --x11=all -c 4 -N 1 --mem=8000 -t 0-02:00 -p test && ssh -CY $SLURM_JOB_NODELIST                 
 source ~/envs/gcc_cmake.gfortran102_cannon.env
 ```
-
-#### Example: Interactive job (8 cores, 12GB memory, 8 hours)
+### Example: Interactive job (8 cores, 12GB memory, 8 hours)
 ```
-interactive_openmp 8 12000 480 test
+salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p test && ssh -CY $SLURM_JOB_NODELIST 
 source ~/envs/gcc_cmake.gfortran102_cannon.env                               
 ```
-### Method 2: Requesting interactive jobs with the Slurm srun command
+### salloc command syntax
 
-You can start an interactive session with the SLURM `srun`, which uses the syntax listed below. Text bracketed by \<\> denotes text typed by the user at the command line:
-
+The SLURM `salloc` command takes these arguments:
 ``` 
-   srun -p <PARTITION> --pty --x11=first --mem=<MB> -c <NUMBER-OF-CORES> -N <NUMBER-OF-NODES> -t <TIME> --constraint=<CPUTYPE> -w <NODENAME> /bin/bash
+salloc --x11=all -c <NUMBER-OF-CORES> -N <NUMBER-OF-NODES> --mem=<MEM> -t <TIME> -p <PARTITION> && ssh -CY $SLURM_JOB_NODELIST 
 ```
 
 where:
 
 `-p <PARTITION-NAME>`
   - Requests a specific partition (aka queue) for the resource allocation. We recommend starting all interactive sessions in the Cannon `test` partition.                                                                               |
- 
-`-pty`
-  - Starts in pseudo-terminal mode. 
 
-`--x11=first`
-  - Starts X11 display (for graphical window display)
+`--x11=all`
+  - Starts X11 display (for graphical window display).
 
 `-c <NUMBER-OF-CORES>`
   - Specifies the number of cores per node that your job will use.
@@ -90,38 +65,22 @@ where:
 `-t <TIME>`
   - Specifies the time limit for the interactive job in minutes. Acceptable formats for time are `minutes`, `hours:minutes:seconds`, and `days-hours:minutes`.
 
-`--constraint=<CPUTYPE>`
-  - (OPTIONAL) Requests that the interactive session only execute on nodes having a specific type of cpu. for example, if you only wanted to run on Intel CPUs, use `--constraint=intel`.
-
-`-w <NODENAME>`
-  - (OPTIONAL) requests that the interactive session execute on a specific node.
-
-`--no-requeue`
-  - (OPTIONAL) tells the slurm scheduler not to automatically re-submit your job when a node fails and reboots. It is always best to manually restart your geos-chem simulation using the most recently-created restart file.
-
-`/bin/bash`
-  - The unix shell (in this case, bash) that you want to use for the interactive session. in this case, because we are using bash, your `.bashrc` (and any alias files like `.bash_aliases` or `.my_personal_settings`) will be sourced.
+`ssh -CY $SLURM_JOB_NODELIST`
+  - Logs in to the requested computational resources.  The node name is given by `$SLURM_JOB_NODELIST`.
 
 After you request an interactive session, you may notice that your login prompt may change. For example, when you log into cannon using `login.rc.fas.harvard.edu`, your unix prompt may have looked like this:
 
 ``` 
-   USER@holylogin04
+USER@holylogin04 $
 ```
 
 But in the interactive session, your prompt may look something like this:
 
 ``` 
-   USER@holyc19315
+USER@holyc19315 $
 ```
 
 NOTE: if you are on the one of the `holy*` nodes on cannon, then this means you are on a machine in holyoke, ma (about 100 miles from Harvard).
-
-#### Example: Interactive session (8 CPUs)
-
-``` 
-srun -p test --pty --x11=first --mem=8000 -c 8 -n 1 /bin/bash
-source ~/envs/gcc_cmake.gfortran102_cannon.env
-```
 
 ### Make sure to set OMP\_NUM\_THREADS properly
 
