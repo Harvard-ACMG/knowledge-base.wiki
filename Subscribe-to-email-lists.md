@@ -32,22 +32,6 @@ where `LISTNAME` is the name of the intended email list (e.g. `jacob-group`, `ge
 
 When subscribing or unsubscribing to any of these lists, you will receive a confirmation email from the system. To activate your request, you must click on the link in the email.
 
-## Subscribing by web interface
-
-You can also use the Google Groups web interface to subscribe to any of the Jacob Group, GEOS-Chem, or SEAS mailing lists. Some relevant email list web interface links are listed below.
-
-| Email list     | Web interface                                                      |
-| -------------- | ------------------------------------------------------------------ |
-| Jacob Group    | <https://groups.google.com/a/g.harvard.edu/d/forum/jacob-group>    |
-| Jacob Students | <https://groups.google.com/a/g.harvard.edu/d/forum/jacob-students> |
-| Jacob Alumni   | <https://groups.google.com/a/g.harvard.edu/d/forum/jacob-alumni>   |
-| Wofsy Group    | <https://groups.google.com/a/g.harvard.edu/d/forum/wofsy-group>    |
-| GEOS-Chem      | <https://groups.google.com/a/g.harvard.edu/d/forum/geos-chem>      |
-
-To view other available email lists, point your browser to <https://groups.google.com/a/g.harvard.edu/forum/#!forumsearch/>.
-
-After clicking on the web interface link, you will be brought to the appropriate Google Groups page. If you do not already belong to the email list the page will say "You must be signed in and a member of this group to view and participate in it." Click on the **Subscribe to this group** link. Enter your email address and the CAPTCHA validator then click **Subscribe**. If the process was successful you should then see a box at the bottom of your browser saying "Subscribe confirmation email sent to (your email address)." When you receive the confirmation email from the system, follow the instructions to complete the subscription process.
-
 ## Anti-spam measures
 
 Each mailing list subscription request shall be approved by the list moderator. Requests from persons who are not recognized shall be discarded.
