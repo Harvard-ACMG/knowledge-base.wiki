@@ -33,13 +33,9 @@ The following types of issues should be directed to Judit:
 The GEOS-Chem Support Team can help you resolve issues specific to GEOS-Chem.  Please open a new support request at our GEOS-Chem Github issue tracker:
   - https://github.com/geoschem/geos-chem/issues/new/choose
 
-The GEOS-Chem Support Team has also created several user manuals for GEOS-Chem and related software.  Please see:
-  - GEOS-Chem web site: http://www.geos-chem.org
-  - GEOS-Chem wiki: http://wiki.geos-chem.org
-  - GEOS-Chem manual: http://manual.geos-chem.org
-  - GCHP manual: https://gchp.readthedocs.io
-  - HEMCO manual: https://hemco.readthedocs.io
-  - GCPy manual: https://gcpy.readthedocs.io
+The GEOS-Chem Support Team has also created several [user manuals for GEOS-Chem and related software](https://geos-chem.readthedocs.io/en/latest/geos-chem-shared-docs/supplemental-guides/related-docs.html).  
+
+Also see our list of [software tools maintained by GEOS-Chem users](http://wiki.seas.harvard.edu/geos-chem/index.php/Software_maintained_by_GEOS-Chem_community_members). The GEOS-Chem Support Team is not responsible for supporting these tools; please contact the listed maintainer(s) directly for more information.
 
 ## Technical and scientific skills
 
