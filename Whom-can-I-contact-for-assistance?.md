@@ -17,6 +17,8 @@ FASRC also maintains a very good documentation page with information on how you 
   - https://docs.rc.fas.harvard.edu
 
 FASRC holds weekly office hours, usually Wednesdays from 12-3, via Zoom.
+
+FASRC also maintains a [status page for the Cannon cluster](https://status.rc.fas.harvard.edu). You can check this page to see if there are reported system-wide issues.
   
 ## Jacob group systems administrator
 
