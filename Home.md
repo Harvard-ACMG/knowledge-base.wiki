@@ -24,8 +24,8 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
      - [Machine learning and data assimilation](https://github.com/Harvard-ACMG/knowledge-base/wiki/Machine-learning-and-data-assimilation-resources)
      - [Inverse modeling and methods](https://github.com/Harvard-ACMG/knowledge-base/wiki/Inverse-modeling-and-methods)
      - [Introduction to Python, NumPy, SciPy, and more](https://github.com/Harvard-ACMG/knowledge-base/tree/main/ACMG%20python%20tutorial)
+     - [Resources for viewing and editing netCDF files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Resources-for-viewing-and-editing-netCDF-files)
 
-     
   - Harvard-ACMG local resources
     - [View the specialties of Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit?usp=sharing)
     - [Access local printers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Accessing-local-printers)
