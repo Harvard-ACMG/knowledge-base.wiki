@@ -31,7 +31,7 @@ The Jacob Group has long-term storage space in:
 ```
 /n/jacob_lab/Lab/seasasfs02
 ```
-which is an alias that points to
+which may also be reached by this path:
 ```
 /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasasfs02/
 ```
