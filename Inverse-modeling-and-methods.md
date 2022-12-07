@@ -9,4 +9,5 @@ The IMI uses the [GEOS-Chem](http://geos-chem.org) 3-D chemical transport model,
 For more information, please visit https://imi.seas.harvard.edu.
 
 ## References
+  - [Guy P. Brasseur and Daniel J. Jacob, _Modeling of Atmospheric Chemistry_, Cambridge Univ. Press, 2017, 606pp.](https://acmg.seas.harvard.edu/education/brasseur_jacob), see Chapter 11.
   - [Rodgers, C. (2000). _Inverse methods for atmospheric sounding: Theory and practice_](https://library.wmo.int/doc_num.php?explnum_id=1654).
