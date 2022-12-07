@@ -7,7 +7,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
   - Getting started on the FASRC Cannon cluster
     - [Set up SSH keys for accessing Cannon and other remote machines](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines)
     - [Install configuration files from our `cannon-env` repository](https://github.com/Harvard-ACMG/knowledge-base/wiki/Install-configuration-files-from-our-cannon-env-repository)
-    - [List of local resources on Cannon](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon)
+    - [List of local resources on Cannon (partitions & storage)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon)
     - [Cannon cluster etiquette](https://github.com/Harvard-ACMG/knowledge-base/wiki/Cannon-cluster-etiquette)
     - [Know how to prevent RSI injury](https://github.com/Harvard-ACMG/knowledge-base/wiki/Know-how-to-prevent-repetitive-strain-injury)
 
@@ -34,9 +34,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Book a classroom in SEAS](https://www.seas.harvard.edu/service-center/room-reservations)
     - [Add new links to external documents on this wiki](https://github.com/Harvard-ACMG/knowledge-base/wiki/Adding-links-to-external-documents)
 
-
  - Education materials for mentoring undergraduates
-
 
   - [Whom may I contact for assistance?](https://github.com/Harvard-ACMG/knowledge-base/wiki/Whom-can-I-contact-for-assistance%3F)
 
