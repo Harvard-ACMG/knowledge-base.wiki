@@ -10,22 +10,25 @@ This page describes the steps that you need to do to get set up as a new user in
 
 Here are the steps that you will need to take in order to get an computer account on Cannon:
 
-  1. Apply for a Harvard ID at Smith Campus Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
+1. Apply for a Harvard ID at Smith Campus Center (at the Campus Services office, 8th floor).  This may take a couple of days to process.  You will need an ID number to set up your email and Cannon accounts.
 
-  2. Claim your Harvard Key. See <http://reference.iam.harvard.edu/>.
+2. Claim your Harvard Key. See <http://reference.iam.harvard.edu/>.
 
-  3. Get the DUO smartphone app for two-step verification. See <http://huit.harvard.edu/twostep>.
+3. Get the DUO smartphone app for two-step verification. See <http://huit.harvard.edu/twostep>.
 
-  4. Connect to the Harvard Secure network following <https://getonline.harvard.edu>.
+4. Connect to the Harvard Secure network following <https://getonline.harvard.edu>.
 
-  5. [Request a Cannon account](https://docs.rc.fas.harvard.edu/kb/how-do-i-get-a-research-computing-account/) with FAS Research Computing (FASRC).
+5. [Request a Cannon account](https://docs.rc.fas.harvard.edu/kb/how-do-i-get-a-research-computing-account/) with FAS Research Computing (FASRC).
 
-  6. [Set up OpenAuth for two-factor authentication](https://docs.rc.fas.harvard.edu/kb/openauth/) once your Cannon account is approved.  You can use a smartphone app such as DUO, Google Authenticator, or similar to display the verification code.
+6. [Set up OpenAuth for two-factor authentication](https://docs.rc.fas.harvard.edu/kb/openauth/) once your Cannon account is approved.  You can use a smartphone app such as DUO, Google Authenticator, or similar to display the verification code.
 
-  7. Familiarize yourself with the Workflow on Cannon:
-  - View the [Cannon Introductory Training video](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/#4_Review_our_introductory_training).
-  - We also recommend taking an Intoduction to Cannon course (either by Zoom or in-person) the next time it is offered.
-  - Review the [Cannon cluster customs and responsibilities](https://docs.rc.fas.harvard.edu/kb/responsibilities/) document.
+7. Familiarize yourself with the Workflow on Cannon:
+- View the [Cannon Introductory Training video](https://docs.rc.fas.harvard.edu/kb/quickstart-guide/#4_Review_our_introductory_training).
+- We also recommend taking an Intoduction to Cannon course (either by Zoom or in-person) the next time it is offered.
+- Review the [Cannon cluster customs and responsibilities](https://docs.rc.fas.harvard.edu/kb/responsibilities/) document.
+
+8. Email the local GEOS-Chem Support Team (gcst-local [at] g.harvard.edu) and ask to be added to the Harvard-ACMG Slack Channel.
+- [Download the Slack desktop app here](https://slack.com/downloads/)
 
 ## Install the Harvard University VPN for remote access
 
