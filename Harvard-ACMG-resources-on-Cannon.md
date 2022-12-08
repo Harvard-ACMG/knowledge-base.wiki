@@ -21,9 +21,15 @@ $SCRATCH/jacob_lab/
 
 where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. (As of Mar 2020, `$SCRATCH` points to `/n/holyscratch01`, but this could change in the future.) We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
 
-There is a 90 day time limit for files on the `$SCRATCH` disk space and a 100(?) TB limit per group. However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
+****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 100(?) TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
+
+You can use this command at the Unix prompt to check the age of a file or directory:
+```console
+echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
+```
+where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
 ### Long-term storage
 
