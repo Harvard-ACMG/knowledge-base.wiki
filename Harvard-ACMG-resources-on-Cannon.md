@@ -26,7 +26,7 @@ where `$SCRATCH` is a system-defined environment variable that points to the roo
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
 
 You can use this command at the Unix prompt to check the age of a file or directory:
-```console
+```bash
 echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
