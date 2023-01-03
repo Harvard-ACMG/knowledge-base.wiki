@@ -47,11 +47,15 @@ Before you can log into Cannon you must make sure that your PC or Mac has the fo
 
 Please see the [Command line access using a terminal](https://docs.rc.fas.harvard.edu/kb/terminal-access/) page at the FASRC documentation site for details.
 
+#### For MacOS users:
+
 For MacOS: we recommend [XQuartz](https://www.xquartz.org/), which provides X11 server and terminal functionality.  MacOS also comes with its own terminal applications (terminal, iTerm).
 
-For PC: We recommend [MobaXterm](https://mobaxterm.mobatek.net/), which provides both the terminal and the X11 server functionality.
+#### For PC users:
 
-Windows 11 (coming soon) will provide some built-in Linux support with the Windows Subsystem for Linux.
+If you are running Windows 11 (or some newer versions of Windows 10), then you can install the **Windows Subsystem for Linux** (aka WSL).  With WSL, you can run a local Linux session from which you can connect to Cannon.  [Click here for setup instructions]().
+
+Otherwise, we recommend installing [MobaXterm](https://mobaxterm.mobatek.net/), which provides both the terminal and the X11 server functionality.
 
 ### Access Cannon from a Linux-based machine:
 
