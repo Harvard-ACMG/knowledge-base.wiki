@@ -55,7 +55,7 @@ If you wish to use a terminal with more features, you can install [**iTerm2**](h
 
 #### For PC users:
 
-If you are running Windows 11 (or a recent Windows 10 build), the **Windows Subsystem for Linux** will allow you to spin up a local Linux environment from within Windows.  You can then connect to Cannon from the local Linux session.  [Click here for setup instructions]().
+If you are running Windows 11 (or a recent Windows 10 build), the **Windows Subsystem for Linux** will allow you to spin up a local Linux environment from within Windows.  You can then connect to Cannon from the local Linux session.  [Click here for setup instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Installing-the-Windows-Subsystem-for-Linux-(WSL)).
 
 Otherwise, we recommend installing [MobaXterm](https://mobaxterm.mobatek.net/), which provides both the terminal and the X11 server functionality.
 
