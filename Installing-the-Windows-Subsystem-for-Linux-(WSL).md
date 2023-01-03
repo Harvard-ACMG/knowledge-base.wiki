@@ -51,7 +51,7 @@ NOTE: Needs validation!
    xeyes
 ```
 
-5. Copy your [private keys]() to the `~/.ssh` folder.
+5. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
 
 6. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
 ```console
