@@ -7,7 +7,6 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 ## Installation instructions
 NOTE: Needs validation!
 
-
 1. Open Windows Powershell
     - Click on the Windows menu (or hit the Windows key)
     - Type `Powershell` in the search bar
@@ -20,13 +19,14 @@ NOTE: Needs validation!
     PS C:\Users\you> wsl --set-default-version 2
 ```
 
-3. Activate WSL.  You will be prompted to answer some questions (i.e. specify your Linux username, your password, and your super-user password).  
-    - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
-    - NOTE: `your-linux-username` will be replaced by what you specify for your Linux username.)
+3. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).
+ more information about setting up your Linux password.
 ```console 
     PS C:\Users\you> wsl
     your-linux-username@localhost~#
 ```
+    - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
+    - NOTE: `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
 
 3. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
     - NOTE: For clarity, we have omitted the Linux prompts below.  
