@@ -45,7 +45,7 @@ Before you can log into Cannon you must make sure that your PC or Mac has the fo
   1. A terminal application
   2. An X11 server application
 
-Please see the [Command line access using a terminal](https://docs.rc.fas.harvard.edu/kb/terminal-access/) page at the FASRC documentation site for details.
+Please see the [Command line access using a terminal](https://docs.rc.fas.harvard.edu/kb/terminal-access/) page at the FASRC documentation site for detailed instructions on connecting to Cannon from the terminal.
 
 #### For MacOS users:
 
