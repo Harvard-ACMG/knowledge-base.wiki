@@ -43,17 +43,19 @@ Below you will find some important instructions for how to access Cannon remotel
 Before you can log into Cannon you must make sure that your PC or Mac has the following:
 
   1. A terminal application
-  2. An X11 application
+  2. An X11 server application
 
 Please see the [Command line access using a terminal](https://docs.rc.fas.harvard.edu/kb/terminal-access/) page at the FASRC documentation site for details.
 
 #### For MacOS users:
 
-For MacOS: we recommend [XQuartz](https://www.xquartz.org/), which provides X11 server and terminal functionality.  MacOS also comes with its own terminal applications (terminal, iTerm).
+We recommend installing the [**XQuartz**](https://www.xquartz.org/) package.  XQuartz provides both a basic terminal application (**xterm**) and X11 server functionality.  
+
+If you wish to use a terminal with more features, you can install [**iTerm2**](https://iterm2.com/).
 
 #### For PC users:
 
-If you are running Windows 11 (or some newer versions of Windows 10), then you can install the **Windows Subsystem for Linux** (aka WSL).  With WSL, you can run a local Linux session from which you can connect to Cannon.  [Click here for setup instructions]().
+If you are running Windows 11 (or a recent Windows 10 build), the **Windows Subsystem for Linux** will allow you to spin up a local Linux environment from within Windows.  You can then connect to Cannon from the local Linux session.  [Click here for setup instructions]().
 
 Otherwise, we recommend installing [MobaXterm](https://mobaxterm.mobatek.net/), which provides both the terminal and the X11 server functionality.
 
