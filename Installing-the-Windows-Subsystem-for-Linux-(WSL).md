@@ -4,7 +4,10 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 - Windows 11 (or later)
 - Windows 10 version 2004 (build #19041) and later
 
-## Installation instructionn
+## Installation instructions
+NOTE: Needs validation!
+
+
 1. Open Windows Powershell
     - Click on the Windows menu (or hit the Windows key)
     - Type `Powershell` in the search bar
@@ -17,13 +20,17 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
     PS C:\Users\you> wsl --set-default-version 2
 ```
 
-3. Activate WSL.  You will be prompted to answer some questions (i.e. specify your Linux username, your password, and your super-user password).  You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  (NOTE: `your-linux-username` will be replaced by what you specify for your Linux username.)
+3. Activate WSL.  You will be prompted to answer some questions (i.e. specify your Linux username, your password, and your super-user password).  
+    - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
+    - NOTE: `your-linux-username` will be replaced by what you specify for your Linux username.)
 ```console 
     PS C:\Users\you> wsl
     your-linux-username@localhost~#
 ```
 
-3. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  (NOTE: For clarity, we have omitted the Linux prompts below.  Also comments beginning with # after each command are provided but you don't have to type them.)
+3. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
+    - NOTE: For clarity, we have omitted the Linux prompts below.  
+    - NOTE: Comments beginning with `#` after each command are listed, but you don't have to type these.
 ```console
     sudo apt update -y && sudo apt upgrade -y     # Get the latest packages from Ubuntu
     sudo apt install -y git-gui                   # Git GUI (NOTE: Git is installed by default)
@@ -39,6 +46,28 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
     sudo apt install -y gnu-emacs                 # Emacs editor (useful for editing configuration files)
 ```
 
-   
+4. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
+```console
+   xeyes
+```
 
+5. Copy your [private keys]() to the `~/.ssh` folder.
 
+6. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
+```console
+wsl --shutdown
+```
+
+## Connection instructions
+
+1. If WSL is not running then open a Windows PowerShell (see above) and type:
+```console
+PS C:\Users\you> wsl
+```
+
+2. To log in to Cannon, type:
+```console
+ssh your-Cannon-username@login.rc.fas.harvard.edu
+```
+
+3. Once you have logged into Cannon you can load your software modules as described here, etc.
