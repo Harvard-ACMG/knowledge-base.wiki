@@ -5,21 +5,29 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 - Windows 10 version 2004 (build #19041) and later
 
 ## Installation instructions
-NOTE: Needs validation!
 
 1. Open Windows Powershell
     - Click on the Windows menu (or hit the Windows key)
     - Type `Powershell` in the search bar
     - Click on `Run as administrator`
 
-2. Type the following at the PowerShell command line to install WSL with Ubuntu Linux.  (Note `you` will be replaced by your Windows username in the PowerShell prompt.)
+2. Type the following at the PowerShell command line to install WSL with Ubuntu Linux.
+    - NOTE: `your-windows-username` in the PowerShell prompt will be replaced by your Windows login name.
 ```console
-    PS C:\Users\you> wsl --install -d ubuntu
-    PS C:\Users\you> wsl --update
-    PS C:\Users\you> wsl --set-default-version 2
+    PS C:\Users\your-windows-username> wsl --install -d ubuntu
 ```
 
-3. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).
+3. After the installation completes, make sure you are running WSL version 2:
+```console
+    PS C:\Users\your-windows-username> wsl --set-default-version 2
+```
+
+4. Also make sure to get any recent updates:
+```console
+    PS C:\Users\your-windows-username> wsl --update
+```
+
+5. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).
  more information about setting up your Linux password.
 ```console 
     PS C:\Users\you> wsl
@@ -28,7 +36,7 @@ NOTE: Needs validation!
     - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
     - NOTE: `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
 
-3. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
+6. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
     - NOTE: For clarity, we have omitted the Linux prompts below.  
     - NOTE: Comments beginning with `#` after each command are listed, but you don't have to type these.
 ```console
@@ -46,14 +54,14 @@ NOTE: Needs validation!
     sudo apt install -y gnu-emacs                 # Emacs editor (useful for editing configuration files)
 ```
 
-4. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
+7. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
 ```console
    xeyes
 ```
 
-5. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
+8. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
 
-6. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
+9. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
 ```console
 wsl --shutdown
 ```
