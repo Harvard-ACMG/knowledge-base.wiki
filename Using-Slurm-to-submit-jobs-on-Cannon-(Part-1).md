@@ -4,19 +4,35 @@ We also recommend that you read the [Running Jobs](https://docs.rc.fas.harvard.e
 
 ## Where will I run my jobs?
 
-### The HUCE climate partitions
+### The SEAS partitions
 
-The Harvard University Center for the Enviroment has purchased several dedicated partitions on Cannon for exclusive use by Harvard atmospheric and climate modeling groups.  These [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) have no time and memory limits, and are where you should run 
+As of Jan 1, 2023, all of the hardware owned by PIs in Harvard-SEAS has been pooled together into the following partitions:
 
-For most jobs, we recommmend the using `huce_intel` partition, which consists of Intel Haswell and Broadwell CPUs. This should be fine for most purposes.
+- **seas_compute**: Approximately 5000 compute cores.  Suitable for GEOS-Chem and/or GCHP simulations.
+- **seas_gpu**: Approximately 2500 Graphical Processor Units (GPUs).  Suitable for Machine Learning and related applications.
 
-For more intensive modeling needs (or when `huce_intel` is busy), consider using the `huce_cascade` partition.  This partition contains Intel Cascade Lake CPUs (which are newer and faster than the ones on `huce_intel`).
+For more information, please see the [SEAS compute resources](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) page at the FASRC documentation site.
 
-While it is possible to start interactive sessions in the `huce_intel` or `huce_cascade` partitions, this will likely increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/), which may cause your jobs to to take longer to start. For this reason, we recommend using the `test` partition for all interactive sessions.
+### The test partition
+
+Interactive jobs (useful for compiling GEOS-Chem or running interactive data analysis or plotting code) may be submitted to any partition.  But using the **seas_compute** partition for interactive jobs might result in long wait times. It might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/), which may cause your jobs to to take longer to start. For this reason, we recommend using the **test** partition for all interactive sessions.  Test has a CPU limit of 8 cores and a time limit of 6 hours.
 
 ### Other available partitions
 
 Cannon has other partitions [(described here in detail)](<https://docs.rc.fas.harvard.edu/kb/running-jobs/#Slurm_partitions>) that you can use.  However, your job will be competing for resources with users across the entire Cannon cluster.
+
+### IMPORTANT: The HUCE partitions are now obsolete!
+
+As of Jan 1, 2023, all of the computational cores in the [Harvard University Center for the Environment (HUCE) partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/]), including
+
+- **huce_intel**
+- **huce_intel_priority**
+- **huce_cascade**
+- **huce_cascade_priority**
+
+have now been folded into **seas_compute**.  You should use **seas_compute** in your run scripts instead of the huce_partitions listed above.
+
+There is a 6 month grace period to allow Cannon users to modify their job scripts.  After June 2023, the HUCE partitions will no longer accept jobs; use **seas_compute** instead
 
 ## Useful SLURM commands
 
