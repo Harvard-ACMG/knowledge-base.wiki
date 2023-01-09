@@ -1,5 +1,7 @@
 The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install) allows you to run a Linux session from within your Windows environment. 
 
+NOTE: These instructions need validation!
+
 ## Prerequisites
 - Windows 11 (or later)
 - Windows 10 version 2004 (build #19041) and later
@@ -65,6 +67,24 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 ```console
 wsl --shutdown
 ```
+## Additional setup steps
+
+1. Define the `LANG` environment variable in your `C:\Linux\Ubuntu\home\YOUR-LINUX-USERNAME\.bash_profile` system startup file.  For example, if you are in the US, you would use:
+```bash
+    # Also set the language to be persistent
+    export LANG=en_US
+```
+See <https://www.tecmint.com/set-system-locales-in-linux/> for more examples.
+
+2. Tell Windows that it should do the graphical rendering locally.  Otherwise the rendering will be done on the remote machine, which will incur a noticeable latency.  Add these lines to your `.bash_profile` file:
+
+```bash
+    # Tell X11 programs to render on Windows, not linux, side
+    # (cf https://docs.mesa3d.org/envvars.html)
+    export LIBGL_ALWAYS_INDIRECT=1
+```
+
+3. Add an exception to your antivirus software for WSL.  Otherwise, your antivirus software will attempt to continually scan data packets flowing into and out of your Linux session, which can cause heavy latency.  [See this post for more information](https://medium.com/@leandrocrs/speeding-up-wsl-i-o-up-than-5x-fast-saving-a-lot-of-battery-life-cpu-usage-c3537dd03c74).
 
 ## Connection instructions
 
@@ -78,4 +98,4 @@ PS C:\Users\you> wsl
 ssh your-Cannon-username@login.rc.fas.harvard.edu
 ```
 
-3. Once you have logged into Cannon you can load your software modules as described here, etc.
+3. Once you have logged into Cannon you can load your software modules as you normally would.
