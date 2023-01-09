@@ -2,7 +2,7 @@ This page summarizes resources available to Harvard-ACMG group members.  We also
 
 ## Dedicated partitions
 
-Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the [HUCE Partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/s/slurm#the_huce_climate_partitions).  These partitions have no memory or time limits, and can support long model simulations.
+Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the [SEAS Partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/).  These partitions have no memory or time limits, and can support long model simulations or data processing jobs.
 
 ## Storage space
 
