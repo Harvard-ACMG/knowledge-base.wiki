@@ -15,7 +15,9 @@ For more information, please see the [SEAS compute resources](https://docs.rc.fa
 
 ### The test partition
 
-Interactive jobs (useful for compiling GEOS-Chem or running interactive data analysis or plotting code) may be submitted to any partition.  But using the **seas_compute** partition for interactive jobs might result in long wait times. It might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/), which may cause your jobs to to take longer to start. For this reason, we recommend using the **test** partition for all interactive sessions.  Test has a CPU limit of 8 cores and a time limit of 6 hours.
+You can submit interactive jobs (i.e. a command-line window on a computational node) to any partition.  Interactive jobs are particularly useful for compiling GEOS-Chem and/or GCHP, or for running interative data analysis/plotting code. 
+
+Submitting your interactive jobs to the **seas_compute** partition might result in long wait times, and might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/). For this reason, we recommend using the **test** partition for all interactive sessions.  The **test** partition allows you to use up to 8 computational cores for up to 6 hours at a time.
 
 ### Other available partitions
 
