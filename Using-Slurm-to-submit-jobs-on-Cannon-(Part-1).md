@@ -15,7 +15,7 @@ For more information, please see the [SEAS compute resources](https://docs.rc.fa
 
 ### The test partition
 
-You can submit interactive jobs (i.e. a command-line window on a computational node) to any partition.  Interactive jobs are particularly useful for compiling GEOS-Chem and/or GCHP, or for running interative data analysis/plotting code. 
+You can submit [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) (i.e. a command-line window on a computational node) to any partition.  Interactive jobs are particularly useful for compiling GEOS-Chem and/or GCHP, or for running interative data analysis/plotting code. 
 
 Submitting your interactive jobs to the **seas_compute** partition might result in long wait times, and might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/). For this reason, we recommend using the **test** partition for all interactive sessions.  The **test** partition allows you to use up to 8 computational cores for up to 6 hours at a time.
 
@@ -34,7 +34,7 @@ As of Jan 1, 2023, all of the computational cores in the [Harvard University Cen
 
 have now been folded into **seas_compute**.  You should use **seas_compute** in your run scripts instead of the huce_partitions listed above.
 
-There is a 6 month grace period to allow Cannon users to modify their job scripts.  After June 2023, the HUCE partitions will no longer accept jobs; use **seas_compute** instead
+There is a 6 month grace period to allow Cannon users to modify their job scripts.  After June 2023, the HUCE partitions will no longer accept jobs; use **seas_compute** instead.
 
 ## Useful SLURM commands
 
