@@ -4,11 +4,11 @@ Recall that the **seas_compute** and **seas_gpu** partitions have no time or mem
 
 Also note that the group is allocated 100 TB in `/n/holyscratch01/jacob_lab`, so please be aware of the disk space you are using and remove or archive files as soon as possible. 
 
-Some useful aliases for checking the available nodes and CPUs on the SEAS partitions and disk space can be found in [our sample .bashrc file](https://github.com/Harvard-ACMG/cannon-env/blob/main/root/.bashrc):
+Some useful aliases for checking the available nodes and CPUs on the [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) and disk space can be found in [our sample .bashrc file](https://github.com/Harvard-ACMG/cannon-env/blob/main/root/.bashrc):
 
 ```
 # List all jobs running by user (e.g. "sq -u $USER") or
-# partition (e.g. "sq -p huce_cascade")
+# partition (e.g. "sq -p seas_compute")
 alias sq="squeue --format='%.10i %.10P %.10j %.10u %.10a %.2t %.10M %.6D %.6C %R'"
 alias squ="sq -u $USER"
 
