@@ -1,4 +1,4 @@
-Please see the FASRC documentation on how to transfer data to/from Cannon with Globus.  This can be significantly faster than FTP.
+Please see the FASRC documentation on how to transfer data to/from Cannon with Globus.  This can be significantly faster than FTP transfer.
 
 - https://docs.rc.fas.harvard.edu/kb/globus-file-transfer/
 
