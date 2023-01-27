@@ -29,14 +29,14 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 
   - Harvard-ACMG local resources
     - [View the specialties of Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit?usp=sharing) (and add your specialties here!)
+    - [Transfer files to and from Cannon with Globus](https://github.com/Harvard-ACMG/knowledge-base/wiki/Transfer-files-to-and-from-Cannon-with-Globus)
     - [Access local printers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Accessing-local-printers)
     - [Subscribe to email lists](https://github.com/Harvard-ACMG/knowledge-base/wiki/Subscribe-to-email-lists)
     - [Book the Jacob-group conference Room (P110E)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Book-a-meeting-in-the-Jacob-group-conference-room-(Pierce-110E))
     - [Book a classroom in SEAS](https://www.seas.harvard.edu/service-center/room-reservations)
     - [Add new links to external documents on this wiki](https://github.com/Harvard-ACMG/knowledge-base/wiki/Adding-links-to-external-documents)
-    - [File transfer with Globus](https://docs.rc.fas.harvard.edu/kb/globus-file-transfer/)
 
- - Education materials for mentoring undergraduates
+  - Education materials for mentoring undergraduates
 
   - [Whom may I contact for assistance?](https://github.com/Harvard-ACMG/knowledge-base/wiki/Whom-can-I-contact-for-assistance%3F)
 
