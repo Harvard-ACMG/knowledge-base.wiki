@@ -28,6 +28,11 @@ where `$SCRATCH` is a system-defined environment variable that points to the roo
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
+If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+```bash
+lfs quota -hg jacob_lab $SCRATCH
+```
+
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
 
 You can use this command at the Unix prompt to check the age of a file or directory:
@@ -35,11 +40,6 @@ You can use this command at the Unix prompt to check the age of a file or direct
 echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
-
-If you plan on downloading large amounts of data you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
-```bash
-lfs quota -hg jacob_lab $SCRATCH
-```
 
 ### Long-term storage
 
