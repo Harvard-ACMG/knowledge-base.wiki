@@ -33,6 +33,11 @@ If you plan on storing large amounts of data, even for just a short time period,
 lfs quota -hg jacob_lab $SCRATCH
 ```
 
+If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
+```bash
+du -sh *
+```
+
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
 
 You can use this command at the Unix prompt to check the age of a file or directory:
