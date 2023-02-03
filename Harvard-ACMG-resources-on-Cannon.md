@@ -16,7 +16,6 @@ You can check the quota for your home directory, including how much space you ar
 df -h ~
 ```
 
-
 ### Shared scratch storage
 
 The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs. The Jacob Group has shared scratch storage located in:
@@ -27,7 +26,7 @@ $SCRATCH/jacob_lab/
 
 where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of Jan 2023, `$SCRATCH` points to `/n/holyscratch01`, but this could change in the future. We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
 
-****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 100(?) TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
+****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
 
@@ -40,11 +39,6 @@ where FILENAME is the file or directory that you wish to test.  This may help yo
 If you plan on downloading large amounts of data you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
 lfs quota -hg jacob_lab $SCRATCH
-```
-
-You can also see how much storage you are using with this command:
-```bash
-lfs quota -hu YOUR-USERNAME $SCRATCH
 ```
 
 ### Long-term storage
