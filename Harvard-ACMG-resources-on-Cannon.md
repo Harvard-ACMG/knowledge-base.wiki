@@ -13,7 +13,7 @@ home directory by typing `file ~username`, filling in the username of the person
 
 You can check the quota for your home directory, including how much space you are using, with the following command from anywhere on Cannon:
 ```bash
-du -h ~
+df -h ~
 ```
 
 
