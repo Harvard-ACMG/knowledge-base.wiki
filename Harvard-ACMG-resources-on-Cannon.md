@@ -1,4 +1,4 @@
-This page summarizes resources available to Harvard-ACMG group members.  We also recommend that you read the [Cluster Storage](https://docs.rc.fas.harvard.edu/kb/cluster-storage/) page on the FASRC documentation site.
+This page summarizes resources available to Harvard-ACMG group members on the FAS Research Computing Cannon (FASRC) cluster.  See also the [Cluster Storage](https://docs.rc.fas.harvard.edu/kb/cluster-storage/) page on the FASRC documentation site.
 
 ## Dedicated partitions
 
@@ -11,6 +11,12 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
 home directory by typing `file ~username`, filling in the username of the person whose directory you are looking for.
 
+You can check the quota for your home directory, including how much space you are using, with the following command from anywhere on Cannon:
+```bash
+du -h ~
+```
+
+
 ### Shared scratch storage
 
 The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs. The Jacob Group has shared scratch storage located in:
@@ -19,7 +25,7 @@ The home directory may be sufficient for most tasks. However, if your job will p
 $SCRATCH/jacob_lab/
 ```
 
-where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. (As of Mar 2020, `$SCRATCH` points to `/n/holyscratch01`, but this could change in the future.) We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of Jan 2023, `$SCRATCH` points to `/n/holyscratch01`, but this could change in the future. We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 100(?) TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
@@ -30,6 +36,16 @@ You can use this command at the Unix prompt to check the age of a file or direct
 echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
+
+If you plan on downloading large amounts of data you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+```bash
+lfs quota -hg jacob_lab $SCRATCH
+```
+
+You can also see how much storage you are using with this command:
+```bash
+lfs quota -hu YOUR-USERNAME $SCRATCH
+```
 
 ### Long-term storage
 
