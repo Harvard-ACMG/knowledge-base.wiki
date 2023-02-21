@@ -62,7 +62,7 @@ By this point you should have done the following:
 
 Now you need to copy the public key to each Linux machine (or cluster) where we'd like to login. Let's assume we want to login to the Cannon cluster, but this 
 
-Log in to Cannon from your terminal application.  (You will be asked to type your [password and verification code]([Two-factor authentication on Cannon](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#two-factor-authentication-on-cannon).)   Then type:
+Log in to Cannon from your terminal application.  You will be asked to type your [password and two-factor verification code](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#two-factor-authentication-on-cannon).   Then type:
 
     cd ~/.ssh
     emacs authorized_keys 
