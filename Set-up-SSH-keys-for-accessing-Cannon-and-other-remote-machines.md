@@ -126,8 +126,8 @@ The settings in the SSH configuration follow do the following:
 
 ## Two-factor authentication on Cannon
 
-If you have set up your public and private SSH keys properly, you would not normally be asked to type your password when logging into an external computer system.  (If you have defined a passphrase with your private SSH key, you will only be asked to supply that the first time you use `ssh -YA` after rebooting your PC or Mac).
+If you have set up your public and private SSH keys properly, you will not be asked to type your password when logging into an external computer system.  You would, of course, still need to type the passphrase that is attached to your private SSH key (usually the first time you use `ssh` after rebooting your local PC or Mac).
 
-Because Cannon uses [two-factor authentication (2FA) via OpenAuth](https://docs.rc.fas.harvard.edu/kb/openauth/?seq_no=2), you will be asked to type your password and verification code every time you log in. The verification code can be displayed via Duo Mobile or the desktop OpenAuth app.  You will be given 3 tries to successfully type your password and verification code.  After the 3rd try, you will be locked out for a period of 10 minutes. 
+But because Cannon uses [two-factor authentication (2FA) via OpenAuth](https://docs.rc.fas.harvard.edu/kb/openauth/?seq_no=2), you will always be asked to type your password and verification code at each login. The verification code can be displayed via Duo Mobile or the desktop OpenAuth app.  You will be given 3 tries to successfully type your password and verification code.  After the 3rd try, you will be locked out for a period of 10 minutes. 
 
-When you connect from Cannon to a second remote machine (assuming you have stored your public SSH key on the second machine), then you will not be asked to type your password again (unless the `ssh-agent` program is not working properly).
+When you connect from Cannon to a second remote machine (assuming you have stored your public SSH key on the second machine), then you should not be asked to type your password again.  The only exception to this would be when the `ssh-agent` is not running (i.e. you typed `ssh -Y` instead of `ssh -YA`).
