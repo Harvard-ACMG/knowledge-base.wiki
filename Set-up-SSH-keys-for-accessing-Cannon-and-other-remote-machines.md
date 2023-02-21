@@ -123,3 +123,11 @@ The settings in the SSH configuration follow do the following:
   - `ForwardAgent yes`: Enables SSH agent forwarding.  When you log in from a PC or Mac to Cannon, and then log in from Cannon to a third machine, then the private key will be forwarded.  As long as you have the public key on the third machine, you should be able to log into the third machine without having to retype your password.
 
   - `ForwardX11Trusted yes`: Enables trusted X11 forwarding.  If you log into Cannon with `ssh -Y`, then you can open X11 applications such as `xterm`, `emacs`, `ncview`, etc.
+
+## Two-factor authentication on Cannon
+
+If you have set up your public and private SSH keys properly, you should not be asked for a password when logging into an external computer system.  (If you have defined a passphrase with your private SSH key, you will only be asked to supply that the first time you use `ssh -YA` after rebooting your PC or Mac).
+
+However, Cannon is a little different.  Because Cannon uses [two-factor authentication (2FA) via OpenAuth](https://docs.rc.fas.harvard.edu/kb/openauth/?seq_no=2), you will be asked to type your password and verification code every time you log in. The verification code can be displayed via Duo Mobile or the desktop OpenAuth app.
+
+If you are connecting from Cannon to another machine where you have stored your public SSH key, then you should not be asked to type your password again.  The `ssh-agent` program should take care of forwarding your private SSH key information through Cannon to the other machine.
