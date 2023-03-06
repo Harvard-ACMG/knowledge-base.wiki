@@ -35,6 +35,7 @@ Here are the steps that you will need to take in order to get an computer accoun
 
 8. Email the local GEOS-Chem Support Team (gcst-local [at] g.harvard.edu) and ask to be added to the Harvard-ACMG Slack Channel.
     - [Download the Slack desktop app here](https://slack.com/downloads/)
+    - Let the GCST know the email address that you used to set up your Slack account.
 
 ## Install the Harvard University VPN for remote access
 
