@@ -18,11 +18,9 @@ $ df -h ~
 
 ### Shared scratch storage
 
-The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs. The Jacob Group has scratch space set aside on main in two locations, as described below:
+The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs.
 
-#### Space on the common scratch disk
-
-ACMG members have access of  150 TB of shared scratch space in the directory:
+ACMG members have access of 150 TB of shared scratch space in the directory:
 
 ```console
 $SCRATCH/jacob_lab/
@@ -50,7 +48,7 @@ $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
-#### Private scratch and/or storage space
+### Private scratch and/or storage space
 
 ACMG members have an additional 145 TB of scratch and/or storage space in the directory:
 
