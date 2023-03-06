@@ -1,8 +1,10 @@
 This page summarizes resources available to Harvard-ACMG group members on the FAS Research Computing Cannon (FASRC) cluster.  See also the [Cluster Storage](https://docs.rc.fas.harvard.edu/kb/cluster-storage/) page on the FASRC documentation site.
 
-## The SEAS partitions
+## Partitions
 
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the [SEAS Partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/).  These partitions have no memory or time limits, and can support long model simulations or data processing jobs.  We recommend using `seas_compute` for GEOS-Chem jobs and `seas_gpu` for machine learning applications or other GPU-suited tasks.
+
+For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)) (i.e. compiling, plotting, etc.), we recommend using the `test` partition.  You can use up to 8 computational cores for up to 6 hours at a time. 
 
 ## Storage space
 
