@@ -22,7 +22,7 @@ $ df -h ~
 
 ### Shared scratch storage
 
-The [home directory(https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs.
+The [home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs.
 
 ACMG members have access of 150 TB of shared scratch space in the directory:
 
