@@ -92,7 +92,7 @@ Each Jacob Group user has a folder (or can create a folder) in that location wit
 ## Shared data directories
 
 The GEOS-Chem data directories are located at:
-```
+```console
 /n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
 The first time you create a GEOS-Chem run directory, you will be asked to supply this path.  It will be stored in your `~/.geoschem/config` file for subsequent use.
