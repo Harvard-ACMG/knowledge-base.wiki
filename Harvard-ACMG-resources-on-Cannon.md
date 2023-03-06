@@ -57,7 +57,7 @@ ACMG members have an additional 145 TB of scratch and/or storage space in the di
 ```console
 $ /n/holylfs05/LABS/jacob_lab
 ```
-We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
 
 Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Space on the common scratch disk) described above, data files placed here will not be automatically removed if they are older than 90 days.  Whatever data you place in this directory structure will remain in place until you manually remove it.
 
