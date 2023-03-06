@@ -65,7 +65,7 @@ We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/YOUR-
 
 Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
 
-The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running analytical inversions or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
 $ lfs quota -hg jacob_lab /n/holylfs05/LABS/jacob_lab
 ```
