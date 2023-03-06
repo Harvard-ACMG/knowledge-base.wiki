@@ -11,6 +11,22 @@ Each GEOS-Chem Classic or GCHP run directory that you create will contain sample
 
   - GCHP run script [GCHP run](https://github.com/geoschem/geos-chem/blob/main/run/GCHP/runScriptSamples/operational_examples/harvard_gcst/gchp.run)
 
+### Force your job to run on a certain type of CPU
+
+The `seas_compute` partition consists of nodes with different CPU types.  Normally, your job will run on whichever node frees up first.  If you wish to restrict your run to a specific CPU type, add one of these commands to the top of your run script:
+
+```bash
+#SBATCH --constraint=haswell
+#SBATCH --constraint=broadwell
+#SBATCH --constraint=cascadelake
+#SBATCH --constraint=skylake
+#SBATCH --constraint=icelake
+```
+This will tell SLURM not to run your job until a node with your desired CPU type frees up. This may result in longer wait times. Also, if there are no nodes of a given CPU type in the `seas_compute` partition, your job will not run.  
+
+- The former `huce_intel` partition (now part of `seas_compute`) contained mostly `haswell` and `broadwell` CPUs.
+- The former `huce_cascade` partition (now part of `seas_compute`) contained exclusively `cascadelake` CPUs.
+
 ### Submit a batch job
 
 You can use the Slurm `sbatch` command to submit a batch job:
