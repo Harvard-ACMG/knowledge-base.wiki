@@ -13,14 +13,18 @@ home directory by typing `file ~username`, filling in the username of the person
 
 You can check the quota for your home directory, including how much space you are using, with the following command from anywhere on Cannon:
 ```bash
-df -h ~
+$ df -h ~
 ```
 
 ### Shared scratch storage
 
-The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs. The Jacob Group has shared scratch storage located in:
+The home directory may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs. The Jacob Group has scratch space set aside on main in two locations, as described below:
 
-```
+#### Space on the common scratch disk
+
+ACMG members have access of  150 TB of shared scratch space in the directory:
+
+```console
 $SCRATCH/jacob_lab/
 ```
 
@@ -30,33 +34,56 @@ where `$SCRATCH` is a system-defined environment variable that points to the roo
 
 If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
-lfs quota -hg jacob_lab $SCRATCH
+$ lfs quota -hg jacob_lab $SCRATCH
 ```
 
 If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
 ```bash
-du -sh *
+$ du -sh *
 ```
 
 NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
 
 You can use this command at the Unix prompt to check the age of a file or directory:
 ```bash
-echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
+$ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
+#### Private scratch and/or storage space
+
+ACMG members have an additional 145 TB of scratch and/or storage space in the directory:
+
+```console
+$ /n/holylfs05/LABS/jacob_lab
+```
+We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+
+Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Space on the common scratch disk) described above, data files placed here will not be automatically removed if they are older than 90 days.  Whatever data you place in this directory structure will remain in place until you manually remove it.
+
+The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running analytical inversions or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+```bash
+$ lfs quota -hg jacob_lab /n/holylfs05/LABS/jacob_lab
+```
+
+If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
+```bash
+$ du -sh *
+```
+
 ### Long-term storage
 
-The Jacob Group has long-term storage space in:
-```
+The Jacob Group has 40 TB of long-term storage space in:
+```console
 /n/jacob_lab/Lab/seasasfs02
 ```
 which may also be reached by this path:
-```
+```console
 /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasasfs02/
 ```
-Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up.
+Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up. 
+
+NOTE: You should only use the `/n/jacob_lab/Lab/seasasfs02` disk for storage.  Because this space is on an Dell/EMC Isilon disk, it is significantly slower to access than your home directory or scratch directories (which are Lustre disks).  
 
 ## Shared data directories
 
