@@ -84,6 +84,8 @@ For more information, please see our chapters on [Startup Scripts](cannon-enviro
 
 See the SEAS Office of Computing [web services page](https://www.seas.harvard.edu/office-computing/web-services) for instructions on setting up a SEAS-based website where you can display your research.
 
+You may also set up a website via [GitHub Pages](https://pages.github.com/), using a pre-defined template that you can customize. 
+
 ## Sign up for email lists
 
 See our [Subscribe to Email Lists](email-lists.md) page for more information how to sign up for the Harvard-ACMG GEOS-Chem email lists.  You can also ask the GEOS-Chem Support Team to assist you with this.
