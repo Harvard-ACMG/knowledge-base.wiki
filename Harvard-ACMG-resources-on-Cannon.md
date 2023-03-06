@@ -9,7 +9,11 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 ### Home directory
 
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
-home directory by typing `file ~username`, filling in the username of the person whose directory you are looking for.
+home directory by typing 
+```console
+$ file ~username
+```
+filling in the username of the person whose directory you are looking for.
 
 You can check the quota for your home directory, including how much space you are using, with the following command from anywhere on Cannon:
 ```bash
