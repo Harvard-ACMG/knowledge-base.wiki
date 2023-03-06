@@ -77,7 +77,7 @@ $ du -sh *
 
 ### Long-term storage
 
-The Jacob Group has 40 TB of long-term storage space in:
+ACMG members have access to 40 TB of long-term storage space in:
 ```console
 /n/jacob_lab/Lab/seasasfs02
 ```
