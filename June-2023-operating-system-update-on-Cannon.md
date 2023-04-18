@@ -83,7 +83,7 @@ The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [
 
 If you have never downloaded the cannon-env repository, type:
 ```console
-$ git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
+git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
 ```
 
 Or if you already have a clone of the cannon-env repository, then navigate to it
