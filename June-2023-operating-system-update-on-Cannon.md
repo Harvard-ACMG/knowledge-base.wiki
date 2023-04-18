@@ -15,7 +15,7 @@ FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-v
 
 ### How does the OS switch affect me?
 
-All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use updated software modules instead.  See below for details.
+All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#modules-tested-with-geos-chem-under-rocky-linux) instead.
 
 FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
 
@@ -110,4 +110,25 @@ You can copy or link these files to a convenient location (such as your home dir
 
 ## Using the RockyLinux test cluster
 
-Follow these steps if you wish to 
+Follow these steps if you wish to use the RockyLinux test cluster to test your software.
+
+1. Open a new terminal window from your PC or Mac.  **DO NOT LOG IN FROM ANOTHER CANNON NODE** (this will cause module conflicts).
+
+2. SSH into the RockyLogin test cluster.  Replace `USERNAME` with your Cannon username.
+   ```console
+   ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
+   ```
+   The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
+
+3. The RockyLogin cluster is composed of nodes with AMD CPUs (which we do not use for GEOS-Chem and GCHP).  Instead, open an interactive session on the `rocky` partition.  This will put you onto a node with Intel CPUs that is running RockyLinux.
+   ```console
+   salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
+   ```
+
+4. Source one of the environment files listed above, such as:
+   ```console
+   source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
+   ```
+   If you wish to use GCHP, make sure you use one of the GCHP environment files above.
+
+At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
