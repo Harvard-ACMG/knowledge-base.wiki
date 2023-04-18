@@ -37,9 +37,43 @@ GEOS-Chem and GCHP have been compiled using the following software modules:
 
 ### With GNU Compiler Collection 10.2.0
 
-Use these commands:
+Use these commands to load RockyLinux modules built with the GNU Compiler Collection 10.2.0:
+
+```console
+module purge                                  # Unload all prior loaded modules
+module load gcc/10.2.0-fasrc01                # GNU compilers v. 10.2.0
+module load openmpi/4.1.0-fasrc01             # OpenMPI (needed for netCDF and GCHP)
+module load netcdf-fortran/4.5.3-fasrc01      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
+module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
+```
+Then type `module list` to get a listing of modules that have been loaded:
+```console
+Currently Loaded Modules:
+  1) gmp/6.2.1-fasrc01    4) gcc/10.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.5.3-fasrc01
+  2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
+  3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
+```
 
 ### With GNU Compiler Collection 12.2.0
+
+Use these commands to load RockyLinux modules built with the GNU Compiler Collection 12.2.0.
+
+```console
+module purge                                  # Unloads all prior loaded modules
+module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
+module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
+module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
+module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
+```
+Then type `module list` to get a listing of all loaded modules:
+```console
+Currently Loaded Modules:
+  1) gmp/6.2.1-fasrc01    4) gcc/10.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.5.3-fasrc01
+  2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
+  3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
+```
 
 ### Environment files
 
@@ -47,4 +81,5 @@ The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [
 
 ```console
 git pull -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
+
 ```
