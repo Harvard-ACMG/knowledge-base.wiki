@@ -29,7 +29,7 @@ FASRC also plans to release a Singularity container with the prior CentOS 7 envi
 
 ### Can I test my own software on RockyLinux before the switchover?
 
-YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  [See below for detailed usage instructions.](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)
+**YES!**  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  [See below for detailed usage instructions.](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)
 
 ## Modules tested with GEOS-Chem under Rocky Linux
 
