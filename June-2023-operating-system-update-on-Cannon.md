@@ -33,7 +33,9 @@ YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.ed
 
 ## Modules tested with GEOS-Chem under Rocky Linux
 
-GEOS-Chem and GCHP have been compiled using the following software modules:
+**NOTE: You must first log into the RockyLinux test cluster (as described below) in order to use the modules listed below.**
+
+GEOS-Chem and GCHP have been compiled with the following software modules on the RockyLinux test cluster.
 
 ### With GNU Compiler Collection 10.2.0
 
@@ -105,3 +107,7 @@ In the `envs` subdirectory you will see 4 environment files;
   - Loads software modules (for GNU 12.2.0) and sets environment variables for GCHP
 
 You can copy or link these files to a convenient location (such as your home directory).  
+
+## Using the RockyLinux test cluster
+
+Follow these steps if you wish to 
