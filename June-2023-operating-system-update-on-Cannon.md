@@ -127,10 +127,11 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
    ```
    The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
 
-3. The RockyLogin cluster is composed of nodes with AMD CPUs (which we do not use for GEOS-Chem and GCHP).  Instead, open an interactive session on the `rocky` partition.  This will put you onto a node with Intel CPUs that is running RockyLinux.
+3. Once you ahve logged in, use this command to start an interactive session on the `rocky` partition.
    ```console
    salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
    ```
+   This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
 
 4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files), such as:
    ```console
