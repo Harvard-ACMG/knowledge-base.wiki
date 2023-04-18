@@ -94,19 +94,26 @@ git checkout rocky-linux
 ```
 
 In the `envs` subdirectory you will see 4 environment files;
-`gcclassic.rocky+gnu10.env`
-  - Loads software modules (for GNU 10.2.0) and sets environment variables for GEOS-Chem Classic
 
-`gchp.rocky+gnu10.env`
-  - Loads software modules (for GNU 10.2.0) and sets environment variables for GCHP
+1. `gcclassic.rocky+gnu10.env`
+    - Loads software modules (for GNU 10.2.0) and sets environment variables for GEOS-Chem Classic
 
-`gcclassic.rocky+gnu12.env`
-  - Loads software modules (for GNU 12.2.0) and sets environment variables for GEOS-Chem Classic
+2. `gchp.rocky+gnu10.env`
+    - Loads software modules (for GNU 10.2.0) and sets environment variables for GCHP
 
-`gchp.rocky+gnu12.env`
-  - Loads software modules (for GNU 12.2.0) and sets environment variables for GCHP
+3. `gcclassic.rocky+gnu12.env`
+    - Loads software modules (for GNU 12.2.0) and sets environment variables for GEOS-Chem Classic
+
+4. `gchp.rocky+gnu12.env`
+    - Loads software modules (for GNU 12.2.0) and sets environment variables for GCHP
 
 You can copy or link these files to a convenient location (such as your home directory).  
+
+To apply the settings contained in an environment file, type 
+```console
+source ENVIRONMENT-FILE-NAME
+```
+where `ENVIRONMENT-FILE-NAME` refers to one of the files listed above.
 
 ## Using the RockyLinux test cluster
 
@@ -125,7 +132,7 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
    salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
    ```
 
-4. Source one of the environment files listed above, such as:
+4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files), such as:
    ```console
    source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
    ```
