@@ -29,7 +29,7 @@ FASRC also plans to release a Singularity container with the prior CentOS 7 envi
 
 ### Can I test my own software on RockyLinux before the switchover?
 
-YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  See the RockyLinux transition guide here: https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/.  Also see the list of modules that the GEOS-Chem Support Team has tested 
+YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  See the RockyLinux transition guide here: .  Also see the list of modules that the GEOS-Chem Support Team has tested 
 
 ## Modules tested with GEOS-Chem under Rocky Linux
 
@@ -139,3 +139,5 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
    If you wish to use GCHP, make sure you use one of the GCHP environment files above.
 
 At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
+
+For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
