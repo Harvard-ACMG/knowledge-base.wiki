@@ -127,7 +127,7 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
    ```
    The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
 
-3. Once you ahve logged in, use this command to start an interactive session on the `rocky` partition.
+3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
    ```console
    salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
    ```
