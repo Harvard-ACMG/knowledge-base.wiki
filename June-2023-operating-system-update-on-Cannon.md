@@ -9,7 +9,7 @@ The operating system on Cannon is slated to be replaced during the annual powerd
 ### Why is this happening?
 
 The current CentOS 7 operating system is going out of support in 2023.  If you want to know the nitty-gritty details, [see this post](https://www.theregister.com/2021/01/26/killing_centos/#:~:text=Interview%20Brian%20Exelbierd%2C%20responsible%20for,refused%20to%20invest%20in%20it). 
-TL;DR: RedHat Linux was acquired by IBM, and didn't want to support the open-source CentOS project any longer.
+(TL;DR: RedHat Linux was acquired by IBM, and didn't want to support the open-source CentOS project any longer.)
 
 FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-vs-centos) 8.7 as the successor operating system to CentOS.  RockyLinux is a stable fork of RedHat Linux and is bitwise identical with CentOS7.
 
@@ -23,7 +23,7 @@ If you have built one or more Conda environments for Python packages, you will n
 
 ### Should I panic?
 
-NO! Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
+**DON'T PANIC!** Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
 
 FASRC also plans to release a Singularity container with the prior CentOS 7 environment.  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
