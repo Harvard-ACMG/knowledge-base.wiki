@@ -17,7 +17,7 @@ FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-v
 
 All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use updated software modules instead.  See below for details.
 
-FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.
+FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
 
 If you have built one or more Conda environments for Python packages, you will need to rebuild these for RockyLinux.
 
@@ -29,6 +29,22 @@ FASRC also plans to release a Singularity container with the prior CentOS 7 envi
 
 ### Can I test my own software on RockyLinux before the switchover?
 
-YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  See the RockyLinux transition guide here: https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/.  Also see the list 
+YES!  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  See the RockyLinux transition guide here: https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/.  Also see the list of modules that the GEOS-Chem Support Team has tested 
 
-## Instructions
+## Modules tested with GEOS-Chem under Rocky Linux
+
+GEOS-Chem and GCHP have been compiled using the following software modules:
+
+### With GNU Compiler Collection 10.2.0
+
+Use these commands:
+
+### With GNU Compiler Collection 12.2.0
+
+### Environment files
+
+The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [cannon-env repository](https://github.com/Harvard-ACMG/cannon-env) containing new environment files for 
+
+```console
+git pull -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
+```
