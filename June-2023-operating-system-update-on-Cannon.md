@@ -122,10 +122,12 @@ Currently Loaded Modules:
 
 In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.  These will be loaded when you source one of the environment files listed above.
 
-| Package | Version | Compiler | Path | Needed for |
-| --------| ------- | -------- | ---- | ---------- |
-| ESMF    | 8.1.1   | GNU 10.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP |
-| ESMF    | 8.1.1   | GNU 12.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP |
+NOTE: In the table below, `<ROOT>` refers to the path `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux`.
+
+| Package | Version | Compiler   | Path                                                 | Needed for |
+| --------| ------- | --------   | ----                                                 | ---------- |
+| ESMF    | 8.1.1   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP       |
+| ESMF    | 8.1.1   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP       |
 
 ## Using the RockyLinux test cluster
 
