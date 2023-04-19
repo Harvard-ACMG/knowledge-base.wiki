@@ -227,7 +227,7 @@ SpeciesConc: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 -------------------------------------------------------------------------------
 StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 ```
-- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 use the same underlying system libraries.
+- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 compilers use the same underlying system libraries.
 
 #### Run 5 vs. Run 4
 - **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using the same compiler.
@@ -271,4 +271,4 @@ SpeciesConc: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 -------------------------------------------------------------------------------
 StateMet: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 ```
-- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 use the same underlying system libraries.
+- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 compilers use the same underlying system libraries.
