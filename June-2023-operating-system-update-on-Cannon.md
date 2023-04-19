@@ -271,7 +271,7 @@ Abs diff : -0.000054
 - The Dev/Ref ratios for O3 varies by +/- 0.003% in zonal means. Other species show similar behavior.
 ![ox_zonal](https://user-images.githubusercontent.com/5880296/233193223-7f0cb958-94f8-42c4-9189-b597bb68d6a7.png)
 
-- **Takeaways:** Using the same compiler on different operating systems causes very small differences in GCHP output. This is probably attributed differences in software libraries between CentOS 7 and RockyLinux 8.1.1.  One note: The ESMF version used on RockyLinux (8.1.1) is newer than that used on CentOS 7.  But the differences observed do not indicate any systematic bias.
+- **Takeaways:** Using the same compiler on different operating systems causes very small differences in GCHP output. This is probably attributed to differences in software libraries between CentOS 7 and RockyLinux 8.1.1.  One note: The ESMF version used on RockyLinux (8.1.1) is newer than that used on CentOS 7.  But the differences observed do not indicate any systematic bias.
 
 #### Run 6 vs. Run 4
 - **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
