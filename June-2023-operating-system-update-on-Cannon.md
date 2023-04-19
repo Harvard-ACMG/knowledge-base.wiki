@@ -168,13 +168,13 @@ The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in ord
 
 ### Setup
 
-The GEOS-Chem Support Team has run the following 1-month benchmark simulations to compare output on RockyLinux vs. CentOS.
+The GEOS-Chem Support Team has run the following 1-month benchmark ("bmk" for short) simulations to compare output on RockyLinux vs. CentOS.
 
-| Run | OS             | Model      | Simulation             | Compiler   | Cores (Nodes) | Notes |
-| --- | --             | -----      | ----------             | --------   | ------------- | ----- |
-| 1   | CentOS 7       | GC Classic | 4x5 fullchem_benchmark | GNU 10.2.0 | 48 (1) | Represents "status quo" on Cannon               |
-| 2   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_benchmark | GNU 10.2.0 | 48 (1) | To check against Run 1 for numerical drift      |
-| 3   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_benchmark | GNU 12.2.0 | 48 (1) | To check against Runs 1 & 2 for numerical drift |
-| 4   | CentOS 7       | GCHP       | c48 fullchem_benchmark | GNU 10.2.0 | 96 (2) | Represents "status quo" on Cannon               |
-| 5   | RockyLinux 8.7 | GCHP       | c48 fullchem_benchmark | GNU 10.2.0 | 96 (2) | To check against Run 4 for numerical drift      |
-| 6   | RockyLinux 8.7 | GCHP       | c48 fullchem_benchmark | GNU 12.2.0 | 96 (2) | To check against Runs 4 & 5 for numerical drift |
+| Run | OS             | Model      | Simulation       | Compiler   | Cores (Nodes) | Notes |
+| --- | --             | -----      | ----------       | --------   | ------------- | ----- |
+| 1   | CentOS 7       | GC Classic | 4x5 fullchem_bmk | GNU 10.2.0 | 48 (1) | Represents "status quo" on Cannon               |
+| 2   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_bmk | GNU 10.2.0 | 48 (1) | To check against Run 1 for numerical drift      |
+| 3   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_bmk | GNU 12.2.0 | 48 (1) | To check against Runs 1 & 2 for numerical drift |
+| 4   | CentOS 7       | GCHP       | c48 fullchem_bmk | GNU 10.2.0 | 96 (2) | Represents "status quo" on Cannon               |
+| 5   | RockyLinux 8.7 | GCHP       | c48 fullchem_bmk | GNU 10.2.0 | 96 (2) | To check against Run 4 for numerical drift      |
+| 6   | RockyLinux 8.7 | GCHP       | c48 fullchem_bmk | GNU 12.2.0 | 96 (2) | To check against Runs 4 & 5 for numerical drift |
