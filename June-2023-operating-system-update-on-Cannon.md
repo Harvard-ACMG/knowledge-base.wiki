@@ -155,3 +155,15 @@ At this point you should be able to build and run GEOS-Chem, GCHP, and other sof
 
 For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
 
+## Validation
+
+The GEOS-Chem Support Team has run the following 1-month benchmark simulations to compare output on RockyLinux vs. CentOS.
+
+| Run | OS             | Model             | Compiler   | Notes                                           |
+| --- | --             | -----             | --------   | --------                                        |
+| 1   | CentOS 7       | GEOS-Chem Classic | GNU 10.2.0 | Represents "status quo" on Cannon               |
+| 2   | RockyLinux 8.7 | GEOS-Chem Classic | GNU 10.2.0 | To check against Run 1 for numerical drift      |
+| 3   | RockyLinux 8.7 | GEOS-Chem Classic | GNU 12.2.0 | To check against Runs 1 & 2 for numerical drift |
+| 4   | CentOS 7       | GCHP              | GNU 10.2.0 | Represents "status quo" on Cannon               |
+| 5   | RockyLinux 8.7 | GCHP              | GNU 10.2.0 | To check against Run 4 for numerical drift      |
+| 6   | RockyLinux 8.7 | GCHP              | GNU 12.2.0 | To check against Runs 4 & 5 for numerical drift |
