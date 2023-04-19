@@ -46,8 +46,11 @@ cd /path/to/cannon-env        # /path/to/cannon-env is the absolute path of your
 git fetch -p https://github.com/Harvard-ACMG/cannon-env
 git checkout rocky-linux 
 ```
-
-In the `envs` subdirectory you will see 4 environment files;
+Then navigate to the `envs` subdirectory:
+```console
+cd envs
+```
+and you will see 4 environment files in this folder:
 
 1. `gcclassic.rocky+gnu10.env`
     - Loads software modules (for GNU compilers 10.2.0) and sets environment variables for GEOS-Chem Classic
@@ -87,7 +90,7 @@ module load netcdf-fortran/4.5.3-fasrc01      # netCDF-Fortran (loads netCDF-C a
 module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
 module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
 ```
-Then type `module list` to get a listing of modules that have been loaded:
+Type `module list` to get a listing of modules that have been loaded:
 ```console
 Currently Loaded Modules:
   1) gmp/6.2.1-fasrc01    4) gcc/10.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.5.3-fasrc01
@@ -97,7 +100,7 @@ Currently Loaded Modules:
 
 ### Core modules for GNU 12.2.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 10.2.0:
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
 ```console
 module purge                                  # Unloads all prior loaded modules
@@ -107,7 +110,7 @@ module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C a
 module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
 module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
 ```
-Then type `module list` to get a listing of all loaded modules:
+Type `module list` to get a listing of all loaded modules:
 ```console
 Currently Loaded Modules:
   1) gmp/6.2.1-fasrc01    4) gcc/12.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.6.0-fasrc02
@@ -119,10 +122,11 @@ Currently Loaded Modules:
 
 In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.
 
-### ESMF (needed for GCHP)
+| Package | Version  | Compiler    | Path  |
+| --------| -------- | ----------- | ----- |
+| ESMF    | 8.1.1    | GNU 10.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` |
+| ESMF    | 8.1.1    | GNU 12.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` |
 
-- **Version:** 8.1.1
-- **Compilers
 
 ## Using the RockyLinux test cluster
 
