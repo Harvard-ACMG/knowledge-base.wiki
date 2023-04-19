@@ -147,7 +147,7 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
    ```
    This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
 
-4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files), such as:
+4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), such as:
    ```console
    source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
    ```
