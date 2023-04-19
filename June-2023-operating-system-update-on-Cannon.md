@@ -182,22 +182,22 @@ In order to answer the above questions, the GEOS-Chem Support Team has run the f
 
 ### Results
 
+We summarize the results of our tests below:
 
 #### Run 2 vs. Run 1 
-
-**Comparison:**
+- **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using the same compiler version.
+- **Results:** 
+- **Takeaways:**
 
 #### Run 3 vs. Run 1
-
-**Ref** GCClassic, GNU 10.2.0, RockyLinux
-
-**Dev** GCClassic, GNU 12.2.0, RockyLinux
+- **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
+- **Results:** 
+- **Takeaways:**
 
 #### Run 3 vs. Run 2
 
 - **Brief description:** Compares GC Classic runs using 2 different compiler versions on RockyLinux.
 - **Results:** 100% identical
-
 ```console
 ################################################################################
 ### Benchmark summary table                                                  ###
@@ -230,8 +230,14 @@ StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 - **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 use the same underlying system libraries.
 
 #### Run 5 vs. Run 4
+- **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using the same compiler.
+- **Results:** 
+- **Takeaways:**
 
 #### Run 6 vs. Run 4
+- **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
+- **Results:** 
+- **Takeaways:**
 
 #### Run 6 vs. Run 5
 - **Brief description:** Compares GCHP runs using 2 different compiler versions on RockyLinux.
