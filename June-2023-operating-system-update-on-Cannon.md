@@ -118,15 +118,14 @@ Currently Loaded Modules:
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
 
-### Locally-built software packages built for RockyLinux
+## Locally-built software packages built for RockyLinux
 
-In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.
+In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.  These will be loaded when you source one of the environment files listed above.
 
-| Package | Version  | Compiler    | Path  |
-| --------| -------- | ----------- | ----- |
-| ESMF    | 8.1.1    | GNU 10.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` |
-| ESMF    | 8.1.1    | GNU 12.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` |
-
+| Package | Version | Compiler | Path | Needed for |
+| --------| ------- | -------- | ---- | ---------- |
+| ESMF    | 8.1.1   | GNU 10.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP |
+| ESMF    | 8.1.1   | GNU 12.2.0  | `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP |
 
 ## Using the RockyLinux test cluster
 
