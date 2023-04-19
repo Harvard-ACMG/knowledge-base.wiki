@@ -197,10 +197,39 @@ In order to answer the above questions, the GEOS-Chem Support Team has run the f
 
 #### Run 3 vs. Run 2
 
-- Ref: GC Classic + **GNU 10.2.0** + RockyLinux
-- Dev: GC Classic + **GNU 12.2.0** + RockyLinux
+- Brief description: Compares GC Classic runs using 2 different compiler versions on RockyLinux.
+- Results: 100% identical
 
+```console
+################################################################################
+### Benchmark summary table                                                  ###
+###                                                                          ###
+### Ref = GCC_rocky_gnu10                                                    ###
+### Dev = GCC_rocky_gnu12                                                    ###
+################################################################################
 
+-------------------------------------------------------------------------------
+AerosolMass: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Aerosols: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Emissions: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+JValues: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Metrics: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+SpeciesConc: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+
+-------------------------------------------------------------------------------
+StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+```
+- Takeaways: Switching GNU compiler versions on RockyLinux 8.7 does not result in any changes.
 
 #### Run 5 vs. Run 4
 
