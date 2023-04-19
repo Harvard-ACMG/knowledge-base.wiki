@@ -246,15 +246,15 @@ Global mass-weighted OH concentration [10^5 molec cm^-3]
 Ref      : 13.16007998549
 Dev      : 13.16022032913
 Abs diff :  0.00014034365
-%   diff :  0.001066
+ %  diff :  0.001066
 
 ------------------------------------------------------------
 CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
 ------------------------------------------------------------
 Ref      :  4.717519
 Dev      :  4.717485
-Abs diff : -0.000034
-%   diff : -0.000722
+Abs diff : -0.000034 
+ %  diff : -0.000722
 
 ------------------------------------------------------------
 CH4 lifetime w/r/t tropospheric OH [years]
@@ -262,7 +262,7 @@ CH4 lifetime w/r/t tropospheric OH [years]
 Ref      :  7.958901
 Dev      :  7.958847
 Abs diff : -0.000054
-%   diff : -0.000684
+ %  diff : -0.000684
 ```
 - The Dev/Ref ratios for O3 varies by +/- 0.01% at the surface.. Other species show similar behavior.
 
