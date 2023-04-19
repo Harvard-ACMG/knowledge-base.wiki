@@ -159,13 +159,22 @@ For more information about the RockyLinux test cluster, see the [FASRC RockyLinu
 
 ## Validation
 
+The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in order to determine:
+
+1. Can GEOS-Chem Classic and GCHP run with the new compilers/software modules for RockyLinux?
+2. Can GCHP run across multiple nodes with the new compilers/software modules for RockyLinux?
+3. What are the magnitude of differences in GEOS-Chem/GCHP runs done on CentOS 7 vs. RockyLinux, with the same compiler?
+4. What are the magnitude of differences in GEOS-Chem/GCHP runs done on RockyLinux, but with different compilers?
+
+### Setup
+
 The GEOS-Chem Support Team has run the following 1-month benchmark simulations to compare output on RockyLinux vs. CentOS.
 
-| Run | OS             | Model             | Compiler   | Notes                                           |
-| --- | --             | -----             | --------   | --------                                        |
-| 1   | CentOS 7       | GEOS-Chem Classic | GNU 10.2.0 | Represents "status quo" on Cannon               |
-| 2   | RockyLinux 8.7 | GEOS-Chem Classic | GNU 10.2.0 | To check against Run 1 for numerical drift      |
-| 3   | RockyLinux 8.7 | GEOS-Chem Classic | GNU 12.2.0 | To check against Runs 1 & 2 for numerical drift |
-| 4   | CentOS 7       | GCHP              | GNU 10.2.0 | Represents "status quo" on Cannon               |
-| 5   | RockyLinux 8.7 | GCHP              | GNU 10.2.0 | To check against Run 4 for numerical drift      |
-| 6   | RockyLinux 8.7 | GCHP              | GNU 12.2.0 | To check against Runs 4 & 5 for numerical drift |
+| Run | OS             | Model      | Simulation             | Compiler   | Cores (Nodes) | Notes |
+| --- | --             | -----      | ----------             | --------   | ------------- | ----- |
+| 1   | CentOS 7       | GC Classic | 4x5 fullchem_benchmark | GNU 10.2.0 | 48 (1) | Represents "status quo" on Cannon               |
+| 2   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_benchmark | GNU 10.2.0 | 48 (1) | To check against Run 1 for numerical drift      |
+| 3   | RockyLinux 8.7 | GC Classic | 4x5 fullchem_benchmark | GNU 12.2.0 | 48 (1) | To check against Runs 1 & 2 for numerical drift |
+| 4   | CentOS 7       | GCHP       | c48 fullchem_benchmark | GNU 10.2.0 | 96 (2) | Represents "status quo" on Cannon               |
+| 5   | RockyLinux 8.7 | GCHP       | c48 fullchem_benchmark | GNU 10.2.0 | 96 (2) | To check against Run 4 for numerical drift      |
+| 6   | RockyLinux 8.7 | GCHP       | c48 fullchem_benchmark | GNU 12.2.0 | 96 (2) | To check against Runs 4 & 5 for numerical drift |
