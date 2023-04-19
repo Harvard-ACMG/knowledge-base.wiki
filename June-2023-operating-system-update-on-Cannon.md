@@ -15,11 +15,11 @@ FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-v
 
 ### How does the OS switch affect me?
 
-All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#modules-tested-with-geos-chem-under-rocky-linux) instead.
+All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-modules-for-rockylinux) instead.
 
 FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
 
-If you have built one or more Conda environments for Python packages, these might still work as-is on RockyLinux.  We recommend that you try running GCPy or some other Python code on the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).
+If you have built one or more Conda environments for Python packages, these might still work on RockyLinux.  We recommend that you try running GCPy or some other Python code on the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).
 
 ### Should I panic?
 
@@ -33,16 +33,16 @@ FASRC also plans to release a Singularity container with the prior CentOS 7 envi
 
 ## Environment files for RockyLinux
 
-The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [cannon-env repository](https://github.com/Harvard-ACMG/cannon-env) containing new **environment files** for GEOS-Chem Classic and GCHP.  These are files that load modules with the commands listed above and define additional settings, such as environment variables specifying directory paths to module-loaded libraries.
+The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [cannon-env repository](https://github.com/Harvard-ACMG/cannon-env) containing new **environment files** for GEOS-Chem Classic and GCHP.  These are files that load [software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-modules-for-rockylinux).  Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
 
-If you have never downloaded the cannon-env repository, type:
+If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
 ```console
 git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
 ```
 
 Or if you already have a clone of the cannon-env repository, then navigate to it
 ```console
-cd /path/to/cannon-env                                    # /path/to/cannon-env is the absolute path of your clone of cannon-env
+cd /path/to/cannon-env        # /path/to/cannon-env is the absolute path of your clone of cannon-env
 git fetch -p https://github.com/Harvard-ACMG/cannon-env
 git checkout rocky-linux 
 ```
@@ -50,16 +50,16 @@ git checkout rocky-linux
 In the `envs` subdirectory you will see 4 environment files;
 
 1. `gcclassic.rocky+gnu10.env`
-    - Loads software modules (for GNU 10.2.0) and sets environment variables for GEOS-Chem Classic
+    - Loads software modules (for GNU compilers 10.2.0) and sets environment variables for GEOS-Chem Classic
 
 2. `gchp.rocky+gnu10.env`
-    - Loads software modules (for GNU 10.2.0) and sets environment variables for GCHP
+    - Loads software modules (for GNU compilers 10.2.0) and sets environment variables for GCHP
 
 3. `gcclassic.rocky+gnu12.env`
-    - Loads software modules (for GNU 12.2.0) and sets environment variables for GEOS-Chem Classic
+    - Loads software modules (for GNU compilers 12.2.0) and sets environment variables for GEOS-Chem Classic
 
 4. `gchp.rocky+gnu12.env`
-    - Loads software modules (for GNU 12.2.0) and sets environment variables for GCHP
+    - Loads software modules (for GNU compilers 12.2.0) and sets environment variables for GCHP
 
 You can copy or link these files to a convenient location (such as your home directory).  
 
@@ -73,11 +73,11 @@ where `ENVIRONMENT-FILE-NAME` refers to one of the files listed above.
 
 **NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.**
 
-GEOS-Chem and GCHP have been compiled with the following software modules on the RockyLinux test cluster.
+FASRC have built several **core modules** for RockyLinux.  These include compilers, netCDF libraries (and their dependencies), and MPI libraries. 
 
-### Core modules built with GNU Compiler Collection 10.2.0
+### Core modules for GNU 10.2.0 compilers
 
-Use these commands to load RockyLinux modules built with the GNU Compiler Collection 10.2.0:
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 10.2.0:
 
 ```console
 module purge                                  # Unload all prior loaded modules
@@ -95,9 +95,9 @@ Currently Loaded Modules:
   3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
 ```
 
-### Core modules built with GNU Compiler Collection 12.2.0
+### Core modules for GNU 12.2.0 compilers
 
-Use these commands to load RockyLinux modules built with the GNU Compiler Collection 12.2.0.
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 10.2.0:
 
 ```console
 module purge                                  # Unloads all prior loaded modules
@@ -114,12 +114,6 @@ Currently Loaded Modules:
   2) mpfr/4.2.0-fasrc01   5) openmpi/4.1.4-fasrc01   8) hdf5/1.14.0-fasrc01     11) flex/2.6.4-fasrc01
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
-
-
-
-## Lo
-
-
 
 ### Locally-built software packages built for RockyLinux
 
