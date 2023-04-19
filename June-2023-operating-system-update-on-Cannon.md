@@ -166,9 +166,12 @@ The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in ord
 3. What are the magnitude of differences in GEOS-Chem/GCHP runs done on CentOS 7 vs. RockyLinux, with the same compiler?
 4. What are the magnitude of differences in GEOS-Chem/GCHP runs done on RockyLinux, but with different compilers?
 
+
+
 ### Setup
 
-In order to answer the above questions, the GEOS-Chem Support Team has run the following **1-month fullchem_benchmark simulations** on both the RockyLinux 8.7 and CentOS 7 operating systems, with GNU 10.2.0 and GNU 12.2.0 compilers.
+In order to answer the above questions, the GEOS-Chem Support Team has run the following **1-month fullchem_benchmark simulations** on both the RockyLinux 8.7 and CentOS 7 operating systems, with GNU 10.2.0 and GNU 12.2.0 compilers.  GEOS-Chem and GCHP were checked out at the tag 14.2.0-alpha.11.
+
 
 | Run | OS         | Model      | Res. | Compiler | Cores (Nodes) | Notes |
 | --- | --         | -----      | ---- | -------- | ------------- | ----- |
@@ -179,4 +182,29 @@ In order to answer the above questions, the GEOS-Chem Support Team has run the f
 | 5   | RockyLinux | GCHP       | c48  | GNU 10   | 96 (2) | To check against Run 4 for numerical drift      |
 | 6   | RockyLinux | GCHP       | c48  | GNU 12   | 96 (2) | To check against Runs 4 & 5 for numerical drift |
 
-### Resuls
+### Results
+
+
+#### Run 2 vs. Run 1 
+
+**Comparison:**
+
+#### Run 3 vs. Run 1
+
+**Ref** GCClassic, GNU 10.2.0, RockyLinux
+
+**Dev** GCClassic, GNU 12.2.0, RockyLinux
+
+#### Run 3 vs. Run 2
+
+- Ref: GC Classic + **GNU 10.2.0** + RockyLinux
+- Dev: GC Classic + **GNU 12.2.0** + RockyLinux
+
+
+
+#### Run 5 vs. Run 4
+
+#### Run 6 vs. Run 4
+
+#### Run 6 vs. Run 5
+
