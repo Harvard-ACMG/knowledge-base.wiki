@@ -191,7 +191,7 @@ We summarize the results of our tests below:
 
 #### Run 3 vs. Run 1
 - **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
-- **Results:** 
+- **Results:** Because Run 3 is identical to Run 2, the comparison of Run 3 vs. Run 1 should be identical to Run 2 vs. Run 1. 
 - **Takeaways:**
 
 #### Run 3 vs. Run 2
@@ -275,8 +275,10 @@ Abs diff : -0.000054
 
 #### Run 6 vs. Run 4
 - **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
-- **Results:** 
-- **Takeaways:**
+- **Results:** Because Run 6 is identical to Run 5, then the comparison of Run 6 vs. Run 4 should be identical to Run 5 vs. Run 4. 
+```console
+```
+- **Takeaways:** TBD
 
 #### Run 6 vs. Run 5
 - **Brief description:** Compares GCHP runs using 2 different compiler versions on RockyLinux.
