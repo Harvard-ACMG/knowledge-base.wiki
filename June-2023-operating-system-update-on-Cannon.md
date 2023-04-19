@@ -166,8 +166,6 @@ The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in ord
 3. What are the magnitude of differences in GEOS-Chem/GCHP runs done on CentOS 7 vs. RockyLinux, with the same compiler?
 4. What are the magnitude of differences in GEOS-Chem/GCHP runs done on RockyLinux, but with different compilers?
 
-
-
 ### Setup
 
 In order to answer the above questions, the GEOS-Chem Support Team has run the following **1-month fullchem_benchmark simulations** on both the RockyLinux 8.7 and CentOS 7 operating systems, with GNU 10.2.0 and GNU 12.2.0 compilers.  GEOS-Chem and GCHP were checked out at the tag 14.2.0-alpha.11.
@@ -197,8 +195,8 @@ In order to answer the above questions, the GEOS-Chem Support Team has run the f
 
 #### Run 3 vs. Run 2
 
-- Brief description: Compares GC Classic runs using 2 different compiler versions on RockyLinux.
-- Results: 100% identical
+- **Brief description:** Compares GC Classic runs using 2 different compiler versions on RockyLinux.
+- **Results:** 100% identical
 
 ```console
 ################################################################################
@@ -229,11 +227,42 @@ SpeciesConc: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 -------------------------------------------------------------------------------
 StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 ```
-- Takeaways: Switching GNU compiler versions on RockyLinux 8.7 does not result in any changes.
+- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 use the same underlying system libraries.
 
 #### Run 5 vs. Run 4
 
 #### Run 6 vs. Run 4
 
 #### Run 6 vs. Run 5
+- **Brief description:** Compares GCHP runs using 2 different compiler versions on RockyLinux.
+- **Results:** 100% identical
+```console
+################################################################################
+### Benchmark summary table                                                  ###
+###                                                                          ###
+### Ref = GCHP_rocky_gnu10                                                   ###
+### Dev = GCHP_rocky_gnu12                                                   ###
+################################################################################
 
+-------------------------------------------------------------------------------
+AerosolMass: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Aerosols: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Emissions: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+JValues: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+Metrics: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+SpeciesConc: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+
+-------------------------------------------------------------------------------
+StateMet: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+```
+- **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 use the same underlying system libraries.
