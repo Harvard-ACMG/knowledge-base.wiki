@@ -31,53 +31,7 @@ FASRC also plans to release a Singularity container with the prior CentOS 7 envi
 
 **YES!**  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  [See below for detailed usage instructions.](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)
 
-## Modules tested with GEOS-Chem under Rocky Linux
-
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.**
-
-GEOS-Chem and GCHP have been compiled with the following software modules on the RockyLinux test cluster.
-
-### With GNU Compiler Collection 10.2.0
-
-Use these commands to load RockyLinux modules built with the GNU Compiler Collection 10.2.0:
-
-```console
-module purge                                  # Unload all prior loaded modules
-module load gcc/10.2.0-fasrc01                # GNU compilers v. 10.2.0
-module load openmpi/4.1.0-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-fortran/4.5.3-fasrc01      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
-module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
-module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
-```
-Then type `module list` to get a listing of modules that have been loaded:
-```console
-Currently Loaded Modules:
-  1) gmp/6.2.1-fasrc01    4) gcc/10.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.5.3-fasrc01
-  2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
-  3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
-```
-
-### With GNU Compiler Collection 12.2.0
-
-Use these commands to load RockyLinux modules built with the GNU Compiler Collection 12.2.0.
-
-```console
-module purge                                  # Unloads all prior loaded modules
-module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
-module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
-module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
-module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
-```
-Then type `module list` to get a listing of all loaded modules:
-```console
-Currently Loaded Modules:
-  1) gmp/6.2.1-fasrc01    4) gcc/12.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.6.0-fasrc02
-  2) mpfr/4.2.0-fasrc01   5) openmpi/4.1.4-fasrc01   8) hdf5/1.14.0-fasrc01     11) flex/2.6.4-fasrc01
-  3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
-```
-
-### Environment files
+## Environment files for RockyLinux
 
 The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [cannon-env repository](https://github.com/Harvard-ACMG/cannon-env) containing new **environment files** for GEOS-Chem Classic and GCHP.  These are files that load modules with the commands listed above and define additional settings, such as environment variables specifying directory paths to module-loaded libraries.
 
@@ -115,6 +69,67 @@ source ENVIRONMENT-FILE-NAME
 ```
 where `ENVIRONMENT-FILE-NAME` refers to one of the files listed above.
 
+## FASRC core software modules for RockyLinux
+
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.**
+
+GEOS-Chem and GCHP have been compiled with the following software modules on the RockyLinux test cluster.
+
+### Core modules built with GNU Compiler Collection 10.2.0
+
+Use these commands to load RockyLinux modules built with the GNU Compiler Collection 10.2.0:
+
+```console
+module purge                                  # Unload all prior loaded modules
+module load gcc/10.2.0-fasrc01                # GNU compilers v. 10.2.0
+module load openmpi/4.1.0-fasrc01             # OpenMPI (needed for netCDF and GCHP)
+module load netcdf-fortran/4.5.3-fasrc01      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
+module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
+```
+Then type `module list` to get a listing of modules that have been loaded:
+```console
+Currently Loaded Modules:
+  1) gmp/6.2.1-fasrc01    4) gcc/10.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.5.3-fasrc01
+  2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
+  3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
+```
+
+### Core modules built with GNU Compiler Collection 12.2.0
+
+Use these commands to load RockyLinux modules built with the GNU Compiler Collection 12.2.0.
+
+```console
+module purge                                  # Unloads all prior loaded modules
+module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
+module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
+module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
+module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
+```
+Then type `module list` to get a listing of all loaded modules:
+```console
+Currently Loaded Modules:
+  1) gmp/6.2.1-fasrc01    4) gcc/12.2.0-fasrc01      7) szip/2.1.1-fasrc01      10) netcdf-fortran/4.6.0-fasrc02
+  2) mpfr/4.2.0-fasrc01   5) openmpi/4.1.4-fasrc01   8) hdf5/1.14.0-fasrc01     11) flex/2.6.4-fasrc01
+  3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
+```
+
+
+
+## Lo
+
+
+
+### Locally-built software packages built for RockyLinux
+
+In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.
+
+### ESMF (needed for GCHP)
+
+- **Version:** 8.1.1
+- **Compilers
+
 ## Using the RockyLinux test cluster
 
 Follow these steps if you wish to use the RockyLinux test cluster to test your software.
@@ -142,3 +157,4 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
 At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
 
 For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
+
