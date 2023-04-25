@@ -15,11 +15,16 @@ FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-v
 
 ### How does the OS switch affect me?
 
-All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-modules-for-rockylinux) instead.
+This presentation is a good overview:
+- **[Switching from CentOS 7 to Rocky 8: How the new operating system will affect FASRC clusters](https://docs.rc.fas.harvard.edu/wp-content/uploads/2023/03/CentOS7-to-Rocky-8.pdf)**, Town Hall, 4/25/23
 
-FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
+The key things that you should know are:
 
-If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
+1. All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software modules](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-modules-for-rockylinux) instead.
+
+2. FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
+
+3. If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
 
 ### Should I panic?
 
