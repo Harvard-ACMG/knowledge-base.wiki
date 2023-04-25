@@ -19,7 +19,7 @@ All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.
 
 FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
 
-If you have built one or more Conda environments for Python packages, these might still work on RockyLinux.  We recommend that you try running GCPy or some other Python code on the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).
+If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.
 
 ### Should I panic?
 
@@ -156,6 +156,29 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
 At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
 
 For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
+
+## Recreating your Conda environment on RockyLinux
+
+Follow these instructions to recreate your current Conda environment on RockyLinux:
+
+1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
+   ```console
+   conda activate my-env
+   conda env export > my-environment.yml
+   conda deactivate
+   ```
+
+2. Log into the the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).  Then use the following commands:
+   ```console
+   conda create --name my-new-env
+   conda activate my-new-env
+   conda env update --name root --file my-environment.yml
+   conda deactivate my-new-env
+   ```
+3. After the switchover to RockyLinux is finished, delete your original conda environment:
+   ```console
+   conda remove --name my-env --all
+   ```
 
 ## Validation
 
