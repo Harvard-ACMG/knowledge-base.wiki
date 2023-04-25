@@ -19,7 +19,7 @@ All of the software modules (e.g. compilers, netCDF versions, MPI versions, etc.
 
 FASRC has built some of the most common software modules that we need to run GEOS-Chem.  Other packages that you may need will have to be built using the Spack package manager.  The GEOS-Chem Support Team will create a Spack build for commonly-used software packages.
 
-If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.
+If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
 
 ### Should I panic?
 
