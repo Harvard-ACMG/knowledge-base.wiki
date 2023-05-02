@@ -123,16 +123,47 @@ Currently Loaded Modules:
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
 
+### Additional Core modules
+
+The following modules are often needed for post-processing and analysis:
+
+```console
+module load IDL/8.7.2-fasrc01              # IDL language (needed for GAMAP)
+module load R/4.2.2-fasrc01                # R language
+module load matlab/R2022b-fasrc01          # matlab language
+```
+You may 
+
 ## Locally-built software packages built for RockyLinux
 
 In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.  These will be loaded when you source one of the environment files listed above.
 
-NOTE: In the table below, `<ROOT>` refers to the path `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux`.
+### ESMF
+ESMF, or the Earth System Modeling Framework, is a library needed by GCHP.  See the table below for the available ESMF versions:
+
+- `<ROOT>` refers to the path `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux`.
 
 | Package | Version | Compiler   | Path                                                 | Needed for |
 | --------| ------- | --------   | ----                                                 | ---------- |
 | ESMF    | 8.1.1   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP       |
 | ESMF    | 8.1.1   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP       |
+
+### Spack-built software packages
+
+We have also built several software packages using the Spack package manager.  In general, GEOS-Chem and GCHP will only need to use the FASRC core modules (e.g, compilers, netCDF, MPI), while the Spack-built packages provide useful tools for post-processing and analysis (e.g. nco, cdo, ncview, tau).
+
+Spack-built packages can be loaded with the same `module load` commands as the FASRC core modules.  Several relevant Spack-built packages will be loaded into your environment when you source one of the environment files described above.
+
+If you type `module list`, you may see many Spack-built packages in the printout.  Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will use most frequently are:
+
+| Package   | Description                      | GNU compilers 10.2.0 module    | GNU compilers 12.2.0 module     |
+| -------   | -----------                      | ---------------------------    | ---------------------------     |
+| colordiff | Colorizes output from `diff`     | `colordiff/1.0.21-gcc-10.2.0`  | `colordiff/1.0.21-gcc-12.2.0`   |
+| gdb       | The GNU debugger                 | `gdb/8.2.19-gcc-10.2.0`        | `gdb/8.2.19-gcc-10.2.0`.        |
+| cgdb      | User-friendly front-end for gdb  | `cgdb/0.7.1-gcc-10.2.0`        | `cgdb/0.7.1-gcc-12.2.0`         |
+| ncurses   | Dependency for cgdb              | `ncurses/6.4-gcc-10.2.0`       | `ncurses/6.4-gcc-12.2.0`.       |
+| readline  | Dependency for cgdb              | `readline/8.2-gcc-10.2.0`      | `readline/8.2-gcc-12.2.0`       |
+
 
 ## Using the RockyLinux test cluster
 
