@@ -78,9 +78,7 @@ where `<env-file-name>` refers to one of the files listed above.
 
 **NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
 
-FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). These are described below.
-
-FASRC-built packages use this naming scheme:
+FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). FASRC-built packages use this naming scheme:
 ```console
 <package-name>/<package-version>-fasrc<build-id>
 ```
