@@ -80,6 +80,14 @@ where `<env-file-name>` refers to one of the files listed above.
 
 FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). These are described below.
 
+FASRC-built packages use this naming scheme:
+```console
+<package-name>/<package-version>-fasrc<build-id>
+```
+where
+- `<package-name>` is the package name
+- `<package-version>` is the package version number (usually integers `X.Y.Z`)
+- `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to differentiate the builds.
 ### Core packages for GNU 10.2.0 compilers
 
 These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load packages built with the GNU Compiler Collection 10.2.0:
@@ -99,15 +107,6 @@ Currently Loaded Modules:
   2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
   3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
 ```
-
-Note that FASRC-built packages use this naming scheme:
-```console
-<package-name>/<package-version>-fasrc<build-id>
-```
-where
-- `<package-name>` is the package name
-- `<package-version>` is the package version number (usually integers `X.Y.Z`)
-- `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to differentiate the builds.
 
 ### Core packages for GNU 12.2.0 compilers
 
