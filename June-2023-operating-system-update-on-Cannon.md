@@ -107,7 +107,7 @@ Note that FASRC-built packages use this naming scheme:
 where
 - `<package-name>` is the package name
 - `<package-version>` is the package version number (usually integers `X.Y.Z`)
-- `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to denote the different builds.
+- `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to differentiate the builds.
 
 ### Core packages for GNU 12.2.0 compilers
 
