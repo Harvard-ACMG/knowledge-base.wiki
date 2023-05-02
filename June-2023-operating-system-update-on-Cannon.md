@@ -136,7 +136,9 @@ You may
 
 ## Locally-built software packages built for RockyLinux
 
-In addition to the core modules listed above, the GEOS-Chem Support Team has built the following software packages.  These will be loaded when you source one of the environment files listed above.
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
+
+In addition to the core modules listed above, the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source one of the environment files listed above.
 
 ### ESMF
 ESMF, or the Earth System Modeling Framework, is a library needed by GCHP.  See the table below for the available ESMF versions:
@@ -156,14 +158,15 @@ Spack-built packages can be loaded with the same `module load` commands as the F
 
 If you type `module list`, you may see many Spack-built packages in the printout.  Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will use most frequently are:
 
-| Package   | Description                      | GNU compilers 10.2.0 module    | GNU compilers 12.2.0 module     |
-| -------   | -----------                      | ---------------------------    | ---------------------------     |
-| colordiff | Colorizes output from `diff`     | `colordiff/1.0.21-gcc-10.2.0`  | `colordiff/1.0.21-gcc-12.2.0`   |
-| gdb       | The GNU debugger                 | `gdb/8.2.19-gcc-10.2.0`        | `gdb/8.2.19-gcc-10.2.0`.        |
-| cgdb      | User-friendly front-end for gdb  | `cgdb/0.7.1-gcc-10.2.0`        | `cgdb/0.7.1-gcc-12.2.0`         |
-| ncurses   | Dependency for cgdb              | `ncurses/6.4-gcc-10.2.0`       | `ncurses/6.4-gcc-12.2.0`.       |
-| readline  | Dependency for cgdb              | `readline/8.2-gcc-10.2.0`      | `readline/8.2-gcc-12.2.0`       |
-
+| Package     | Description                      | Load package for GNU 10.2.0               | Load package for GNU 12.2.0               |
+| -------     | -----------                      | ---------------------------               | ---------------------------               |
+| `bison`     | Parser, needed by KPP.           | `module load bison/3.8.2-gcc-10.2.0`      | `module load bison/3.8.2-gcc-12.2.0`      |
+| `cdo`       | Climate Data Operators           | `spack  load cdo%gcc@10.2.0`              | `spack  load cdo%gcc@12.2.0`              |
+| `cgdb`      | User-friendly front-end for gdb  | `module load cgdb/0.7.1-gcc-10.2.0`       | `module load cgdb/0.7.1-gcc-12.2.0`       |
+| `colordiff` | Colorizes output from `diff`     | `module load colordiff/1.0.21-gcc-10.2.0` | `module load colordiff/1.0.21-gcc-12.2.0` |
+| `gdb`       | The GNU debugger                 | `module load gdb/8.2.19-gcc-10.2.0`       | `module load gdb/8.2.19-gcc-10.2.0`       |
+| `nco`       | The netCDF operators             | `module load nco/5.1.4-gcc-10.2.0`        | `module load cdo/5.1.4-gcc-12.2.0`        |
+| `ncview`    | netCDF file viewer               | `module load ncview/2.1.8-gcc-10.2.0`     | `module load ncview/2.1.8-gcc-12.2.0`     |
 
 ## Using the RockyLinux test cluster
 
