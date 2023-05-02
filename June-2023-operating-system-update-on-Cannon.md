@@ -20,9 +20,9 @@ This presentation is a good overview:
 
 The key things that you should know are:
 
-1. All of the software packages (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.  You will need to use [updated software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux) instead.
+1. All of the software packages (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.
 
-2. FASRC has built some of the most common software modules that we need to run GEOS-Chem.  The GEOS-Chem Support Team has used Spack to create several locally-built software packages that are commonly used with GEOS-Chem.
+2. FASRC has built [several software packages that we need for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux)  The GEOS-Chem Support Team has also created [additional software packages for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux) with Spack.
 
 3. If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
 
@@ -78,7 +78,7 @@ where `<env-file-name>` refers to one of the files listed above.
 
 **NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
 
-FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies).
+FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). These are described below.
 
 ### Core packages for GNU 10.2.0 compilers
 
@@ -99,6 +99,15 @@ Currently Loaded Modules:
   2) mpfr/4.1.0-fasrc01   5) openmpi/4.1.0-fasrc01   8) hdf5/1.10.7-fasrc01     11) flex/2.6.4-fasrc01
   3) mpc/1.2.1-fasrc01    6) zlib/1.2.11-fasrc01     9) netcdf-c/4.8.0-fasrc01  12) cmake/3.25.2-fasrc01
 ```
+
+Note that FASRC-built packages use this naming scheme:
+```console
+<package-name>/<package-version>-fasrc<build-id>`
+```
+where
+- `<package-name>` is the package name
+- `<package-version>` is the package version number (usually integers `X.Y.Z`)
+- `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to denote the different builds.
 
 ### Core packages for GNU 12.2.0 compilers
 
@@ -132,14 +141,19 @@ module load matlab/R2022b-fasrc01          # matlab language
 
 To find other available FASRC-built packages, use this command:
 ```console
+module avail
+```
+To find more information about a specific FASRC-built package, type:
+```console
 module spider <package-name>
 ```
+where `<package-name>` is the name of the package you are interested in.
 
 ## Locally-built software packages built for RockyLinux
 
 **NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
 
-In addition to the core modules listed above, the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
+In addition to the [FASRC-built software packages that we previously discussed](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux), the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
 
 ### ESMF
 The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See the table below for the available ESMF versions for RockyLinux:
@@ -160,7 +174,7 @@ We have also built several software packages using the [Spack package manager](h
 Spack-built packages can be loaded with the same `module load` commands as the FASRC core packages.  Several relevant Spack-built packages will be loaded into your environment when you source [one of the environment files described above]
 ](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
 
-If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will use most frequently are:
+If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will probably use most frequently with GEOS-Chem are:
 
 | Package     | Description                      | Load package for GNU 10.2.0               | Load package for GNU 12.2.0               |
 | -------     | -----------                      | ---------------------------               | ---------------------------               |
