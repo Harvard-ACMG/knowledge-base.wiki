@@ -102,7 +102,7 @@ Currently Loaded Modules:
 
 Note that FASRC-built packages use this naming scheme:
 ```console
-<package-name>/<package-version>-fasrc<build-id>`
+<package-name>/<package-version>-fasrc<build-id>
 ```
 where
 - `<package-name>` is the package name
