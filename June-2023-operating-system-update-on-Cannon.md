@@ -141,7 +141,7 @@ You may
 In addition to the core modules listed above, the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source one of the environment files listed above.
 
 ### ESMF
-ESMF, or the Earth System Modeling Framework, is a library needed by GCHP.  See the table below for the available ESMF versions:
+The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See the table below for the available ESMF versions for RockyLinux:
 
 - `<ROOT>` refers to the path `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux`.
 
@@ -150,13 +150,16 @@ ESMF, or the Earth System Modeling Framework, is a library needed by GCHP.  See 
 | ESMF    | 8.1.1   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP       |
 | ESMF    | 8.1.1   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP       |
 
+When you source either of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux) (`gchp.rocky+gnu10.env` or `gchp.rocky+gnu12.env`), several environment variables will be defined that will tell GCHP where to find ESMF.
+
 ### Spack-built software packages
 
 We have also built several software packages using the Spack package manager.  In general, GEOS-Chem and GCHP will only need to use the FASRC core modules (e.g, compilers, netCDF, MPI), while the Spack-built packages provide useful tools for post-processing and analysis (e.g. nco, cdo, ncview, tau).
 
-Spack-built packages can be loaded with the same `module load` commands as the FASRC core modules.  Several relevant Spack-built packages will be loaded into your environment when you source one of the environment files described above.
+Spack-built packages can be loaded with the same `module load` commands as the FASRC core modules.  Several relevant Spack-built packages will be loaded into your environment when you source [one of the environment files described above]
+](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
 
-If you type `module list`, you may see many Spack-built packages in the printout.  Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will use most frequently are:
+If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will use most frequently are:
 
 | Package     | Description                      | Load package for GNU 10.2.0               | Load package for GNU 12.2.0               |
 | -------     | -----------                      | ---------------------------               | ---------------------------               |
@@ -167,6 +170,20 @@ If you type `module list`, you may see many Spack-built packages in the printout
 | `gdb`       | The GNU debugger                 | `module load gdb/8.2.19-gcc-10.2.0`       | `module load gdb/8.2.19-gcc-10.2.0`       |
 | `nco`       | The netCDF operators             | `module load nco/5.1.4-gcc-10.2.0`        | `module load cdo/5.1.4-gcc-12.2.0`        |
 | `ncview`    | netCDF file viewer               | `module load ncview/2.1.8-gcc-10.2.0`     | `module load ncview/2.1.8-gcc-12.2.0`     |
+
+Note that the Spack-built packages use this naming scheme:
+
+```console
+<package-name>/<version>-<compiler-name>-<compiler-version>
+```
+where:
+
+- `<package-name>` is the name of a Spack-built software package (e.g. `cdo`)
+- `<package-version>` is the version number of a Spack-built software package
+- `<compiler-name>` is the name of the compiler.  This will always be `gcc`, which refers to the GNU Compiler Collection (and not GEOS-Chem Classic).
+- `<compiler-version>` is the version number of the compiler.  This will be either `10.2.0` or `12.2.0`.
+
+Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and `packages.yaml`) in our [spack-env repository](https://github.com/Harvard-ACMG/spack-env) have been set up in order to ensure that packages that require netCDF (e.g. `cdo, `nco`, `ncview`) will use the FASRC-built netCDF modules. Otherwise, Spack start installing a new version of netCDF (with dependencies) that will cause package conflicts.  
 
 ## Using the RockyLinux test cluster
 
