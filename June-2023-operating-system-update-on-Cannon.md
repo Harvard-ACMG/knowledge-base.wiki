@@ -208,34 +208,6 @@ where:
 
 Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and `packages.yaml`) in our [spack-env repository](https://github.com/Harvard-ACMG/spack-env) have been set up in order to ensure that packages that require netCDF (e.g. `cdo, `nco`, `ncview`) will use the FASRC-built netCDF modules. Otherwise, Spack start installing a new version of netCDF (with dependencies) that will cause package conflicts.  
 
-## Using the RockyLinux test cluster
-
-Follow these steps if you wish to use the RockyLinux test cluster to test your software.
-
-1. Open a new terminal window from your PC or Mac.  **DO NOT LOG IN FROM ANOTHER CANNON NODE** (this will cause module conflicts).
-
-2. SSH into the RockyLogin test cluster.  Replace `USERNAME` with your Cannon username.
-   ```console
-   ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
-   ```
-   The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
-
-3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
-   ```console
-   salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
-   ```
-   This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
-
-4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), such as:
-   ```console
-   source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
-   ```
-   If you wish to use GCHP, make sure you use one of the GCHP environment files above.
-
-At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
-
-For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
-
 ## Python environments for RockyLinux
 
 We have built 
@@ -313,6 +285,35 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    ```console
    conda remove --name my-env --all
    ```
+
+## Using the RockyLinux test cluster
+
+Follow these steps if you wish to use the RockyLinux test cluster to test your software.
+
+1. Open a new terminal window from your PC or Mac.  **DO NOT LOG IN FROM ANOTHER CANNON NODE** (this will cause module conflicts).
+
+2. SSH into the RockyLogin test cluster.  Replace `USERNAME` with your Cannon username.
+   ```console
+   ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
+   ```
+   The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
+
+3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
+   ```console
+   salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
+   ```
+   This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
+
+4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), such as:
+   ```console
+   source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
+   ```
+   If you wish to use GCHP, make sure you use one of the GCHP environment files above.
+
+At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
+
+For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
+
 ## Validation
 
 The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in order to determine:
