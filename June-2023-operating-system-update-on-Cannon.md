@@ -70,7 +70,13 @@ and you will the following environment files:
 | `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
-You can copy or link these files to a convenient location (such as your home directory).  
+NOTES:
+
+1. Use the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files in interactive login sessions.  These environment files will load the complete set of software packages into your Linux environment.
+
+2. Use the `*rocky+gnu10.minimal.env` or `*rocky+gnu12.minimal.env` environment files in run scripts that will be submitted to Cannon queues.  These environment files will only load the essential software packages needed to run GEOS-Chem Classic or GCHP, without any of the interactive utilities that have been built with Spack.
+
+3. We recommend that you copy or link these files to a convenient location (such as your home directory).  
 
 To apply the settings contained in an environment file, type 
 ```console
@@ -92,13 +98,14 @@ where
 - `<build-id>` is a 2-digit number (e.g. `01`, `02`, `03`).  Most packages will only use `01`. But if there is a package that has been built with more than one compiler or MPI version, then numbers higher than `01` will be used to differentiate the builds.
 ### Core packages for GNU 10.2.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load packages built with the GNU Compiler Collection 10.2.0:
+These commands (which are present in all [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load packages built with the GNU Compiler Collection 10.2.0:
 
 ```console
 module purge                                  # Unload all prior loaded modules
 module load gcc/10.2.0-fasrc01                # GNU compilers v. 10.2.0
 module load openmpi/4.1.0-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-fortran/4.5.3-fasrc01      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load netcdf-c/4.8.0-fasrc01            # netcdf-c library
+module load netcdf-fortran/4.5.3-fasrc01      # netcdf-fortran library
 module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
 module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
 ```
@@ -229,10 +236,65 @@ At this point you should be able to build and run GEOS-Chem, GCHP, and other sof
 
 For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
 
-## Recreating your Conda environment on RockyLinux
+## Python environments for RockyLinux
+
+We have built 
+
+### Modifications to your .bashrc file
+
+If you wish to use or test our Python environments on the RockyLinux test cluster, first comment out the following lines at the end of the bashrc file. as sshown below:
+
+```bash
+## >>> conda initialize >>>
+## !! Contents within this block are managed by 'conda init' !!
+#__conda_setup="$('/n/home09/ryantosca/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+#if [ $? -eq 0 ]; then
+#    eval "$__conda_setup"
+#else
+#    if [ -f "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh" ]; then
+#        . "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh"
+#    else
+#        export PATH="/n/home09/ryantosca/miniconda3/bin:$PATH"
+#    fi
+#fi
+#unset __conda_setup
+## <<< conda initialize <<<
+```
+then add these lines:
+
+```bash
+### ROCKY TESTING
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/etc/profile.d/conda.sh" ]; then
+        . "/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/etc/profile.d/conda.sh"
+    else
+        export PATH="/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+```
+If you wish to resume using existing Conda environments on CentOS, then comment out the lines for RockyLinux and uncomment the lines for CentOS.
+
+### Locally-built Python environments for RockyLinux
+
+The GEOS-Chem Support Team has built the following Python environments for RockyLinux
+
+|  Environment | Used with                                                         | 
+| ------------ | ---------                                                         |
+| `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
+| `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
+
+We encourage users to test with their own Python scripts and to report any issues.
+
+### Recreating your Conda environment on RockyLinux
 
 Follow these instructions to recreate your current Conda environment on RockyLinux:
-
+`
 1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
    ```console
    conda activate my-env
@@ -251,7 +313,6 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    ```console
    conda remove --name my-env --all
    ```
-
 ## Validation
 
 The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in order to determine:
