@@ -210,7 +210,14 @@ Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and 
 
 ## Python environments for RockyLinux
 
-We have built 
+We have built the following Python environments for RockyLinux
+
+|  Environment | Used with                                                         | 
+| ------------ | ---------                                                         |
+| `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
+| `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
+
+We encourage users to test with their own Python scripts and to report any issues.
 
 ### Modifications to your .bashrc file
 
@@ -251,17 +258,6 @@ fi
 unset __conda_setup
 ```
 If you wish to resume using existing Conda environments on CentOS, then comment out the lines for RockyLinux and uncomment the lines for CentOS.
-
-### Locally-built Python environments for RockyLinux
-
-The GEOS-Chem Support Team has built the following Python environments for RockyLinux
-
-|  Environment | Used with                                                         | 
-| ------------ | ---------                                                         |
-| `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
-| `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
-
-We encourage users to test with their own Python scripts and to report any issues.
 
 ### Recreating your Conda environment on RockyLinux
 
