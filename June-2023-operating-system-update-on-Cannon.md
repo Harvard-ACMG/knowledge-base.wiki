@@ -221,7 +221,7 @@ We encourage users to test with their own Python scripts and to report any issue
 
 ### Modifications to your .bashrc file
 
-If you wish to use or test our Python environments on the RockyLinux test cluster, first comment out the following lines at the end of the bashrc file. as sshown below:
+If you wish to use or test our Python environments on the RockyLinux test cluster, first comment out the following lines at the end of the bashrc file. as shown below:
 
 ```bash
 ## >>> conda initialize >>>
