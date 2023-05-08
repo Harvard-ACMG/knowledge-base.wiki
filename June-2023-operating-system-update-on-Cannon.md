@@ -57,14 +57,18 @@ Then navigate to the `envs` subdirectory:
 ```console
 cd envs
 ```
-and you will see 4 environment files in this folder:
+and you will the following environment files:
 
-| Environment file            | Loads packages for | With these compilers                                          |
-| ----------------            | ------------------ | ------------------------------------------------------------- |
-| `gcclassic.rocky+gnu10.env` | GEOS-Chem Classic  | GNU Compiler Collection (gcc / g++ / gfortran) version 10.2.0 |
-| `gchp.rocky+gnu10.env`      | GCHP               | GNU Compiler Collection (gcc / g++ / gfortran) version 10.2.0 |
-| `gcclassic.rocky+gnu12.env` | GEOS-Chem Classic  | GNU Compiler Collection (gcc / g++ / gfortran) version 12.2.0 |  
-| `gchp.rocky+gnu12.env`      | GCHP               | GNU Compiler Collection (gcc / g++ / gfortran) version 12.2.0 |
+| Environment file                    | Loads packages for | With these compilers      | Software packages |
+| ----------------                    | ------------------ | ------------------------- | ----------------- |
+| `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0 | FASRC only        |
+| `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
+| `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
+| `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC only        |
+| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
+| `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
 You can copy or link these files to a convenient location (such as your home directory).  
 
