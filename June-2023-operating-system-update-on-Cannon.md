@@ -210,7 +210,7 @@ Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and 
 
 ## Python environments for RockyLinux
 
-We have built the following Python environments for RockyLinux
+We have built the following Python environments for RockyLinux:
 
 |  Environment | Used with                                                         | 
 | ------------ | ---------                                                         |
