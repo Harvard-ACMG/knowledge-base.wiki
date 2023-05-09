@@ -547,7 +547,7 @@ We summarize the results of our tests below:
 
 ## Testing the Integrated Methane Inversion on RockyLinux
 
-Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) on the RockyLinux test cluster.
+Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) on the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).
 
 1. Make sure that you have [edited your `.bashrc` file to point to the RockyLinux Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#modifications-to-your-bashrc-file).
 
