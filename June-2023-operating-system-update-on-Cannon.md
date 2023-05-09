@@ -564,7 +564,12 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
   config.yml  docs/  envs/  GCClassic/  LICENSE.md  README.md  resources/  run_imi.sh*  setup_imi.sh*  src/
   ```
 
-4. Make the following edits to `config.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
+4. The `config.yml` file that ships "out-of-the-box" is set up for the AWS cluster.  Replace it with the `config.yml` that is specific to the Cannon cluster:
+  ```console
+  $ cp envs/Harvard-Cannon/config.harvard.cannon.yml .
+  ```
+
+4. Make the following edits to `config.harvard-cannon.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
   ```yaml
   ##------------------------------------------------------------------
   ## Settings for running on local cluster
@@ -596,7 +601,7 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
 
 5. Run the IMI:
   ``` console
-  $ ./run_imi.sh > imi_output.log 2>&1
+  $ ./run_imi.sh config.harvard-cannon.yml > imi_output.log 2>&1
   ```
 
 For other options, please see the IMI documentation at https://imi.readthedocs.org.
