@@ -44,18 +44,18 @@ Environment files are scripts containing commands to load both [FASRC-built soft
 
 If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
 ```console
-git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
+$ git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
 ```
 
 Or if you already have a clone of the cannon-env repository, then navigate to it
 ```console
-cd /path/to/cannon-env        # /path/to/cannon-env is the absolute path of your clone of cannon-env
-git fetch -p https://github.com/Harvard-ACMG/cannon-env
-git checkout rocky-linux 
+$ cd /path/to/cannon-env        # /path/to/cannon-env is the absolute path of your clone of cannon-env
+$ git fetch -p https://github.com/Harvard-ACMG/cannon-env
+$ git checkout rocky-linux 
 ```
 Then navigate to the `envs` subdirectory:
 ```console
-cd envs
+$ cd envs
 ```
 and you will the following environment files:
 
@@ -80,7 +80,7 @@ NOTES:
 
 To apply the settings contained in an environment file, type 
 ```console
-source <env-file-name>
+$ source <env-file-name>
 ```
 where `<env-file-name>` refers to one of the files listed above.
 
@@ -149,11 +149,11 @@ module load matlab/R2022b-fasrc01          # matlab language
 
 To find other available FASRC-built packages, use this command:
 ```console
-module avail
+$ module avail
 ```
 To find more information about a specific FASRC-built package, type:
 ```console
-module spider <package-name>
+$ module spider <package-name>
 ```
 where `<package-name>` is the name of the package you are interested in.
 
@@ -267,21 +267,21 @@ Follow these instructions to recreate your current Conda environment on RockyLin
 `
 1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
    ```console
-   conda activate my-env
-   conda env export > my-environment.yml
-   conda deactivate
+   $ conda activate my-env
+   $ conda env export > my-environment.yml
+   $ conda deactivate
    ```
 
 2. Log into the the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).  Then use the following commands:
    ```console
-   conda create --name my-new-env
-   conda activate my-new-env
-   conda env update --name root --file my-environment.yml
-   conda deactivate my-new-env
+   $ conda create --name my-new-env
+   $ conda activate my-new-env
+   $ conda env update --name root --file my-environment.yml
+   $ conda deactivate my-new-env
    ```
 3. After the switchover to RockyLinux is finished, delete your original conda environment:
    ```console
-   conda remove --name my-env --all
+   $ conda remove --name my-env --all
    ```
 
 ## Using the RockyLinux test cluster
@@ -292,19 +292,19 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
 
 2. SSH into the RockyLogin test cluster.  Replace `USERNAME` with your Cannon username.
    ```console
-   ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
+   $ ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
    ```
    The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
 
 3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
    ```console
-   salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
+   $ salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
    ```
    This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
 
 4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), such as:
    ```console
-   source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
+   $ source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
    ```
    If you wish to use GCHP, make sure you use one of the GCHP environment files above.
 
@@ -549,9 +549,9 @@ We summarize the results of our tests below:
 
 Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) on the RockyLinux test cluster.
 
-1. Make sure that you have 
+1. Make sure that you have [edited your `.bashrc` file to point to the RockyLinux Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#modifications-to-your-bashrc-file).
 
-2. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at /n/holyscratch01 or /n/holylfs05):
+2. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at `/n/holyscratch01/jacob_lab/$USER` or `/n/holylfs05/LABS/jacob_lab/$USER` (where `$USER` is your login name).
   ```console
   $ git clone -b feature/rocky-linux-envs https://github.com/geoschem/integrated-methane-inversion.git
   $ cd integrated_methane_inversion
