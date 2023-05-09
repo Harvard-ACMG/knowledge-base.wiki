@@ -547,33 +547,53 @@ We summarize the results of our tests below:
 
 ## Testing the Integrated Methane Inversion on RockyLinux
 
-Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) on the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).
+Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) with RockyLinux.
 
 1. Make sure that you have [edited your `.bashrc` file to point to the RockyLinux Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#modifications-to-your-bashrc-file).
 
-2. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at `/n/holyscratch01/jacob_lab/$USER` or `/n/holylfs05/LABS/jacob_lab/$USER` (where `$USER` is your login name).
+2. Log on to the  [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster). as described above.
+
+3. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at `/n/holyscratch01/jacob_lab/$USER` or `/n/holylfs05/LABS/jacob_lab/$USER` (where `$USER` is your login name).
   ```console
   $ git clone -b feature/rocky-linux-envs https://github.com/yantosca/integrated_methane_inversion.git
   $ cd integrated_methane_inversion
-  $ git clone --recurse-submodules https://github.com/geoschem/GCClassic.git
+
+4. Download GEOS-Chem Classic version 14.0.2.  This is the current model version that is compatible with the IMI.
+  ```console
+  $ git clone -b 14.0.2 --recurse-submodules https://github.com/geoschem/GCClassic.git
   ```
 
-3. View the contents of the `integrated_methane_inversion` folder.  Note that `config.yml` is the main configuration file and `run_imi.sh` is the main run script.
+5. View the contents of the `integrated_methane_inversion` folder.  run script.
   ```console
   $ ls
   config.yml  docs/  envs/  GCClassic/  LICENSE.md  README.md  resources/  run_imi.sh*  setup_imi.sh*  src/
   ```
 
-4. The `config.yml` file that ships "out-of-the-box" is set up for the AWS cluster.  Replace it with the `config.yml` that is specific to the Cannon cluster:
+6. Copy a GEOS-Chem environment file for Harvard-Cannon (from the `feature/rocky-linux-envs` branch) to the `integrated_methane_inversion` root folder.  We'll edit this in the following steps.
   ```console
-  $ cp envs/Harvard-Cannon/config.harvard.cannon.yml .
+  $ cp envs/Harvard-Cannon/gcclassic.rocky+gnu10.env .
   ```
 
-4. Make the following edits to `config.harvard-cannon.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
-  ```yaml
-  ##------------------------------------------------------------------
-  ## Settings for running on local cluster
-  ##------------------------------------------------------------------
+7. Check out the `dev` branch in the `integrated_methane_inversion` folder.  We need to do this to take advantage of some fixes that were made after the previous IMI release.  Switching branches will not clobber the environment files that we just copied.
+  ```console
+  $ git checkout dev
+  $ git branch
+  * dev
+    feature/rocky-linux-envs
+  ```
+
+8. Copy a the IMI configuration file for Harvard-Cannon (from the `dev` branch) to `integrated_methane_inversion` root folder.  We'll edit this in the following steps.
+  ```console
+  $ cp envs/Harvard-Cannon/config.harvard-cannon.yml .
+  ```
+
+9. Make the following edits to `config.harvard-cannon.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
+  ```yaml  
+  ## IMI preview
+  DoPreview: true
+  DOFSThreshold: 0
+
+  . . .
 
   ## Path for IMI runs and output
   OutputPath: "/path/to/integrated_methane_inversion"
@@ -582,12 +602,12 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
 
   ## Environment files
   ## See envs/README to create the Conda environment specified below
-  NCOEnv: "/path/to/integrated_methane_inversion/envs/Harvard-Cannon/gcclassic.rocky+gnu10.env"  
-  GEOSChemEnv: "/path/to/integrated_methane_inversion/envs/Harvard-Cannon/gcclassic.rocky+gnu10.env"
+  NCOEnv: "/path/to/integrated_methane_inversion/gcclassic.rocky+gnu10.env"  
+  GEOSChemEnv: "/path/to/integrated_methane_inversion/gcclassic.rocky+gnu10.env"
   CondaEnv: "imi_env"
   ```
 
-5. Edit the GEOS-Chem template run script (`integrated_methane_inversion/src/geoschem_run_scripts/ch4_run.template`) so that it will submit jobs to the RockyLinux test partition.
+10. Edit the GEOS-Chem template run script (`integrated_methane_inversion/src/geoschem_run_scripts/ch4_run.template`) so that it will submit jobs to the RockyLinux test partition.
   ```bash
   #!/bin/bash
 
@@ -599,7 +619,7 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
   ##SBATCH -p rocky    <=========== Add this line here!!
   ```
 
-5. Run the IMI:
+11. Run the IMI:
   ``` console
   $ ./run_imi.sh config.harvard-cannon.yml > imi_output.log 2>&1
   ```
