@@ -350,8 +350,8 @@ We summarize the results of our tests below:
 ### OH Metrics
 ###
 ### Left column                     Right column:
-### Ref = GCC_centos_gnu10 (Run1 )  Ref = GCC_centos_gnu10 (Run 1)
-### Dev = GCC_rocky_gnu10  (Run2 )  Dev = GCC_rocky_gnu12  (Run 3)
+### Ref = GCC_centos_gnu10 (Run 1)  Ref = GCC_centos_gnu10 (Run 1)
+### Dev = GCC_rocky_gnu10  (Run 2)  Dev = GCC_rocky_gnu12  (Run 3)
 ###############################################################################
 
 ------------------------------------------------------------
