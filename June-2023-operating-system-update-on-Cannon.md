@@ -553,7 +553,7 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
 
 2. Log on to the  [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster). as described above.
 
-3. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at `/n/holyscratch01/jacob_lab/$USER` or `/n/holylfs05/LABS/jacob_lab/$USER` (where `$USER` is your login name).
+3. Download the Integrated Methane Inversion from Bob Yantosca's forked repository.  We recommend downloading to a folder into the one of the scratch spaces, such as `/n/holyscratch01/jacob_lab/$USER` or `/n/holylfs05/LABS/jacob_lab/$USER` (where `$USER` is your login name).
   ```console
   $ git clone -b feature/rocky-linux-envs https://github.com/yantosca/integrated_methane_inversion.git
   $ cd integrated_methane_inversion
