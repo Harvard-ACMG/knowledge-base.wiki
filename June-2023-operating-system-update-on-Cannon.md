@@ -210,6 +210,8 @@ Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and 
 
 ## Python environments for RockyLinux
 
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
+
 We have built the following Python environments for RockyLinux:
 
 |  Environment | Used with                                                         | 
