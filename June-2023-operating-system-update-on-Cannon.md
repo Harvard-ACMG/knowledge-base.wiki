@@ -545,25 +545,27 @@ We summarize the results of our tests below:
   ```
 - **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 compilers use the same underlying system libraries.
 
-## Running the Integrated Methane Inversion on RockyLinux
+## Testing the Integrated Methane Inversion on RockyLinux
 
-To test the Integrated Methane Inversion code on the RockyLinux test cluster, follow these steps:
+Follow these steps to run the [Integrated Methane Inversion workflow](https://imi.readthedocs.io) on the RockyLinux test cluster.
 
-1. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at /n/holyscratch01 or /n/holylfs05):
+1. Make sure that you have 
+
+2. Download the Integrated Methane Inversion from Bob Yantosca's forked repository (preferably onto the scratch disk at /n/holyscratch01 or /n/holylfs05):
   ```console
   $ git clone -b feature/rocky-linux-envs https://github.com/geoschem/integrated-methane-inversion.git
   $ cd integrated_methane_inversion
   $ git clone --recurse-submodules https://github.com/geoschem/GCClassic.git
   ```
 
-2. View the contents of the folder
+3. View the contents of the `integrated_methane_inversion` folder.  Note that `config.yml` is the main configuration file and `run_imi.sh` is the main run script.
   ```console
   $ ls
   config.yml  docs/  envs/  GCClassic/  LICENSE.md  README.md  resources/  run_imi.sh*  setup_imi.sh*  src/
   ```
-  
-3. Make the following edits to `config.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
-  ```yamlr
+
+4. Make the following edits to `config.yml`.  Replace `/path/to/integrated_methane_inversion` with the path to your clone of the IMI repository.
+  ```yaml
   ##------------------------------------------------------------------
   ## Settings for running on local cluster
   ##------------------------------------------------------------------
@@ -575,7 +577,26 @@ To test the Integrated Methane Inversion code on the RockyLinux test cluster, fo
 
   ## Environment files
   ## See envs/README to create the Conda environment specified below
-  NCOEnv: "/path/to/integrated_methane_inversion/envs/gcclassic.rocky+gnu10.env"  
-  GEOSChemEnv: "/path/to/integrated_methane_inversion/envs/gcclassic.rocky+gnu10.env"
+  NCOEnv: "/path/to/integrated_methane_inversion/envs/Harvard-Cannon/gcclassic.rocky+gnu10.env"  
+  GEOSChemEnv: "/path/to/integrated_methane_inversion/envs/Harvard-Cannon/gcclassic.rocky+gnu10.env"
   CondaEnv: "imi_env"
   ```
+
+5. Edit the GEOS-Chem template run script (`integrated_methane_inversion/src/geoschem_run_scripts/ch4_run.template`) so that it will submit jobs to the RockyLinux test partition.
+  ```bash
+  #!/bin/bash
+
+  ##SBATCH -c 8
+  ##SBATCH -N 1
+  ##SBATCH -t 0-06:00
+  ##SBATCH --mem=32000
+  ##SBATCH --mail-type=END
+  ##SBATCH -p rocky    <=========== Add this line here!!
+  ```
+
+5. Run the IMI:
+  ``` console
+  $ ./run_imi.sh > imi_output.log 2>&1
+  ```
+
+For other options, please see the IMI documentation at https://imi.readthedocs.org.
