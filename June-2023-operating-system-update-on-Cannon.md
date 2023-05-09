@@ -612,7 +612,7 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
     NCOEnv: "/path/to/integrated_methane_inversion/gcclassic.rocky+gnu10.env"  
     GEOSChemEnv: "/path/to/integrated_methane_inversion/gcclassic.rocky+gnu10.env"
     CondaEnv: "imi_env"
-  ```
+    ```
 
 10. Edit the GEOS-Chem template run script (`integrated_methane_inversion/src/geoschem_run_scripts/ch4_run.template`) so that it will submit jobs to the RockyLinux test partition.
     ```bash
@@ -632,12 +632,13 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
     ```
 
 After following the above steps, you should see a `preview_diagnostics.txt` file with output similar to this:
+
 ```console
 ##Found 505 observations in the region of interest
 ##approximate cost = $0.25 for on-demand instance
 ##                 = $0.08 for spot instance
 ##Total prior emissions in region of interest = 0.012884588180591391 Tg/y 
-
+  
 ##k = [1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903
  1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903
  1.25903 1.25903] kg-1 m2 s
