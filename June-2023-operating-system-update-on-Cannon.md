@@ -624,4 +624,21 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
   $ ./run_imi.sh config.harvard-cannon.yml > imi_output.log 2>&1
   ```
 
+After following the above steps, you should see a `preview_diagnostics.txt` file with output similar to this:
+```console
+##Found 505 observations in the region of interest
+##approximate cost = $0.25 for on-demand instance
+##                 = $0.08 for spot instance
+##Total prior emissions in region of interest = 0.012884588180591391 Tg/y 
+
+##k = [1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903
+ 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903 1.25903
+ 1.25903 1.25903] kg-1 m2 s
+##a = [4.66e-03 9.00e-04 0.00e+00 1.00e-05 7.00e-05 0.00e+00 0.00e+00 2.00e-05
+ 1.40e-04 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 2.00e-05 0.00e+00
+ 0.00e+00 0.00e+00 4.00e-05 0.00e+00] 
+
+expectedDOFS: 0.00587
+```
+
 For other options, please see the IMI documentation at https://imi.readthedocs.org.
