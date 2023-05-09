@@ -557,6 +557,7 @@ Follow these steps to run the [Integrated Methane Inversion workflow](https://im
   ```console
   $ git clone -b feature/rocky-linux-envs https://github.com/yantosca/integrated_methane_inversion.git
   $ cd integrated_methane_inversion
+  ```
 
 4. Download GEOS-Chem Classic version 14.0.2.  This is the current model version that is compatible with the IMI.
   ```console
