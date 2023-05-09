@@ -473,10 +473,41 @@ We summarize the results of our tests below:
 
 #### Run 6 vs. Run 4
 - **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
-- **Results:** Because Run 6 is identical to Run 5, then the comparison of Run 6 vs. Run 4 should be identical to Run 5 vs. Run 4. 
-```console
-```
-- **Takeaways:** TBD
+- **Results:** Because Run 6 is identical to Run 5, then the comparison of Run 6 vs. Run 4 is also identical to Run 5 vs. Run 4. 
+  ```console
+  ###############################################################################
+  ### OH Metrics
+  ###
+  ### Left column:                      Right column:
+  ### Ref = GCHP_centos_gnu10 (Run 4)   Ref = GCHP_centos_gnu10 (Run 4)
+  ### Dev = GCHP_rocky_gnu10  (Run 5)   Dev = GCHP_rocky_gnu12  (Run 6)
+  ###############################################################################
+
+  ------------------------------------------------------------
+  Global mass-weighted OH concentration [10^5 molec cm^-3]
+  ------------------------------------------------------------
+  Run 4    : 13.16007998549    Run 4    : 13.16007998549
+  Run 5    : 13.16022032913    Run 6    : 13.16022032913
+  Abs diff :  0.00014034365    Abs diff :  0.00014034365
+   %  diff :  0.001066          %  diff :  0.001066
+
+  ------------------------------------------------------------
+  CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Ref      :  4.717519         Run 4    :  4.717519 
+  Dev      :  4.717485         Run 6    :  4.717485 
+  Abs diff : -0.000034         Abs diff : -0.000034
+   %  diff : -0.000722          %  diff : -0.000722
+
+  ------------------------------------------------------------
+  CH4 lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Ref      :  7.958901         Run 4    :  7.958901
+  Dev      :  7.958847         Run 6    :  7.958847
+  Abs diff : -0.000054         Abs diff : -0.000054 
+   %  diff : -0.000684          %  diff : -0.000684
+  ```
+- **Takeaways:** Runs 5 and 6 are identical.  OH changes by +0.001%, which is negligble.  This is a smaller amount of change as seen in GEOS-Chem Classic, however.
 
 #### Run 6 vs. Run 5
 - **Brief description:** Compares GCHP runs using 2 different compiler versions on RockyLinux.
