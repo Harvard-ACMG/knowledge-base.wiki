@@ -30,7 +30,7 @@ The key things that you should know are:
 
 **DON'T PANIC!** Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
 
-FASRC also plans to release a Singularity container with the prior CentOS 7 environment.  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
+FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
 ### Can I test my own software on RockyLinux before the switchover?
 
