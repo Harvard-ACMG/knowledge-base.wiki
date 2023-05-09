@@ -26,11 +26,11 @@ The key things that you should know are:
 
 3. If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
 
+4. FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
+
 ### Should I panic?
 
 **DON'T PANIC!** Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
-
-FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
 ### Can I test my own software on RockyLinux before the switchover?
 
@@ -86,7 +86,7 @@ where `<env-file-name>` refers to one of the files listed above.
 
 ## FASRC core software packages for RockyLinux
 
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the software packages listed below.  Once the switchover occurs in June 2023, then these software packages can be used on all Cannon login and computational nodes.**
 
 FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). FASRC-built packages use this naming scheme:
 ```console
@@ -159,7 +159,7 @@ where `<package-name>` is the name of the package you are interested in.
 
 ## Locally-built software packages built for RockyLinux
 
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the software packages listed below.  Once the switchover occurs in June 2023, then these software packages can be used on all Cannon login and computational nodes.**
 
 In addition to the [FASRC-built software packages that we previously discussed](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux), the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
 
@@ -210,7 +210,7 @@ Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and 
 
 ## Python environments for RockyLinux
 
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the modules listed below.  Once the switchover occurs in June 2023, then these modules can be used on all Cannon login and computational nodes.**
+**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the Python environments listed below.  Once the switchover occurs in June 2023, then these Python environments can be used on all Cannon login and computational nodes.**
 
 We have built the following Python environments for RockyLinux:
 
