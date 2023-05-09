@@ -344,8 +344,41 @@ We summarize the results of our tests below:
 
 #### Run 3 vs. Run 1
 - **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
-- **Results:** Because Run 3 is identical to Run 2, the comparison of Run 3 vs. Run 1 should be identical to Run 2 vs. Run 1. 
-- **Takeaways:**
+- **Results:** Because Run 3 is identical to Run 2, the comparison of Run 3 vs. Run 1 gives identical results to Run 2 vs. Run 1. This is evident in the table of OH metrics shown below: 
+```console
+###############################################################################
+### OH Metrics
+###
+### Left column                     Right column:
+### Ref = GCC_centos_gnu10 (Run1 )  Ref = GCC_centos_gnu10 (Run 1)
+### Dev = GCC_rocky_gnu10  (Run2 )  Dev = GCC_rocky_gnu12  (Run 3)
+###############################################################################
+
+------------------------------------------------------------
+Global mass-weighted OH concentration [10^5 molec cm^-3]
+------------------------------------------------------------
+Run 1    : 13.07896632314      Run 1    : 13.07896632314
+Run 2    : 13.09341931491      Run 3    : 13.09341931491
+Abs diff :  0.01445299178      Abs diff :  0.01445299178 
+ %  diff :  0.110506            %  diff :  0.110506
+
+------------------------------------------------------------
+CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
+------------------------------------------------------------
+Run 1    :  4.753380           Run 1    :  4.753380
+Run 2    :  4.746909           Run 3    :  4.746909
+Abs diff : -0.006471           Abs diff : -0.006471
+ %  diff : -0.136133            %  diff : -0.136133
+
+------------------------------------------------------------
+CH4 lifetime w/r/t tropospheric OH [years]
+------------------------------------------------------------
+Run 1    :  8.019566           Run 1    :  8.019566  
+Run 2    :  8.008516           Run 3    :  8.008516 
+Abs diff : -0.011050           Abs diff : -0.011050 
+ %  diff : -0.137782            %  diff : -0.137782 
+```
+- **Takeaways:** Compiling GEOS-Chem Classic with the GNU 10.2.0 compilers or the GNU 12.2.0 yields identical numerical results.  The difference in the OH metrics are small (approx 0.1% or 0.001 absolute).  This may be attributed to the difference in onboard libraries used by the compilers between CentOS and RockyLinux.
 
 #### Run 3 vs. Run 2
 
