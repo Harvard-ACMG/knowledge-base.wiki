@@ -339,9 +339,11 @@ We summarize the results of our tests below:
 
 #### Run 2 vs. Run 1 
 - **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using the same compiler version.
-- **Results:** Very small differences in most species, as shown by the mass table and selected printouts.  Likely attributed to the differences in numerical libraries used by the compilers between CentOS and RockyLinux
+- **Results:** Very small differences in most species, as shown by the mass table and selected printouts.  OH increased by 0.11%. Likely attributed to the differences in numerical libraries used by the compilers between CentOS and RockyLinux
 
   [Total atmospheric mass of species: Run 2 vs Run1](https://github.com/Harvard-ACMG/knowledge-base/files/11432192/Mass_Table_2v1.txt)
+
+  [OH metrics Run2 vs Run1](https://github.com/Harvard-ACMG/knowledge-base/files/11432389/oh_metrics_2v1.txt)
 
   ![o3_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/dc06d340-cf27-47b9-bc26-92989e0865ac)
 
