@@ -341,130 +341,131 @@ We summarize the results of our tests below:
 - **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using the same compiler version.
 - **Results:** Very small differences in most species, as shown by the mass table and selected printouts.  Likely attributed to the differences in numerical libraries used by the compilers between CentOS and RockyLinux
 
-[Total atmospheric mass of species: Run 2 vs Run1](https://github.com/Harvard-ACMG/knowledge-base/files/11432192/Mass_Table_2v1.txt)
+  [Total atmospheric mass of species: Run 2 vs Run1](https://github.com/Harvard-ACMG/knowledge-base/files/11432192/Mass_Table_2v1.txt)
 
-![o3_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/dc06d340-cf27-47b9-bc26-92989e0865ac)
+  ![o3_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/dc06d340-cf27-47b9-bc26-92989e0865ac)
 
-![co_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/d32caeab-ec21-4919-8cf0-f99afdd11f39)
+  ![co_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/d32caeab-ec21-4919-8cf0-f99afdd11f39)
 
-![oh_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/437a4d2a-94cb-4cb7-82d1-7e64e529b194)
+  ![oh_surface_2v1](https://github.com/Harvard-ACMG/knowledge-base/assets/5880296/437a4d2a-94cb-4cb7-82d1-7e64e529b194)
 
 - **Takeaways:**
 
 #### Run 3 vs. Run 1
 - **Brief description:** Compares GC Classic runs on CentOS 7 and RockyLinux 8.7 using different compiler versions.
 - **Results:** Because Run 3 is identical to Run 2, the comparison of Run 3 vs. Run 1 gives identical results to Run 2 vs. Run 1. This is evident in the table of OH metrics shown below: 
-```console
-###############################################################################
-### OH Metrics
-###
-### Left column                     Right column:
-### Ref = GCC_centos_gnu10 (Run 1)  Ref = GCC_centos_gnu10 (Run 1)
-### Dev = GCC_rocky_gnu10  (Run 2)  Dev = GCC_rocky_gnu12  (Run 3)
-###############################################################################
+  ```console
+  ###############################################################################
+  ### OH Metrics
+  ###
+  ### Left column                     Right column:
+  ### Ref = GCC_centos_gnu10 (Run 1)  Ref = GCC_centos_gnu10 (Run 1)
+  ### Dev = GCC_rocky_gnu10  (Run 2)  Dev = GCC_rocky_gnu12  (Run 3)
+  ###############################################################################
 
-------------------------------------------------------------
-Global mass-weighted OH concentration [10^5 molec cm^-3]
-------------------------------------------------------------
-Run 1    : 13.07896632314      Run 1    : 13.07896632314
-Run 2    : 13.09341931491      Run 3    : 13.09341931491
-Abs diff :  0.01445299178      Abs diff :  0.01445299178 
- %  diff :  0.110506            %  diff :  0.110506
+  ------------------------------------------------------------
+  Global mass-weighted OH concentration [10^5 molec cm^-3]
+  ------------------------------------------------------------
+  Run 1    : 13.07896632314      Run 1    : 13.07896632314
+  Run 2    : 13.09341931491      Run 3    : 13.09341931491
+  Abs diff :  0.01445299178      Abs diff :  0.01445299178 
+   %  diff :  0.110506            %  diff :  0.110506
 
-------------------------------------------------------------
-CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
-------------------------------------------------------------
-Run 1    :  4.753380           Run 1    :  4.753380
-Run 2    :  4.746909           Run 3    :  4.746909
-Abs diff : -0.006471           Abs diff : -0.006471
- %  diff : -0.136133            %  diff : -0.136133
+  ------------------------------------------------------------
+  CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Run 1    :  4.753380           Run 1    :  4.753380
+  Run 2    :  4.746909           Run 3    :  4.746909
+  Abs diff : -0.006471           Abs diff : -0.006471
+   %  diff : -0.136133            %  diff : -0.136133
 
-------------------------------------------------------------
-CH4 lifetime w/r/t tropospheric OH [years]
-------------------------------------------------------------
-Run 1    :  8.019566           Run 1    :  8.019566  
-Run 2    :  8.008516           Run 3    :  8.008516 
-Abs diff : -0.011050           Abs diff : -0.011050 
- %  diff : -0.137782            %  diff : -0.137782 
-```
+  ------------------------------------------------------------
+  CH4 lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Run 1    :  8.019566           Run 1    :  8.019566  
+  Run 2    :  8.008516           Run 3    :  8.008516 
+  Abs diff : -0.011050           Abs diff : -0.011050 
+   %  diff : -0.137782            %  diff : -0.137782 
+  ```
 - **Takeaways:** Compiling GEOS-Chem Classic with the GNU 10.2.0 compilers or the GNU 12.2.0 yields identical numerical results.  The difference in the OH metrics are small (approx 0.1% or 0.001 absolute).  This may be attributed to the difference in onboard libraries used by the compilers between CentOS and RockyLinux.
 
 #### Run 3 vs. Run 2
 
 - **Brief description:** Compares GC Classic runs using 2 different compiler versions on RockyLinux.
 - **Results:** 100% identical
-```console
-################################################################################
-### Benchmark summary table                                                  ###
-###                                                                          ###
-### Ref = GCC_rocky_gnu10                                                    ###
-### Dev = GCC_rocky_gnu12                                                    ###
-################################################################################
+  ```console
+  ################################################################################
+  ### Benchmark summary table                                                  ###
+  ###                                                                          ###
+  ### Ref = GCC_rocky_gnu10                                                    ###
+  ### Dev = GCC_rocky_gnu12                                                    ###
+  ################################################################################
+  
+  -------------------------------------------------------------------------------
+  AerosolMass: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-AerosolMass: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Aerosols: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-Aerosols: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Emissions: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-Emissions: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  -------------------------------------------------------------------------------
+  JValues: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-JValues: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Metrics: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-Metrics: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  -------------------------------------------------------------------------------
+  SpeciesConc: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
 
--------------------------------------------------------------------------------
-SpeciesConc: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
-
--------------------------------------------------------------------------------
-StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
-```
+  -------------------------------------------------------------------------------
+  StateMet: GCC_rocky_gnu12 is identical to GCC_rocky_gnu10
+  ```
 - **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 compilers use the same underlying system libraries.
 
 #### Run 5 vs. Run 4
 - **Brief description:** Compares GCHP runs on CentOS 7 and RockyLinux 8.7 using the same compiler.
 - **Results:** OH metrics change by +/- 0.001% or less.  
   
-```console
-###############################################################################
-### OH Metrics
-### Ref = GCHP_centos_gnu10
-### Dev = GCHP_rocky_gnu10
-###############################################################################
+  ```console
+  ###############################################################################
+  ### OH Metrics
+  ### Ref = GCHP_centos_gnu10
+  ### Dev = GCHP_rocky_gnu10
+  ###############################################################################
 
-------------------------------------------------------------
-Global mass-weighted OH concentration [10^5 molec cm^-3]
-------------------------------------------------------------
-Ref      : 13.16007998549
-Dev      : 13.16022032913
-Abs diff :  0.00014034365
- %  diff :  0.001066
+  ------------------------------------------------------------
+  Global mass-weighted OH concentration [10^5 molec cm^-3]
+  ------------------------------------------------------------
+  Ref      : 13.16007998549
+  Dev      : 13.16022032913
+  Abs diff :  0.00014034365
+   %  diff :  0.001066
 
-------------------------------------------------------------
-CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
-------------------------------------------------------------
-Ref      :  4.717519
-Dev      :  4.717485
-Abs diff : -0.000034 
- %  diff : -0.000722
+  ------------------------------------------------------------
+  CH3CCl3 (aka MCF) lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Ref      :  4.717519
+  Dev      :  4.717485
+  Abs diff : -0.000034 
+   %  diff : -0.000722
 
-------------------------------------------------------------
-CH4 lifetime w/r/t tropospheric OH [years]
-------------------------------------------------------------
-Ref      :  7.958901
-Dev      :  7.958847
-Abs diff : -0.000054
- %  diff : -0.000684
-```
+  ------------------------------------------------------------
+  CH4 lifetime w/r/t tropospheric OH [years]
+  ------------------------------------------------------------
+  Ref      :  7.958901
+  Dev      :  7.958847
+  Abs diff : -0.000054
+   %  diff : -0.000684
+  ```
 - The Dev/Ref ratios for O3 varies by +/- 0.01% at the surface.. Other species show similar behavior.
 
-![ox_surface](https://user-images.githubusercontent.com/5880296/233193182-25d02033-3ca1-45e0-95a1-fce6b7828a2a.png)
+  ![ox_surface](https://user-images.githubusercontent.com/5880296/233193182-25d02033-3ca1-45e0-95a1-fce6b7828a2a.png)
 
 - The Dev/Ref ratios for O3 varies by +/- 0.003% in zonal means. Other species show similar behavior.
-![ox_zonal](https://user-images.githubusercontent.com/5880296/233193223-7f0cb958-94f8-42c4-9189-b597bb68d6a7.png)
+
+  ![ox_zonal](https://user-images.githubusercontent.com/5880296/233193223-7f0cb958-94f8-42c4-9189-b597bb68d6a7.png)
 
 - **Takeaways:** Using the same compiler on different operating systems causes very small differences in GCHP output. This is probably attributed to differences in software libraries between CentOS 7 and RockyLinux 8.1.1.  One note: The ESMF version used on RockyLinux (8.1.1) is newer than that used on CentOS 7.  But the differences observed do not indicate any systematic bias.
 
@@ -478,33 +479,33 @@ Abs diff : -0.000054
 #### Run 6 vs. Run 5
 - **Brief description:** Compares GCHP runs using 2 different compiler versions on RockyLinux.
 - **Results:** 100% identical
-```console
-################################################################################
-### Benchmark summary table                                                  ###
-###                                                                          ###
-### Ref = GCHP_rocky_gnu10                                                   ###
-### Dev = GCHP_rocky_gnu12                                                   ###
-################################################################################
+  ```console
+  ################################################################################
+  ### Benchmark summary table                                                  ###
+  ###                                                                          ###
+  ### Ref = GCHP_rocky_gnu10                                                   ###
+  ### Dev = GCHP_rocky_gnu12                                                   ###
+  ################################################################################
 
--------------------------------------------------------------------------------
-AerosolMass: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  AerosolMass: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-Aerosols: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Aerosols: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-Emissions: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Emissions: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-JValues: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  JValues: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-Metrics: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  Metrics: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-SpeciesConc: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  -------------------------------------------------------------------------------
+  SpeciesConc: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
 
--------------------------------------------------------------------------------
-StateMet: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
-```
+  -------------------------------------------------------------------------------
+  StateMet: GCHP_rocky_gnu12 is identical to GCHP_rocky_gnu10
+  ```
 - **Takeaways:** Using RockyLinux 8.7 but Switching GNU compiler versions does not affect simulation results.  This is likely due to the fact that both GNU 10.2.0 and GNU 12.2.0 compilers use the same underlying system libraries.
