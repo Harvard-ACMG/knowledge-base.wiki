@@ -298,7 +298,7 @@ Follow these steps if you wish to use the RockyLinux test cluster to test your s
 
 3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
    ```console
-   $ salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
+   $ salloc --x11=all -c 8 -N 1 --mem=32000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
    ```
    This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
 
