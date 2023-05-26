@@ -653,7 +653,7 @@ For other options, please see the IMI documentation at https://imi.readthedocs.o
 
 Once the operating system switchover to RockyLinux 8.7 has been completed, you may encounter warning messages such as:
 
-``console
+```console
 WARNING: POSSIBLE DNS SPOOFING DETECTED!
 ```
 and/or 
