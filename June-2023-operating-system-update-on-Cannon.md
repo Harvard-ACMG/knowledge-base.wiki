@@ -646,3 +646,20 @@ expectedDOFS: 0.00587
 ```
 
 For other options, please see the IMI documentation at https://imi.readthedocs.org.
+
+## What to know after the switchover happens
+
+### SSH or DNS key errors
+
+Once the operating system switchover to RockyLinux 8.7 has been completed, you may encounter warning messages such as:
+
+``console
+WARNING: POSSIBLE DNS SPOOFING DETECTED!
+```
+and/or 
+```console
+The RSA host key for login.rc.fas.harvard.edu has changed error messages.
+```
+After an update of nodes the SSH key fingerprint of a node may change. This will, in turn, cause an error when you next try to log into that node as your locally stored key will no longer match.  
+
+To clear the errors, [follow these instructions on the FASRC docs site](https://docs.rc.fas.harvard.edu/kb/ssh-key-error/).
