@@ -11,6 +11,15 @@ Each GEOS-Chem Classic or GCHP run directory that you create will contain sample
 
   - GCHP run script [GCHP run](https://github.com/geoschem/geos-chem/blob/main/run/GCHP/runScriptSamples/operational_examples/harvard_gcst/gchp.run)
 
+We recommend specifying multiple partitions by adding this command to the top of your run script:
+
+```console
+#SBATCH -p huce_intel,seas_compute,shared,serial_requeue
+```
+Your job will start executing in the partition that has availability first.
+
+NOTE: The `serial_requeue` partition can only be used with jobs of 8 CPU or less.  These jobs may be pre-empted if priority demands.  This would be an OK choice for short testing runs but not for long production simulations.
+
 ### Force your job to run on a certain type of CPU
 
 The `seas_compute` partition consists of nodes with different CPU types.  Normally, your job will run on whichever node frees up first.  If you wish to restrict your run to a specific CPU type, add one of these commands to the top of your run script:
