@@ -665,3 +665,7 @@ The RSA host key for login.rc.fas.harvard.edu has changed error messages.
 After an update of nodes the SSH key fingerprint of a node may change. This will, in turn, cause an error when you next try to log into that node as your locally stored key will no longer match.  
 
 To clear the errors, [follow these instructions on the FASRC docs site](https://docs.rc.fas.harvard.edu/kb/ssh-key-error/).
+
+### Login nodes will have restricted CPU and memory
+
+After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job on a computational node](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs).
