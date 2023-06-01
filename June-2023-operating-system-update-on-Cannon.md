@@ -668,4 +668,4 @@ To clear the errors, [follow these instructions on the FASRC docs site](https://
 
 ### Login nodes will have restricted CPU and memory
 
-After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job on a computational node](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs).
+After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
