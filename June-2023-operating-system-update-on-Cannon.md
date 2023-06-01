@@ -2,7 +2,7 @@
 
 ### What is happening?
 
-The operating system on Cannon is slated to be replaced during the annual powerdown from June 5-8, 2023.  As FAS Research Computing wrote:
+The operating system on Cannon is slated to be replaced during the annual powerdown from June 5-8, 2023.  Asin FAS Research Computing wrote:
 
 > As part of our [June 5-8, 2023 MGHPCC Downtime](https://www.rc.fas.harvard.edu/blog/2023-downtime/), FASRC will be upgrading the cluster operating system from CentOS 7 to RockyLinux 8. Details as to why the transition is taking place are provided on the [downtime page](https://www.rc.fas.harvard.edu/blog/2023-downtime/).
 
@@ -285,6 +285,8 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    ```
 
 ## Using the RockyLinux test cluster
+
+**NOTE: The RockyLinux test cluster will cease to exist after the Cannon shutdown is complete.  Then all nodes will be running RockyLinux.**
 
 Follow these steps if you wish to use the RockyLinux test cluster to test your software.
 
