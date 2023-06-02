@@ -682,4 +682,6 @@ Steve Wofsy wrote:
 >
 >`/n/holylfs04/LABS/wofsy_lab/Everyone`
 >
->and can be accessed by anyone on the cluster. The documentation for setting up this framework and using it is developing, but this text file makes it easy.
+>and can be accessed by anyone on the cluster. The documentation for setting up this framework and using it is developing, but this text file makes it easy:
+>
+>`/n/holylfs04/LABS/wofsy_lab/Everyone/rocky_docker_run_jobs_export.txt`
