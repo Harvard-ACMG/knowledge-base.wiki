@@ -669,3 +669,17 @@ To clear the errors, [follow these instructions on the FASRC docs site](https://
 ### Login nodes will have restricted CPU and memory
 
 After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
+
+### Setup for using R on RockyLinux
+
+Here is some important information for those who need to use the R programming languge on RockyLinux.
+
+Steve Wofsy wrote:
+
+> There are some challenges in using R on the upcoming Rocky 8 installation.  Since there is not a consistent set of the required modules for geospatial analysis (GDAL, GEOS, PROJ, UNUNITS,...), it is basically impossible to install packages terra, raster, etc on one's own.  We succeeded in getting the spack package manager to work, but there were still challenges in specifying paths to the libraries.  So we have adopted the geospatial docker container that is available from git.  (Anyone wanting access to the spackR library collection can ask me for instructions on how to use it and not disable the bash shell...). Thanks to Jason Wells for making this happen.
+>
+>I have attached the instructions for running R from the container.  The docker has transparent access to the cannon file system. Also, there is a hack included to allow you to run jobs on the cluster from the container. The relevant files are in 
+>
+>`/n/holylfs04/LABS/wofsy_lab/Everyone`
+>
+>and can be accessed by anyone on the cluster. The documentation for setting up this framework and using it is developing, but this text file makes it easy.
