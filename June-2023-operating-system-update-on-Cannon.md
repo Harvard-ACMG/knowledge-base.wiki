@@ -613,7 +613,7 @@ For other options, please see the IMI documentation at https://imi.readthedocs.o
 
 ### The RockyLinux test cluster will cease to exist
 
-Once Cannon is powered up on June 9, 2023, the RockyLinux test cluster will have ceased to exist.  By this time all of the nodes will be running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page.
+When Cannon was powered up on June 9, 2023, the RockyLinux test cluster ceased to exist.  All Cannon nodes are now running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page in order to avoid confusion.
 
 ### SSH or DNS key errors
 
