@@ -255,7 +255,7 @@ If you wish to resume using existing Conda environments on CentOS, then comment 
 ### Recreating your Conda environment on RockyLinux
 
 Follow these instructions to recreate your current Conda environment on RockyLinux:
-`
+
 1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
    ```console
    $ conda activate my-env
