@@ -1,12 +1,12 @@
 ## Overview
 
-### What is happening?
+### What happened?
 
-The operating system on Cannon is slated to be replaced during the annual powerdown from June 5-8, 2023.  Asin FAS Research Computing wrote:
+The operating system on Cannon was replaced during the annual powerdown from June 5-8, 2023.  Asin FAS Research Computing wrote:
 
 > As part of our [June 5-8, 2023 MGHPCC Downtime](https://www.rc.fas.harvard.edu/blog/2023-downtime/), FASRC will be upgrading the cluster operating system from CentOS 7 to RockyLinux 8. Details as to why the transition is taking place are provided on the [downtime page](https://www.rc.fas.harvard.edu/blog/2023-downtime/).
 
-### Why is this happening?
+### Why did this happen?
 
 The current CentOS 7 operating system is going out of support in 2023.  If you want to know the nitty-gritty details, [see this post](https://www.theregister.com/2021/01/26/killing_centos/#:~:text=Interview%20Brian%20Exelbierd%2C%20responsible%20for,refused%20to%20invest%20in%20it). 
 (TL;DR: RedHat Linux was acquired by IBM, and didn't want to support the open-source CentOS project any longer.)
@@ -32,10 +32,6 @@ The key things that you should know are:
 
 **DON'T PANIC!** Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
 
-### Can I test my own software on RockyLinux before the switchover?
-
-**YES!**  FASRC has created a RockyLinux test cluster (`rockylogin.rc.fas.harvard.edu`) that you can use for testing.  [See below for detailed usage instructions.](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)
-
 ## Environment files for RockyLinux
 
 The GEOS-Chem Support Team has created a new branch named `rocky-linux` in the [cannon-env repository](https://github.com/Harvard-ACMG/cannon-env). In this branch you will find updated **environment files** for GEOS-Chem Classic and GCHP for use with RockyLinux.
@@ -44,14 +40,15 @@ Environment files are scripts containing commands to load both [FASRC-built soft
 
 If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
 ```console
-$ git clone -b rocky-linux https://github.com/Harvard-ACMG/cannon-env
+$ git clone https://github.com/Harvard-ACMG/cannon-env
 ```
 
 Or if you already have a clone of the cannon-env repository, then navigate to it
 ```console
 $ cd /path/to/cannon-env        # /path/to/cannon-env is the absolute path of your clone of cannon-env
 $ git fetch -p https://github.com/Harvard-ACMG/cannon-env
-$ git checkout rocky-linux 
+$ git checkout main
+$ git pull
 ```
 Then navigate to the `envs` subdirectory:
 ```console
@@ -85,8 +82,6 @@ $ source <env-file-name>
 where `<env-file-name>` refers to one of the files listed above.
 
 ## FASRC core software packages for RockyLinux
-
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the software packages listed below.  Once the switchover occurs in June 2023, then these software packages can be used on all Cannon login and computational nodes.**
 
 FASRC have built several **core packages (aka modules)** for RockyLinux.  These include compilers, netCDF libraries, MPI libraries, and programming languages (and their dependencies). FASRC-built packages use this naming scheme:
 ```console
@@ -159,8 +154,6 @@ where `<package-name>` is the name of the package you are interested in.
 
 ## Locally-built software packages built for RockyLinux
 
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the software packages listed below.  Once the switchover occurs in June 2023, then these software packages can be used on all Cannon login and computational nodes.**
-
 In addition to the [FASRC-built software packages that we previously discussed](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux), the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
 
 ### ESMF
@@ -209,8 +202,6 @@ where:
 Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and `packages.yaml`) in our [spack-env repository](https://github.com/Harvard-ACMG/spack-env) have been set up in order to ensure that packages that require netCDF (e.g. `cdo, `nco`, `ncview`) will use the FASRC-built netCDF modules. Otherwise, Spack start installing a new version of netCDF (with dependencies) that will cause package conflicts.  
 
 ## Python environments for RockyLinux
-
-**NOTE: You must first log into the RockyLinux test cluster ([as described below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster)) in order to use the Python environments listed below.  Once the switchover occurs in June 2023, then these Python environments can be used on all Cannon login and computational nodes.**
 
 We have built the following Python environments for RockyLinux:
 
@@ -272,7 +263,7 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    $ conda deactivate
    ```
 
-2. Log into the the [RockyLinux test cluster](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#using-the-rockylinux-test-cluster).  Then use the following commands:
+2. Log into Cannon  Then use the following commands:
    ```console
    $ conda create --name my-new-env
    $ conda activate my-new-env
@@ -283,37 +274,6 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    ```console
    $ conda remove --name my-env --all
    ```
-
-## Using the RockyLinux test cluster
-
-**NOTE: The RockyLinux test cluster will cease to exist after the Cannon shutdown is complete.  Then all nodes will be running RockyLinux.**
-
-Follow these steps if you wish to use the RockyLinux test cluster to test your software.
-
-1. Open a new terminal window from your PC or Mac.  **DO NOT LOG IN FROM ANOTHER CANNON NODE** (this will cause module conflicts).
-
-2. SSH into the RockyLogin test cluster.  Replace `USERNAME` with your Cannon username.
-   ```console
-   $ ssh -YA -o StrictHostKeyChecking=accept-new USERNAME@rockylogin.rc.fas.harvard.edu
-   ```
-   The `-o StrictHostKeyChecking=accept-new` is needed in order to prevent you from typing "yes" each time you use SSH. This is because the RockyLogin cluster is using a slightly different IP address than the regular Cannon cluster which causes SSH key validation issues.
-
-3. Once you have logged in, use this command to start an interactive session on the `rocky` partition.
-   ```console
-   $ salloc --x11=all -c 8 -N 1 --mem=32000 -t 0-08:00 -p rocky --constraint=intel && ssh -CY $SLURM_JOB_NODELIST
-   ```
-   This ensures that you will be placed onto an Intel node (w/ Cascade Lake CPUs) running RockyLinux.  As it so happens, the login nodes on `rockylogin.fas.rc.harvard.edu` use AMD CPUs, which are unsuitable for GEOS-Chem and GCHP.
-
-4. Source one of the [environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), such as:
-   ```console
-   $ source /path/to/gcclassic.rocky+gnu10.env     # Load GCClassic environment file for Rocky Linux and GNU 10.2.0 compilers
-   ```
-   If you wish to use GCHP, make sure you use one of the GCHP environment files above.
-
-At this point you should be able to build and run GEOS-Chem, GCHP, and other software.
-
-For more information about the RockyLinux test cluster, see the [FASRC RockyLinux transition guide](https://docs.rc.fas.harvard.edu/kb/rocky-8-transition-guide/).
-
 ## Validation
 
 The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in order to determine:
