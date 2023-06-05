@@ -611,6 +611,10 @@ For other options, please see the IMI documentation at https://imi.readthedocs.o
 
 ## What to know after the switchover happens
 
+### The RockyLinux test cluster will cease to exist
+
+Once Cannon is powered up on June 9, 2023, the RockyLinux test cluster will have ceased to exist.  By this time all of the nodes will be running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page.
+
 ### SSH or DNS key errors
 
 Once the operating system switchover to RockyLinux 8.7 has been completed, you may encounter warning messages such as:
