@@ -214,7 +214,7 @@ We encourage users to test with their own Python scripts and to report any issue
 
 ### Modifications to your .bashrc file
 
-If you wish to use or test our Python environments on the RockyLinux test cluster, first comment out the following lines at the end of the bashrc file. as shown below:
+If you wish to use our Python environments for RockyLinux, remove out the following lines at the end of the bashrc file. as shown below:
 
 ```bash
 ## >>> conda initialize >>>
@@ -235,7 +235,6 @@ If you wish to use or test our Python environments on the RockyLinux test cluste
 then add these lines:
 
 ```bash
-### ROCKY TESTING
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
 __conda_setup="$('/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
@@ -250,7 +249,6 @@ else
 fi
 unset __conda_setup
 ```
-If you wish to resume using existing Conda environments on CentOS, then comment out the lines for RockyLinux and uncomment the lines for CentOS.
 
 ### Recreating your Conda environment on RockyLinux
 
