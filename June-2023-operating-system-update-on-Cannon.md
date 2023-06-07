@@ -2,13 +2,13 @@
 
 ### What happened?
 
-The operating system on Cannon was replaced during the annual powerdown from June 5-8, 2023.  Asin FAS Research Computing wrote:
+The operating system on Cannon was replaced during the annual powerdown from June 5-8, 2023.  As FAS Research Computing wrote:
 
 > As part of our [June 5-8, 2023 MGHPCC Downtime](https://www.rc.fas.harvard.edu/blog/2023-downtime/), FASRC will be upgrading the cluster operating system from CentOS 7 to RockyLinux 8. Details as to why the transition is taking place are provided on the [downtime page](https://www.rc.fas.harvard.edu/blog/2023-downtime/).
 
 ### Why did this happen?
 
-The current CentOS 7 operating system is going out of support in 2023.  If you want to know the nitty-gritty details, [see this post](https://www.theregister.com/2021/01/26/killing_centos/#:~:text=Interview%20Brian%20Exelbierd%2C%20responsible%20for,refused%20to%20invest%20in%20it). 
+The current CentOS 7 operating system went out of support in 2023.  If you want to know the nitty-gritty details, [see this post](https://www.theregister.com/2021/01/26/killing_centos/#:~:text=Interview%20Brian%20Exelbierd%2C%20responsible%20for,refused%20to%20invest%20in%20it). 
 (TL;DR: RedHat Linux was acquired by IBM, and didn't want to support the open-source CentOS project any longer.)
 
 FASRC has chosen to install [RockyLinux](https://phoenixnap.com/kb/rocky-linux-vs-centos) 8.7 as the successor operating system to CentOS.  RockyLinux is a stable fork of RedHat Linux and is bitwise identical with CentOS7.
@@ -274,6 +274,47 @@ Follow these instructions to recreate your current Conda environment on RockyLin
    ```console
    $ conda remove --name my-env --all
    ```
+## What to know after the switchover happens
+
+### The RockyLinux test cluster will cease to exist
+
+When Cannon was powered up on June 9, 2023, the RockyLinux test cluster ceased to exist.  All Cannon nodes are now running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page in order to avoid confusion.
+
+### SSH or DNS key errors
+
+Once the operating system switchover to RockyLinux 8.7 has been completed, you may encounter warning messages such as:
+
+```console
+WARNING: POSSIBLE DNS SPOOFING DETECTED!
+```
+and/or 
+```console
+The RSA host key for login.rc.fas.harvard.edu has changed error messages.
+```
+After an update of nodes the SSH key fingerprint of a node may change. This will, in turn, cause an error when you next try to log into that node as your locally stored key will no longer match.  
+
+To clear the errors, [follow these instructions on the FASRC docs site](https://docs.rc.fas.harvard.edu/kb/ssh-key-error/).
+
+### Login nodes will have restricted CPU and memory
+
+After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
+
+### Setup for using R on RockyLinux
+
+Here is some important information for those who need to use the R programming languge on RockyLinux.
+
+Steve Wofsy wrote:
+
+> There are some challenges in using R on the upcoming Rocky 8 installation.  Since there is not a consistent set of the required modules for geospatial analysis (GDAL, GEOS, PROJ, UNUNITS,...), it is basically impossible to install packages terra, raster, etc on one's own.  We succeeded in getting the spack package manager to work, but there were still challenges in specifying paths to the libraries.  So we have adopted the geospatial docker container that is available from git.  (Anyone wanting access to the spackR library collection can ask me for instructions on how to use it and not disable the bash shell...). Thanks to Jason Wells for making this happen.
+>
+>I have attached the instructions for running R from the container.  The docker has transparent access to the cannon file system. Also, there is a hack included to allow you to run jobs on the cluster from the container. The relevant files are in 
+>
+>`/n/holylfs04/LABS/wofsy_lab/Everyone`
+>
+>and can be accessed by anyone on the cluster. The documentation for setting up this framework and using it is developing, but this text file makes it easy:
+>
+>`/n/holylfs04/LABS/wofsy_lab/Everyone/rocky_docker_run_jobs_export.txt`
+
 ## Validation
 
 The GEOS-Chem Support Team has run several GEOS-Chem and GCHP simulations in order to determine:
@@ -608,44 +649,3 @@ expectedDOFS: 0.00587
 ```
 
 For other options, please see the IMI documentation at https://imi.readthedocs.org.
-
-## What to know after the switchover happens
-
-### The RockyLinux test cluster will cease to exist
-
-When Cannon was powered up on June 9, 2023, the RockyLinux test cluster ceased to exist.  All Cannon nodes are now running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page in order to avoid confusion.
-
-### SSH or DNS key errors
-
-Once the operating system switchover to RockyLinux 8.7 has been completed, you may encounter warning messages such as:
-
-```console
-WARNING: POSSIBLE DNS SPOOFING DETECTED!
-```
-and/or 
-```console
-The RSA host key for login.rc.fas.harvard.edu has changed error messages.
-```
-After an update of nodes the SSH key fingerprint of a node may change. This will, in turn, cause an error when you next try to log into that node as your locally stored key will no longer match.  
-
-To clear the errors, [follow these instructions on the FASRC docs site](https://docs.rc.fas.harvard.edu/kb/ssh-key-error/).
-
-### Login nodes will have restricted CPU and memory
-
-After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
-
-### Setup for using R on RockyLinux
-
-Here is some important information for those who need to use the R programming languge on RockyLinux.
-
-Steve Wofsy wrote:
-
-> There are some challenges in using R on the upcoming Rocky 8 installation.  Since there is not a consistent set of the required modules for geospatial analysis (GDAL, GEOS, PROJ, UNUNITS,...), it is basically impossible to install packages terra, raster, etc on one's own.  We succeeded in getting the spack package manager to work, but there were still challenges in specifying paths to the libraries.  So we have adopted the geospatial docker container that is available from git.  (Anyone wanting access to the spackR library collection can ask me for instructions on how to use it and not disable the bash shell...). Thanks to Jason Wells for making this happen.
->
->I have attached the instructions for running R from the container.  The docker has transparent access to the cannon file system. Also, there is a hack included to allow you to run jobs on the cluster from the container. The relevant files are in 
->
->`/n/holylfs04/LABS/wofsy_lab/Everyone`
->
->and can be accessed by anyone on the cluster. The documentation for setting up this framework and using it is developing, but this text file makes it easy:
->
->`/n/holylfs04/LABS/wofsy_lab/Everyone/rocky_docker_run_jobs_export.txt`
