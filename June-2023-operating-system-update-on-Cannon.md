@@ -214,25 +214,30 @@ We encourage users to test with their own Python scripts and to report any issue
 
 ### Modifications to your .bashrc file
 
-If you wish to use our Python environments for RockyLinux, remove out the following lines at the end of the bashrc file. as shown below:
+If you wish to use our Python environments for RockyLinux, remove the following lines at the end of your ~/.bashrc file. as shown below:
 
 ```bash
-## >>> conda initialize >>>
-## !! Contents within this block are managed by 'conda init' !!
-#__conda_setup="$('/n/home09/ryantosca/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
-#if [ $? -eq 0 ]; then
-#    eval "$__conda_setup"
-#else
-#    if [ -f "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh" ]; then
-#        . "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh"
-#    else
-#        export PATH="/n/home09/ryantosca/miniconda3/bin:$PATH"
-#    fi
-#fi
-#unset __conda_setup
-## <<< conda initialize <<<
+# >>> conda initialize >>>
+# !! Contents within this block are managed by 'conda init' !!
+__conda_setup="$('/n/home09/ryantosca/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh"
+    else
+        export PATH="/n/home09/ryantosca/miniconda3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<
 ```
-then add these lines:
+Then do the following steps:
+```console
+$ cd /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin
+$ ./conda init
+```
+This will add the following lines to your `~/.bashrc` file:
 
 ```bash
 # >>> conda initialize >>>
@@ -249,6 +254,7 @@ else
 fi
 unset __conda_setup
 ```
+Then log out of Cannon and log back in, and the changes should take effect.
 
 ### Recreating your Conda environment on RockyLinux
 
@@ -292,6 +298,22 @@ The RSA host key for login.rc.fas.harvard.edu has changed error messages.
 After an update of nodes the SSH key fingerprint of a node may change. This will, in turn, cause an error when you next try to log into that node as your locally stored key will no longer match.  
 
 To clear the errors, [follow these instructions on the FASRC docs site](https://docs.rc.fas.harvard.edu/kb/ssh-key-error/).
+
+### "Version change" warning
+
+When you source the `gcclassic.rocky+gnu*.env` or `gchp.rocky+gnu*.env` environment files, you will see this warning printed to the screen.
+
+```console
+The following have been reloaded with a version change:
+  1) netcdf-c/X.Y.Z-fasrc01 => netcdf-c/X.Y.Z-gcc-A.B.C
+
+
+The following have been reloaded with a version change:
+  1) zlib/1.2.11-fasrc01 => zlib/X.Y.Z-gcc-A.B.C
+```
+where `X.Y.Z` and `A.B.C` are version numbers.
+
+You may safely ignore this.  The message arises because Spack assigns its own version number to externally-loaded modules (such as the FASRC netCDF and zlib modules).  In reality, `netcdf-c/X.Y.Z-gcc.A.B.C` points to the FASRC module `netcdf-c/X.Y.Z.fasrc01`.  But the Lmod module manager (which is used to load the modules into your Linux environment) thinks that these are two different modules and thus prints the warning messages.
 
 ### Login nodes will have restricted CPU and memory
 
