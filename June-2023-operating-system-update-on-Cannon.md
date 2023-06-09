@@ -132,6 +132,40 @@ Currently Loaded Modules:
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
 
+### Core packages for Intel 23.0.0 compilers
+
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+
+```console
+module purge                                  # Unloads all prior loaded modules
+module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
+module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
+module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
+module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
+```
+Type `module list` to get a listing of all loaded modules:
+```console
+### Core packages for GNU 12.2.0 compilers
+
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+
+```console
+# Load FASRC-built modules
+module load intel/23.0.0-fasrc01           # icc / i++ / gfortran
+module load intelmpi/2021.8.0-fasrc01      # MPI
+module load netcdf-fortran/4.6.0-fasrc03   # netCDF-Fortran
+module load flex/2.6.4-fasrc01             # Flex lexer (needed for KPP)
+module load cmake/3.25.2-fasrc01           # CMake (needed to compile)
+```
+Type `module list` to get a listing of all loaded modules:
+```console
+Currently Loaded Modules:
+  1) intel/23.0.0-fasrc01        4) szip/2.1.1-fasrc02       7) netcdf-fortran/4.6.0-fasrc03
+  2) intelmpi/2021.8.0-fasrc01   5) hdf5/1.14.0-fasrc02      8) flex/2.6.4-fasrc01
+  3) zlib/1.2.11-fasrc02         6) netcdf-c/4.9.2-fasrc02   9) cmake/3.25.2-fasrc01
+```
+
 ### Additional Core packages
 
 The following modules are often needed for post-processing and analysis:
@@ -151,6 +185,9 @@ To find more information about a specific FASRC-built package, type:
 $ module spider <package-name>
 ```
 where `<package-name>` is the name of the package you are interested in.
+
+
+
 
 ## Locally-built software packages built for RockyLinux
 
