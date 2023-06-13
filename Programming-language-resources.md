@@ -23,14 +23,14 @@ You can tell mamba to install to a different location.  We recommend using your 
 1. Make sure that the Mambaforge package is loaded into your Linux environment.
 
    ```console
-   $ module list Mambaforge
+   $ module list python
 
-   Currently Loaded Modules Matching: Mambaforge
-     1) Mambaforge/22.11.1-fasrc01
+   Currently Loaded Modules Matching: python
+     1) module load python/3.10.9-fasrc01
    ```
-   If Mambaforge is not loaded, then type:
+   If python is not loaded, then type:
    ```console
-   $ module load Mambaforge/22.11.1-fasrc01
+   $ module load module load python/3.10.9-fasrc01
    ```
 
 2. Create the following directory:
