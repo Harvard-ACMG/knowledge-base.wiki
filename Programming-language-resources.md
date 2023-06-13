@@ -61,17 +61,17 @@ You can tell mamba to install to a different location.  We recommend using your 
    ```console
    $ mamba env create -n ENV-NAME --file=CONFIG-FILE-NAME
    ```
-   where `ENV-NAME` is the name of your Python environment and `CONFIG-FILE-NAME` is the name of a YAML file containing a list of packages to be installed).
+   where `ENV-NAME` is the name of your Python environment and `CONFIG-FILE-NAME` is the name of a YAML configuration file containing a list of packages to be installed.  If you don't have a configuration file, you can modify an existing configuration file ([such as the `environment.yml` file that ships with GCPy](https://github.com/geoschem/gcpy/blob/main/docs/environment_files/environment.yml)).
 
 6. To activate the environment, type:
 
    ```console
    $ conda activate env
    ```
-  and to deactivate the environment, type:
-  ```console
-  $ conda deactivate
-  ``` 
+   and to deactivate the environment, type:
+   ```console
+   $ conda deactivate
+   ``` 
 
 ## Matlab
 Group members: Feel free to add Need links here.
