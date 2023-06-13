@@ -20,7 +20,7 @@ By default `mamba` installs your packages in your home directory under `~/.conda
 
 You can tell mamba to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
 
-1. Make sure that the Mambaforge package is loaded into your Linux environment.
+1. Make sure that the Python 3.10.9 module is loaded into your Linux environment.
 
    ```console
    $ module list python
