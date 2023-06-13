@@ -2,7 +2,7 @@ On this page we provide information about software packages that you can use wit
 
 ## Environment files for RockyLinux
 
-The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux). Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
+The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux). Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
 
 If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
 ```console
@@ -80,7 +80,7 @@ Currently Loaded Modules:
 
 ### Core packages for GNU 12.2.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
 ```console
 module purge                                  # Unloads all prior loaded modules
@@ -100,7 +100,7 @@ Currently Loaded Modules:
 
 ### Core packages for Intel 23.0.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
 ```console
 module purge                                  # Unloads all prior loaded modules
@@ -114,7 +114,7 @@ Type `module list` to get a listing of all loaded modules:
 ```console
 ### Core packages for GNU 12.2.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
 ```console
 # Load FASRC-built modules
@@ -152,12 +152,9 @@ $ module spider <package-name>
 ```
 where `<package-name>` is the name of the package you are interested in.
 
-
-
-
 ## Locally-built software packages built for RockyLinux
 
-In addition to the [FASRC-built software packages that we previously discussed](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux), the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
+In addition to the [FASRC-built software packages that we previously discussed](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux), the GEOS-Chem Support Team has built the following local software packages.  These will be loaded when you source [one of the environment files listed above](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux).
 
 ### ESMF
 The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See the table below for the available ESMF versions for RockyLinux:
@@ -171,14 +168,14 @@ The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See t
 | ESMF    | 8.4.2   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu10_openmpi4`      | GCHP       |
 | ESMF    | 8.4.2   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu12_openmpi4`      | GCHP       |
 
-When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
+When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
 
 ### Spack-built software packages
 
-We have also built several software packages using the [Spack package manager](https://spack.readthedocs.io).  In general, GEOS-Chem and GCHP will only need to use [FASRC core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux) such as compilers, netCDF, and MPI libraries.  The Spack-built packages provide useful tools for post-processing and analysis.
+We have also built several software packages using the [Spack package manager](https://spack.readthedocs.io).  In general, GEOS-Chem and GCHP will only need to use [FASRC core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) such as compilers, netCDF, and MPI libraries.  The Spack-built packages provide useful tools for post-processing and analysis.
 
 Spack-built packages can be loaded with the same `module load` commands as the FASRC core packages.  Several relevant Spack-built packages will be loaded into your environment when you source [one of the environment files described above]
-](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux).
+](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux).
 
 If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will probably use most frequently with GEOS-Chem are:
 
