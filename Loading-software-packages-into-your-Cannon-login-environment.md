@@ -22,13 +22,28 @@ $ cd envs
 ```
 and you will the following environment files:
 
+**In the `envs/gnu10` folder**
+
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
 | `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
 | `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0 | FASRC only        |
 | `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
+
+**In the `envs/gnu12` folder**
+
+| Environment file                    | Loads packages for | With these compilers      | Software packages |
+| ----------------                    | ------------------ | ------------------------- | ----------------- |
 | `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC only        |
+| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
+| `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
+
+**In the `envs/intel23` folder**
+
+| Environment file                    | Loads packages for | With these compilers      | Software packages |
+| ----------------                    | ------------------ | ------------------------- | ----------------- |
 | `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC only        |
 | `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
