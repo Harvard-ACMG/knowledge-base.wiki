@@ -12,22 +12,33 @@ Many numerically-intensive science applications (such as GEOS-Chem) are written 
 
 ## Python
 
-We use GCPy and other Python code to analyze and visualize output from GEOS-Chem simulations.  Python, which is open-source, contains many packages that are suitable for scientific applications.  
-
-Please also see our [list of Python tools for GEOS-Chem](http://wiki.geos-chem.org/Python_tools_for_use_with_GEOS-Chem).
+We use GCPy and other Python code to analyze and visualize output from GEOS-Chem simulations.  Python, which is open-source, contains many packages that are suitable for scientific applications.  Please also see our [list of Python tools for GEOS-Chem](http://wiki.geos-chem.org/Python_tools_for_use_with_GEOS-Chem).
 
 ### Installing your own Python environments
 
-By default `mamba` installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your conda environments with other people on the cluster.
+By default `mamba` installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
 
-You can tell conda to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
+You can tell mamba to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
 
-1. Create the following directory:
+1. Make sure that the Mambaforge package is loaded into your Linux environment.
+
+   ```console
+   $ module list Mambaforge
+
+   Currently Loaded Modules Matching: Mambaforge
+     1) Mambaforge/22.11.1-fasrc01
+   ```
+   If Mambaforge is not loaded, then type:
+   ```console
+   $ module load Mambaforge/22.11.1-fasrc01
+   ```
+
+2. Create the following directory:
    ```console
    $ cd /n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME
    $ mkdir -p mamba
    ```
-2. Add the following environment variables to your `/.my_personal_settings` or `~/.bash_aliases` file (whichever one you have):
+3. Add the following environment variables to your `~/.my_personal_settings` or `~/.bash_aliases` file (whichever one you have):
 
    ```bash
    # Specify installation path for Python packages and environments
@@ -39,20 +50,20 @@ You can tell conda to install to a different location.  We recommend using your 
    export XDG_CONFIG_HOME="${CONDA_PREFIX}/.config"
    ```
 
-3. Apply the changes by typing one of these commands:
+4. Apply the changes by typing one of these commands:
    ```console
    $ source ~/.my_personal_settings   # If you have a ~/.my_personal_settings file
    $ source ~/.bash_aliases           # If you have a ~/.bash_aliases file
    ```
   
-4. Create the environment.  We recommend using a YAML configuration file (such as 
+5. Create the environment.  We recommend using a YAML configuration file (such as 
 
    ```console
    $ mamba env create -n ENV-NAME --file=CONFIG-FILE-NAME
    ```
    where `ENV-NAME` is the name of your Python environment and `CONFIG-FILE-NAME` is the name of a YAML file containing a list of packages to be installed).
 
-5. To activate the environment, type:
+6. To activate the environment, type:
 
    ```console
    $ conda activate env
@@ -61,7 +72,6 @@ You can tell conda to install to a different location.  We recommend using your 
   ```console
   $ conda deactivate
   ``` 
-
 
 ## Matlab
 Group members: Feel free to add Need links here.
