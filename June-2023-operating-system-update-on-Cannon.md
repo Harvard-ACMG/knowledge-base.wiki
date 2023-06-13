@@ -205,7 +205,7 @@ The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See t
 | ESMF    | 8.4.2   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu10_openmpi4`      | GCHP       |
 | ESMF    | 8.4.2   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu12_openmpi4`      | GCHP       |
 
-When you source either of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux) (`gchp.rocky+gnu10.env` or `gchp.rocky+gnu12.env`), several environment variables will be defined that will tell GCHP where to find ESMF.
+When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
 
 ### Spack-built software packages
 
@@ -225,6 +225,7 @@ If you type `module list`, you may see many Spack-built packages in the printout
 | `gdb`       | The GNU debugger                 | `module load gdb/8.2.19-gcc-10.2.0`       | `module load gdb/8.2.19-gcc-10.2.0`       |
 | `nco`       | The netCDF operators             | `module load nco/5.1.4-gcc-10.2.0`        | `module load cdo/5.1.4-gcc-12.2.0`        |
 | `ncview`    | netCDF file viewer               | `module load ncview/2.1.8-gcc-10.2.0`     | `module load ncview/2.1.8-gcc-12.2.0`     |
+| `xterm`     | X11 terminal window              | `spack  load xterm%gcc@10.2.0`            | `spack  load xterm%gcc@10.2.0`            |
 
 Note that the Spack-built packages use this naming scheme:
 
