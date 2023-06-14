@@ -22,7 +22,7 @@ $ cd envs
 ```
 and you will the following environment files:
 
-<h4>In the <tt>envs/gnu10</tt> folder</h4>
+<h4>In the <tt>envs/gnu10</tt> folder:</h4>
 
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
@@ -31,7 +31,7 @@ and you will the following environment files:
 | `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
 
-<h4>In the <tt>envs/gnu12</tt> folder</h4>
+<h4>In the <tt>envs/gnu12</tt> folder:</h4>
 
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
@@ -40,7 +40,7 @@ and you will the following environment files:
 | `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
-<h4>In the <tt>envs/intel23</tt> folder</h4>
+<h4>In the <tt>envs/intel23</tt> folder:</h4>
 
 | Environment file                      | Loads packages for | With these compilers      | Software packages |
 | ----------------                      | ------------------ | ------------------------- | ----------------- |
