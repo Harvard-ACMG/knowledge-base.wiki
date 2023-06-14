@@ -20,7 +20,7 @@ By default `mamba` (a fast replacement for the `conda` package manager) installs
 
 You can tell mamba to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
 
-1. Make sure that the Python 3.10.9 module is loaded into your Linux environment.
+1. Make sure that the Python 3.10.9 module is loaded into your Linux environment.  This also loads the `mamba` package manager.
 
    ```console
    module list python
