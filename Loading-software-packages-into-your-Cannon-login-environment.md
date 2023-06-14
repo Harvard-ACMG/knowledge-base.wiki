@@ -46,7 +46,7 @@ These environment files contain commands to load [core packages](https://github.
 
 <h3>In the <tt>envs/intel23</tt> folder:</h3>
 
-
+These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-intel-2300-compilers) built with the Intel OneAPI 23.0.0 compilers.
 
 | Environment file                      | Loads packages for | With these compilers      | Software packages |
 | ----------------                      | ------------------ | ------------------------- | ----------------- |
