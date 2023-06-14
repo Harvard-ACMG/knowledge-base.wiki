@@ -2,7 +2,7 @@ On this page we provide information about software packages that you can use wit
 
 ## Environment files for RockyLinux
 
-The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux). Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
+The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux) for RockyLinux. Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
 
 If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
 ```console
