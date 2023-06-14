@@ -22,7 +22,7 @@ $ cd envs
 ```
 and you will the following environment files:
 
-<h4>In the <tt>envs/gnu10</tt> folder:</h4>
+<h3>In the <tt>envs/gnu10</tt> folder:</h3>
 
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
@@ -31,7 +31,7 @@ and you will the following environment files:
 | `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
 
-<h4>In the <tt>envs/gnu12</tt> folder:</h4>
+<h3>In the <tt>envs/gnu12</tt> folder:</h3>
 
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
@@ -40,7 +40,7 @@ and you will the following environment files:
 | `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
-<h4>In the <tt>envs/intel23</tt> folder:</h4>
+<h3>In the <tt>envs/intel23</tt> folder:</h3>
 
 | Environment file                      | Loads packages for | With these compilers      | Software packages |
 | ----------------                      | ------------------ | ------------------------- | ----------------- |
@@ -82,7 +82,6 @@ These commands (which are present in all [RockyLinux environment files](https://
 module purge                                  # Unload all prior loaded modules
 module load gcc/10.2.0-fasrc01                # GNU compilers v. 10.2.0
 module load openmpi/4.1.0-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-c/4.8.0-fasrc01            # netcdf-c library
 module load netcdf-fortran/4.5.3-fasrc01      # netcdf-fortran library
 module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
 module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
@@ -122,7 +121,7 @@ These commands (which are present in the [RockyLinux environment files](https://
 module purge                                  # Unloads all prior loaded modules
 module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
 module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-fortran/4.6.0-fasrc02      # nhttps://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environmentetCDF-Fortran (loads netCDF-C and HDF5 modules)
+module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
 module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
 module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
 ```
