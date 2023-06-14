@@ -16,7 +16,7 @@ We use GCPy and other Python code to analyze and visualize output from GEOS-Chem
 
 ### Installing your own Python environments
 
-By default `mamba` installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
+By default `mamba` (a fast replacement for the `conda` package manager) installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
 
 You can tell mamba to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
 
