@@ -2,7 +2,29 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 
 ## Partitions on Cannon
 
-Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the [SEAS Partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/).  These partitions have no memory or time limits, and can support long model simulations or data processing jobs.  We recommend using `seas_compute` for GEOS-Chem jobs and `seas_gpu` for machine learning applications or other GPU-suited tasks.
+Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
+- [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) (`huce_intel`)
+  - No memory or time limits
+
+- [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
+  - No memory or time limits
+  - `seas_compute` should be used for GEOS-Chem simulations
+  - `seas_gpu` can be used for GPU-appropriate tasks, such as machine learning or big-data analysis
+
+- `shared`
+  - 48 cores per node
+  - 184 GB memory per node
+  - 3 days max per job
+
+- `serial_requeue`
+  - 8 cores max per job (good for short simulations like testing and debugging)
+  - Jobs can be halted if a higher-priority job needs the cores
+
+You can request multiple partitions by adding a command such as this into your run script:
+```bash
+#SBATCH -p huce_intel,seas_compute,shared
+```
+Your job will start in whichever partition first has free resources.
 
 For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)) (i.e. compiling, plotting, etc.), we recommend using the `test` partition.  You can use up to 8 computational cores for up to 6 hours at a time. 
 
