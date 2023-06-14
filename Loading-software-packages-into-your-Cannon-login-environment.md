@@ -16,7 +16,6 @@ $ git fetch -p https://github.com/Harvard-ACMG/cannon-env
 $ git checkout main
 $ git pull
 ```
-_TIP: Consider watching the cannon-env repository.  Point your browser to https://github.com/Harvard-ACMG/cannon-env and click on the `Watch` button at the top right of the page.  GitHub will then send you notifications when files in `cannon-env` are modified._
 
 Then navigate to the `envs` subdirectory. 
 ```console
@@ -25,6 +24,8 @@ $ ls
 gnu10/  gnu12/  intel23/  README.md 
 ```
 Environment files are contained in the subfolders of `envs`, separated the compiler type (`gnu` or `intel`) and version.
+
+_TIP: Consider watching the cannon-env repository.  Point your browser to https://github.com/Harvard-ACMG/cannon-env and click on the `Watch` button at the top right of the page.  GitHub will then send you notifications when files in `cannon-env` are modified._
 
 ### The `envs/gnu10` folder
 
