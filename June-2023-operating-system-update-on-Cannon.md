@@ -28,99 +28,34 @@ The key things that you should know are:
 
 4. FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
-## Environment files for RockyLinux
+## Software information for RockyLinux
+
+### Environment files
 This section has been migrated to the _[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
-## FASRC core software packages for RockyLinux
+### FASRC core software packages
 This section has been migrated to the _[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
-## Locally-built software packages built for RockyLinux
+### Locally-built software packages
 This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
-## Python environments for RockyLinux
+### Python environments for RockyLinux
 
-_NOTE: This section needs updating_
+We encourage users to create their own Python environments for RockyLinux, [following these instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments).
 
-We have built the following Python environments for RockyLinux:
+We also have built the following Python environments that may be used.
 
 |  Environment | Used with                                                         | 
 | ------------ | ---------                                                         |
 | `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
 | `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
 
-We encourage users to test with their own Python scripts and to report any issues.
 
-### Modifications to your .bashrc file
-
-If you wish to use our Python environments for RockyLinux, remove the following lines at the end of your ~/.bashrc file. as shown below:
-
-```bash
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/n/home09/ryantosca/miniconda3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh" ]; then
-        . "/n/home09/ryantosca/miniconda3/etc/profile.d/conda.sh"
-    else
-        export PATH="/n/home09/ryantosca/miniconda3/bin:$PATH"
-    fi
-fi
-unset __conda_setup
-# <<< conda initialize <<<
-```
-Then do the following steps:
-```console
-$ cd /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin
-$ ./conda init
-```
-This will add the following lines to your `~/.bashrc` file:
-
-```bash
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/etc/profile.d/conda.sh" ]; then
-        . "/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/etc/profile.d/conda.sh"
-    else
-        export PATH="/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/miniconda/bin:$PATH"
-    fi
-fi
-unset __conda_setup
-```
-Then log out of Cannon and log back in, and the changes should take effect.
-
-### Recreating your Conda environment on RockyLinux
-
-Follow these instructions to recreate your current Conda environment on RockyLinux:
-
-1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
-   ```console
-   $ conda activate my-env
-   $ conda env export > my-environment.yml
-   $ conda deactivate
-   ```
-
-2. Log into Cannon  Then use the following commands:
-   ```console
-   $ conda create --name my-new-env
-   $ conda activate my-new-env
-   $ conda env update --name root --file my-environment.yml
-   $ conda deactivate my-new-env
-   ```
-3. After the switchover to RockyLinux is finished, delete your original conda environment:
-   ```console
-   $ conda remove --name my-env --all
-   ```
 ## What to know after the switchover happens
 
-### The RockyLinux test cluster will cease to exist
+### Login nodes will have restricted CPU and memory
 
-When Cannon was powered up on June 9, 2023, the RockyLinux test cluster ceased to exist.  All Cannon nodes are now running RockyLinux.  Therefore, we have removed all references to the RockyLinux test cluster on this page in order to avoid confusion.
+After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
 
 ### SSH or DNS key errors
 
@@ -152,10 +87,6 @@ The following have been reloaded with a version change:
 where `X.Y.Z` and `A.B.C` are version numbers.
 
 You may safely ignore this.  The message arises because Spack assigns its own version number to externally-loaded modules (such as the FASRC netCDF and zlib modules).  In reality, `netcdf-c/X.Y.Z-gcc.A.B.C` points to the FASRC module `netcdf-c/X.Y.Z.fasrc01`.  But the Lmod module manager (which is used to load the modules into your Linux environment) thinks that these are two different modules and thus prints the warning messages.
-
-### Login nodes will have restricted CPU and memory
-
-After the switchover to RockyLinux happens, login nodes will restrict you to using 1 core and 4GB of memory.  For more intensive applications, you can [open an interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) or [submit a batch job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2)) on a computational node.
 
 ### Setup for using R on RockyLinux
 
