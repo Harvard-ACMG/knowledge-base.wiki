@@ -63,7 +63,7 @@ You can tell mamba to install to a different location.  We recommend using your 
 6. To activate the environment, type:
 
    ```console
-   $ conda activate env
+   $ conda activate ENV-NAME
    ```
    and to deactivate the environment, type:
    ```console
