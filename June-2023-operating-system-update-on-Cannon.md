@@ -24,7 +24,7 @@ The key things that you should know are:
 
 2. FASRC has built [several software packages that we need for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)  The GEOS-Chem Support Team has also created [additional software packages for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) with Spack.
 
-3. If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
+3. If you have built one or more Conda environments for Python packages, these will probably still work on RockyLinux if you use the `mamba` package manager.  Typing `module load python/3.10.9-fasrc01` will activate `mamba`.
 
 4. FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
@@ -39,19 +39,17 @@ This section has been migrated to the _[FASRC core software packages for RockyLi
 ### Locally-built software packages
 This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
-### Python environments for RockyLinux
-
+### Python environments
 We encourage users to create their own Python environments for RockyLinux, [following these instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments).
 
-We also have built the following Python environments that may be used.
+We also have built the following Python environments in (`/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/mamba/envs'):
 
 |  Environment | Used with                                                         | 
 | ------------ | ---------                                                         |
 | `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
 | `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
 
-
-## What to know after the switchover happens
+## What to know after the switchover to RockyLinux happens
 
 ### Login nodes will have restricted CPU and memory
 
