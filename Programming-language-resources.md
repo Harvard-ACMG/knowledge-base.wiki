@@ -23,15 +23,13 @@ You can tell mamba to install to a different location.  We recommend using your 
 1. Make sure that the Python 3.10.9 module is loaded into your Linux environment.
 
    ```console
-   $ module list pythonrdang
-[holyjacob01 rdang]$ xter
+   module list python
 
    Currently Loaded Modules Matching: python
      1) module load python/3.10.9-fasrc01
    ```
    If python is not loaded, then type:
-   ```consolerdang
-[holyjacob01 rdang]$ xter
+   ```console
    $ module load python/3.10.9-fasrc01
    ```
 
