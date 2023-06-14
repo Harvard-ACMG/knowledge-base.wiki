@@ -70,25 +70,25 @@ You can tell mamba to install to a different location.  We recommend using your 
    $ conda deactivate
    ``` 
 
-### Recreating your Conda environment on RockyLinux
+### Recreating a Conda environment
 
-Follow these instructions to recreate your current Conda environment on RockyLinux:
+Follow these instructions to recreate a Conda environment on a new machine.
 
-1. Before the switchover (June 5-8), activate your current Conda environment and export the package list to a YAML file:
+1. Activate your current Conda environment and export the package list to a YAML file:
    ```console
    $ conda activate my-env
    $ conda env export > my-environment.yml
    $ conda deactivate
    ```
 
-2. Log into Cannon  Then use the following commands:
+2. Log into the new machine and transfer the `my-environment.yml` file there.  Then use the following commands:
    ```console
-   $ conda create --name my-new-env
-   $ conda activate my-new-env
+   $ conda create --name my-env
+   $ conda activate my-env
    $ conda env update --name root --file my-environment.yml
-   $ conda deactivate my-new-env
+   $ conda deactivate my-env
    ```
-3. After the switchover to RockyLinux is finished, delete your original conda environment:
+3. Delete your original conda environment on the old machine (if necessary):
    ```console
    $ conda remove --name my-env --all
    ```
