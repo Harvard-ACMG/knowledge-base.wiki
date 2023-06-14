@@ -20,29 +20,21 @@ This presentation is a good overview:
 
 The key things that you should know are:
 
-1. All of the software packages (e.g. compilers, netCDF versions, MPI versions, etc.) that you have been currently using under CentOS will no longer work under RockyLinux.
+1. All of the software packages (e.g. compilers, netCDF versions, MPI versions, etc.) that you have used under CentOS no longer work under RockyLinux.
 
-2. FASRC has built [several software packages that we need for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#fasrc-core-software-packages-for-rockylinux)  The GEOS-Chem Support Team has also created [additional software packages for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux) with Spack.
+2. FASRC has built [several software packages that we need for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)  The GEOS-Chem Support Team has also created [additional software packages for GEOS-Chem](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) with Spack.
 
 3. If you have built one or more Conda environments for Python packages, these will have to be rebuilt on RockyLinux.  [Please see our instructions below](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#recreating-your-conda-environment-on-rockylinux).
 
 4. FASRC has also released a [Singularity container with the prior CentOS 7 environment](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This may be useful for you if you need to keep backwards compatibility with code that was compiled before the switchover.
 
-### Should I panic?
-
-**DON'T PANIC!** Rest easy, the local GEOS-Chem Support Team has been testing GEOS-Chem and GCHP with the new software modules in order to ensure that these will work under RockyLinux.  Results will be posted below.
-
 ## Environment files for RockyLinux
-
 This section has been migrated to the _[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## FASRC core software packages for RockyLinux
-
 This section has been migrated to the _[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## Locally-built software packages built for RockyLinux
-https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux
-
 This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## Python environments for RockyLinux
