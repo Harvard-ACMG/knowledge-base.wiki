@@ -84,7 +84,7 @@ where
 
 ### Core packages for GNU 10.2.0 compilers
 
-These commands (which are present in all [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#environment-files-for-rockylinux)) load packages built with the GNU Compiler Collection 10.2.0:
+These commands are present in [environment files that load packages built with the GNU 10.2.0 compilers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#the-envsgnu10-folder)).
 
 ```console
 module purge                                  # Unload all prior loaded modules
@@ -103,7 +103,7 @@ Currently Loaded Modules:
 ```
 ### Core packages for GNU 12.2.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+These commands are present in [environment files that load packages built with the GNU 12.2.0 compilers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#the-envsgnu12-folder)).
 
 ```console
 module purge                                  # Unloads all prior loaded modules
@@ -123,7 +123,7 @@ Currently Loaded Modules:
 
 ### Core packages for Intel 23.0.0 compilers
 
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
+These commands are present in [environment files that load packages built with the Intel 23.0.0 compilers](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#the-envsintel23-folder)).
 
 ```console
 # Load FASRC-built modules
@@ -213,4 +213,8 @@ where:
 - `<compiler-name>` is the name of the compiler.  This will always be `gcc`, which refers to the GNU Compiler Collection (and not GEOS-Chem Classic).
 - `<compiler-version>` is the version number of the compiler.  This will be either `10.2.0` or `12.2.0`.
 
-Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and `packages.yaml`) in our [spack-env repository](https://github.com/Harvard-ACMG/spack-env) have been set up in order to ensure that packages that require netCDF (e.g. `cdo, `nco`, `ncview`) will use the FASRC-built netCDF modules. Otherwise, Spack start installing a new version of netCDF (with dependencies) that will cause package conflicts.  
+Also note, the Spack configuration files (`compilers.yaml`, `modules.yaml`, and `packages.yaml`) in our [spack-env repository](https://github.com/Harvard-ACMG/spack-env) have been set up in order to ensure that packages that require netCDF (e.g. `cdo, `nco`, `ncview`) will use the FASRC-built netCDF modules. Otherwise, Spack start installing a new version of netCDF (with dependencies) that will cause package conflicts.
+
+## Loading legacy software packages (prior to the June 2023 operating system update)
+
+If you need to load software packages that were originally built on the CentOS 7 operating system (i.e. prior to the [June 2023 operating system update to RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon)), you can use [the Singularity container provided by FASRC](https://docs.rc.fas.harvard.edu/kb/centos7-singularity/).  This container contains all of the modules that were present on Cannon before the switchover.
