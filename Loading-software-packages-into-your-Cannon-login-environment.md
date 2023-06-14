@@ -183,9 +183,9 @@ The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See t
 | --------| ------- | --------     | ----                                                  | ---------- |
 | ESMF    | 8.4.2   | GNU 10.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu10_openmpi4`       | GCHP       |
 | ESMF    | 8.4.2   | GNU 12.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu12_openmpi4`       | GCHP       |
-| *ESMF   | 8.4.2   | Intel 23.0.0 | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_intel23_intelmpi2020` | GCHP       |
+| ESMF    | 8.4.2   | Intel 23.0.0 | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_intel23_intelmpi2020` | GCHP       |
 
-__*ESMF compilers with Intel 23.0.0 currently does not build.  We are looking into a fix.__
+__NOTE: ESMF 8.4.2 currently does not build with Intel 23.0.0 compilers.  We are looking into a fix.__
 
 When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
 
