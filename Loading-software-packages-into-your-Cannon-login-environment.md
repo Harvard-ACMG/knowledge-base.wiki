@@ -184,7 +184,7 @@ When you source one of the [GCHP environment files for RockyLinux](https://githu
 We have also built several software packages using the [Spack package manager](https://spack.readthedocs.io).  In general, GEOS-Chem and GCHP will only need to use [FASRC core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) such as compilers, netCDF, and MPI libraries.  The Spack-built packages provide useful tools for post-processing and analysis.
 
 Spack-built packages can be loaded with the same `module load` commands as the FASRC core packages.  Several relevant Spack-built packages will be loaded into your environment when you source [one of the environment files described above]
-](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux).
+(https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux).
 
 If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will probably use most frequently with GEOS-Chem are:
 
