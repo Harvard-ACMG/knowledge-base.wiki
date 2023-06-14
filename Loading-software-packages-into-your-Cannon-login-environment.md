@@ -44,8 +44,8 @@ and you will the following environment files:
 
 | Environment file                      | Loads packages for | With these compilers      | Software packages |
 | ----------------                      | ------------------ | ------------------------- | ----------------- |
-| `gcclassic.rocky+intel23.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC only        |
-| `gchp.rocky+intel23.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+intel23.minimal.env` | GEOS-Chem Classic  | icx, ifort 23.0.0         | FASRC only        |
+| `gchp.rocky+intel23.minimal.env`      | GCHP               | icx, ifort 23.0.0         | FASRC only        |
 
 NOTES:
 
@@ -54,6 +54,8 @@ NOTES:
 2. Use the `*rocky+gnu10.minimal.env` or `*rocky+gnu12.minimal.env` environment files in run scripts that will be submitted to Cannon queues.  These environment files will only load the essential software packages needed to run GEOS-Chem Classic or GCHP, without any of the interactive utilities that have been built with Spack.
 
 3. We recommend that you copy or link these files to a convenient location (such as your home directory).  
+
+4. As of 14 Jun 2023, we have not been able to build ESMF 8.4.2 with Intel 23.0.0 compilers.  We are still looking into a workaround.
 
 To apply the settings contained in an environment file, type 
 ```console
@@ -112,7 +114,7 @@ Currently Loaded Modules:
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
 
-### Core packages for Intel 23.0.0 compilers
+### Core packages for GNU 12.2.0 compilers
 
 These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
@@ -127,7 +129,7 @@ module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Ch
 Type `module list` to get a listing of all loaded modules:
 ```console
 
-### Core packages for GNU 12.2.0 compilers
+### Core packages for Intel 23.0.0 compilers
 
 These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
 
@@ -153,6 +155,7 @@ The following modules are often needed for post-processing and analysis:
 
 ```console
 module load IDL/8.7.2-fasrc01              # IDL language (needed for GAMAP)
+moudle load python/3.10.9-fasrc01          # Python and Mamba
 module load R/4.2.2-fasrc01                # R language
 module load matlab/R2022b-fasrc01          # matlab language
 ```
@@ -176,12 +179,13 @@ The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See t
 
 - `<ROOT>` refers to the path `/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux`.
 
-| Package | Version | Compiler   | Path                                                 | Needed for |
-| --------| ------- | --------   | ----                                                 | ---------- |
-| ESMF    | 8.1.1   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran10_openmpi4` | GCHP       |
-| ESMF    | 8.1.1   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gfortran12_openmpi4` | GCHP       |
-| ESMF    | 8.4.2   | GNU 10.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu10_openmpi4`      | GCHP       |
-| ESMF    | 8.4.2   | GNU 12.2.0 | `<ROOT>/ESMF/ESMF_8_1_1/INSTALL_gnu12_openmpi4`      | GCHP       |
+| Package | Version | Compiler     | Path                                                  | Needed for |
+| --------| ------- | --------     | ----                                                  | ---------- |
+| ESMF    | 8.4.2   | GNU 10.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu10_openmpi4`       | GCHP       |
+| ESMF    | 8.4.2   | GNU 12.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu12_openmpi4`       | GCHP       |
+| *ESMF   | 8.4.2   | Intel 23.0.0 | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_intel23_intelmpi2020` | GCHP       |
+
+__*ESMF compilers with Intel 23.0.0 currently does not build.  We are looking into a fix.__
 
 When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
 
