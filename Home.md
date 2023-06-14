@@ -10,6 +10,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
   - Getting started on the FASRC Cannon cluster
     - [Set up SSH keys for accessing Cannon and other remote machines](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines)
     - [Install configuration files from our `cannon-env` repository](https://github.com/Harvard-ACMG/knowledge-base/wiki/Install-configuration-files-from-our-cannon-env-repository)
+    - [Load software packages into your Cannon login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)
     - [List of local resources on Cannon (partitions & storage)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon)
     - [Cannon cluster etiquette](https://github.com/Harvard-ACMG/knowledge-base/wiki/Cannon-cluster-etiquette)
     - [Know how to prevent RSI injury](https://github.com/Harvard-ACMG/knowledge-base/wiki/Know-how-to-prevent-repetitive-strain-injury)
