@@ -34,18 +34,20 @@ The key things that you should know are:
 
 ## Environment files for RockyLinux
 
-This section has been migrated to the __[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)__ section of the __[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)__ page.
+This section has been migrated to the _[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## FASRC core software packages for RockyLinux
 
-This section has been migrated to the __[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)__ section of the __[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)__ page.
+This section has been migrated to the _[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## Locally-built software packages built for RockyLinux
 https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux
 
-This section has been migrated to the __[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)__ section of the __[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)__ page.
+This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ## Python environments for RockyLinux
+
+_NOTE: This section needs updating_
 
 We have built the following Python environments for RockyLinux:
 
