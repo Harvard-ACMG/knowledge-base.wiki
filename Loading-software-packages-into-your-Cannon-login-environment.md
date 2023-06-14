@@ -24,6 +24,8 @@ and you will the following environment files:
 
 <h3>In the <tt>envs/gnu10</tt> folder:</h3>
 
+These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1020-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 10.2.0.
+
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
 | `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
@@ -33,6 +35,8 @@ and you will the following environment files:
 
 <h3>In the <tt>envs/gnu12</tt> folder:</h3>
 
+These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1220-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 12.2.0.
+
 | Environment file                    | Loads packages for | With these compilers      | Software packages |
 | ----------------                    | ------------------ | ------------------------- | ----------------- |
 | `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
@@ -41,6 +45,8 @@ and you will the following environment files:
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
 <h3>In the <tt>envs/intel23</tt> folder:</h3>
+
+
 
 | Environment file                      | Loads packages for | With these compilers      | Software packages |
 | ----------------                      | ------------------ | ------------------------- | ----------------- |
@@ -112,21 +118,6 @@ Currently Loaded Modules:
   2) mpfr/4.2.0-fasrc01   5) openmpi/4.1.4-fasrc01   8) hdf5/1.14.0-fasrc01     11) flex/2.6.4-fasrc01
   3) mpc/1.3.1-fasrc01    6) zlib/1.2.13-fasrc01     9) netcdf-c/4.9.2-fasrc01  12) cmake/3.25.2-fasrc01
 ```
-
-### Core packages for GNU 12.2.0 compilers
-
-These commands (which are present in the [RockyLinux environment files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)) load modules built with the GNU Compiler Collection 12.2.0:
-
-```console
-module purge                                  # Unloads all prior loaded modules
-module load gcc/12.2.0-fasrc01                # GNU compilers, v. 12.2.0
-module load openmpi/4.1.4-fasrc01             # OpenMPI (needed for netCDF and GCHP)
-module load netcdf-fortran/4.6.0-fasrc02      # netCDF-Fortran (loads netCDF-C and HDF5 modules)
-module load flex/2.6.4-fasrc01                # Fast lexical analyzer (needed for KPP)
-module load cmake/3.25.2-fasrc01              # CMake (needed to compile GEOS-Chem and HEMCO)
-```
-Type `module list` to get a listing of all loaded modules:
-```console
 
 ### Core packages for Intel 23.0.0 compilers
 
