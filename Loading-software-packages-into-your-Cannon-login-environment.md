@@ -2,9 +2,9 @@ On this page we provide information about software packages that you can use wit
 
 ## Environment files for RockyLinux
 
-The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux) for RockyLinux. Additional settings, such as environment variables specifying library paths, are also defined in these environment files.
+The GEOS-Chem Support Team has created several **environment files** for GEOS-Chem Classic and GCHP.  Environment files are scripts containing commands to load both [FASRC-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux) and [locally-built software packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon#locally-built-software-packages-built-for-rockylinux) for RockyLinux. Additional settings (such as environment variables that specify library paths) are also defined in these environment files.
 
-If you have not yet downloaded the cannon-env repository, use this command to create a fresh clone:
+If you have not yet downloaded the [cannon-env](https://github.com/Harvard-ACMG/cannon-env) repository, use this command to create a fresh clone:
 ```console
 $ git clone https://github.com/Harvard-ACMG/cannon-env
 ```
@@ -16,11 +16,15 @@ $ git fetch -p https://github.com/Harvard-ACMG/cannon-env
 $ git checkout main
 $ git pull
 ```
-Then navigate to the `envs` subdirectory:
+_TIP: Consider watching the cannon-env repository.  Point your browser to https://github.com/Harvard-ACMG/cannon-env and click on the `Watch` button at the top right of the page.  GitHub will then send you notifications when files in `cannon-env` are modified._
+
+Then navigate to the `envs` subdirectory. 
 ```console
 $ cd envs
+$ ls
+gnu10/  gnu12/  intel23/  README.md 
 ```
-and you will the following environment files:
+Environment files are contained in the subfolders of `envs`, separated the compiler type (`gnu` or `intel`) and version.
 
 ### The `envs/gnu10` folder
 
