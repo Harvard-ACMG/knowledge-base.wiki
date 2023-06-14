@@ -22,7 +22,7 @@ $ cd envs
 ```
 and you will the following environment files:
 
-<h4><u>In the <tt>envs/gnu10</tt> folder:</u></h4>
+### The `envs/gnu10` folder
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1020-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 10.2.0.
 
@@ -33,7 +33,7 @@ These environment files contain commands to load [core packages](https://github.
 | `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
 
-<h4><u>In the <tt>envs/gnu12</tt> folder:</u></h3>
+### The `envs/gnu12` folder
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1220-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 12.2.0.
 
@@ -44,7 +44,7 @@ These environment files contain commands to load [core packages](https://github.
 | `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
 
-<h4><u>In the <tt>envs/intel23</tt> folder:</u></h4>
+### The `envs/intel23` folder
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-intel-2300-compilers) built with the Intel OneAPI 23.0.0 compilers.
 
@@ -53,7 +53,7 @@ These environment files contain commands to load [core packages](https://github.
 | `gcclassic.rocky+intel23.minimal.env` | GEOS-Chem Classic  | icx, ifort 23.0.0         | FASRC only        |
 | `gchp.rocky+intel23.minimal.env`      | GCHP               | icx, ifort 23.0.0         | FASRC only        |
 
-<h4><u>Applying settings contained in environment files</u></h4>
+### Applying settings contained in environment files
 
 To apply the settings contained in an environment file, type 
 ```console
@@ -61,7 +61,7 @@ $ source <env-file-name>
 ```
 where `<env-file-name>` refers to one of the files listed above.
 
-<h4><u>Notes</u></h4>
+### Notes for environment files
 
 1. Use the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files in interactive login sessions.  These environment files will load the complete set of software packages into your Linux environment.
 
@@ -70,8 +70,6 @@ where `<env-file-name>` refers to one of the files listed above.
 3. We recommend that you copy or link these files to a convenient location (such as your home directory).  
 
 4. As of 14 Jun 2023, we have not been able to build ESMF 8.4.2 with Intel 23.0.0 compilers.  We are still looking into a workaround.
-
-
 
 ## FASRC core software packages for RockyLinux
 
