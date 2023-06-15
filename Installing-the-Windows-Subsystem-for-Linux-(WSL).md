@@ -48,12 +48,11 @@ NOTE: These instructions need validation!
    The most recent version of Windows Subsystem for Linux is already installed.
    ```
 
-5. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).
- more information about setting up your Linux password.
-```console 
-    PS C:\Users\you> wsl
-    your-linux-username@localhost~#
-```
+5. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  
+   ```console 
+   PS C:\Users\you> wsl
+   your-linux-username@localhost~#
+   ```
     - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
     - NOTE: `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
 
