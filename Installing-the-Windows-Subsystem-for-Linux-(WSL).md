@@ -76,12 +76,11 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
     sudo apt install -y xserver-xorg              # X11 server
     sudo apt install -y xserver-xorg-core         # X11 server core files
     sudo apt install -y x11-apps                  # Basic X11 applications (e.g. xeyes)
-    sudo apt install -y xfonts-base               # Fonts for X11
     sudo apt install -y xfonts-75dpi              # Fonts for X11
     sudo apt install -y xfonts-100dpi             # Fonts for X11
     sudo apt install -y xorg-x11-fonts            # Fonts for X11
     sudo apt install -y fonts-dejavu              # DejaVu fonts (used by several apps)
-    sudo apt install -y gnu-emacs                 # Emacs editor (useful for editing configuration files)
+    sudo apt install -y emacs                     # Emacs editor (useful for editing configuration files)
 ```
 
 7. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
