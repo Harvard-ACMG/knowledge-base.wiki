@@ -13,21 +13,40 @@ NOTE: These instructions need validation!
     - Type `Powershell` in the search bar
     - Click on `Run as administrator`
 
-2. Type the following at the PowerShell command line to install WSL with Ubuntu Linux.
+2. Install WSL with Ubuntu Linux.
     - NOTE: `your-windows-username` in the PowerShell prompt will be replaced by your Windows login name.
-```console
-    PS C:\Users\your-windows-username> wsl --install -d ubuntu
-```
+   ```console
+   PS C:\Users\your-windows-username> wsl --install -d ubuntu
+   ```
+   Upon successful completion, you will see these messages:
+   ```console
+   Installing: Virtual Machine Platform
+   Virtual Machine Platform has been installed.
+   Installing: Windows Subsystem for Linux
+   Windows Subsystem for Linux has been installed.
+   Installing: Ubuntu
+   Ubuntu has been installed.
+   The requested operation is successful. Changes will not be effective until the system is rebooted.
+   ```
 
-3. After the installation completes, make sure you are running WSL version 2:
-```console
-    PS C:\Users\your-windows-username> wsl --set-default-version 2
-```
+3. Make sure you are running WSL version 2:
+   ```console
+   PS C:\Users\your-windows-username> wsl --set-default-version 2
+   ```
+   Upon successful completion, you will see these messages:
+   ```console
+   For information on key differences with WSL 2 please visit https://aka.ms/wsl2
+   The operation completed successfully.
+   ```
 
-4. Also make sure to get any recent updates:
-```console
-    PS C:\Users\your-windows-username> wsl --update
-```
+4. Apply all recent updates to WSL:
+   ```console
+   PS C:\Users\your-windows-username> wsl --update
+   ```
+   If there are no updates, you will see this message:
+   ```console
+   The most recent version of Windows Subsystem for Linux is already installed.
+   ```
 
 5. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).
  more information about setting up your Linux password.
