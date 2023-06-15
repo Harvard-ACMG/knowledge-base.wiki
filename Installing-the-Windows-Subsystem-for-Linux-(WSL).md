@@ -87,20 +87,24 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 
 8. (Optional) Install the MicroMamba Python package manager.  
    ```console
-   mkdir python/mamba
-   cd python/mamba
-   curl 
+   curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba
+   ./bin/micromamba shell init -s bash -p ~/micromamba  # This writes init info to your .bashrc file
+   source ~/.bashrc                                     # This applies the init info
    ```
-curl micro.mamba.pm/install.sh | bash
+   You can then create Python environments as you would with Anaconda/Miniconda by typing:
+   ```console
+   mamba env create -n <env-name> --file=<env-file>
+   ```
+   where `<env-name>` is the name of your Python environment and `<env-file>` is a YAML file containing the packages to include in the environment.
 
-7. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
+8. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
    ```console
    xeyes
    ```
 
-8. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
+9. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
 
-9. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
+10. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
 ```console
 wsl --shutdown
 ```
