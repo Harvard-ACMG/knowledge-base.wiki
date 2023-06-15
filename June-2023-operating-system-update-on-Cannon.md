@@ -86,6 +86,18 @@ where `X.Y.Z` and `A.B.C` are version numbers.
 
 You may safely ignore this.  The message arises because Spack assigns its own version number to externally-loaded modules (such as the FASRC netCDF and zlib modules).  In reality, `netcdf-c/X.Y.Z-gcc.A.B.C` points to the FASRC module `netcdf-c/X.Y.Z.fasrc01`.  But the Lmod module manager (which is used to load the modules into your Linux environment) thinks that these are two different modules and thus prints the warning messages.
 
+### You will need to rebuild executables
+
+Make sure to recompile all of your source codes with one of the new compilers on Cannon.  These include:
+
+- GEOS-Chem Classic
+- GCHP
+- IMI
+- CHEEREIO
+- KPP
+
+Executable files that were built before the operating system switchover will not work on RockyLinux, as they rely on CentOS 7 system libraries that were once present on Cannon, but have since been removed.
+
 ### Setup for using R on RockyLinux
 
 Here is some important information for those who need to use the R programming languge on RockyLinux.
