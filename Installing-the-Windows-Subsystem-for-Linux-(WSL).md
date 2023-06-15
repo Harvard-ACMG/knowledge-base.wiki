@@ -21,7 +21,7 @@ NOTE: These instructions need validation!
    PS C:\Users\your-windows-username> wsl --install -d ubuntu
    ```
    Upon successful completion, you will see these messages:
-   ```console
+   ```
    Installing: Virtual Machine Platform
    Virtual Machine Platform has been installed.
    Installing: Windows Subsystem for Linux
@@ -36,7 +36,7 @@ NOTE: These instructions need validation!
    PS C:\Users\your-windows-username> wsl --set-default-version 2
    ```
    Upon successful completion, you will see these messages:
-   ```console
+   ```
    For information on key differences with WSL 2 please visit https://aka.ms/wsl2
    The operation completed successfully.
    ```
@@ -46,17 +46,17 @@ NOTE: These instructions need validation!
    PS C:\Users\your-windows-username> wsl --update
    ```
    If there are no updates, you will see this message:
-   ```console
+   ```
    The most recent version of Windows Subsystem for Linux is already installed.
    ```
 
 5. Reboot your system so that the changes will take effect.  When you log back in, you may see an Ubuntu window pop up with the message:
-   ```console
+   ```
    Ubuntu is already installed.
    Launching Ubuntu...
    Installing, this may take a few minutes.
    ```
-   Let it finish installing before proceeding.
+   Let Ubuntu finish initializing before proceeding.
  
 6. Open a Windows PowerShell window (Run as administrator) as in step 1.
 
