@@ -8,10 +8,12 @@ NOTE: These instructions need validation!
 
 ## Installation instructions
 
-1. Open Windows Powershell
+1. Open Windows Powershell:
     - Click on the Windows menu (or hit the Windows key)
     - Type `Powershell` in the search bar
     - Click on `Run as administrator`
+
+   On some versions of Windows 11, you may see a `Terminal (Admin)` option when you right click on the Start button.  This will also launch a PowerShell in administrator mode.
 
 2. Install WSL with Ubuntu Linux.
     - NOTE: `your-windows-username` in the PowerShell prompt will be replaced by your Windows login name.
@@ -48,8 +50,14 @@ NOTE: These instructions need validation!
    The most recent version of Windows Subsystem for Linux is already installed.
    ```
 
-5. Reboot your system so that the changes will take effect.
-
+5. Reboot your system so that the changes will take effect.  When you log back in, you may see an Ubuntu window pop up with the message:
+   ```console
+   Ubuntu is already installed.
+   Launching Ubuntu...
+   Installing, this may take a few minutes.
+   ```
+   Let it finish installing before proceeding.
+ 
 6. Open a Windows PowerShell window (Run as administrator) as in step 1.
 
 7. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  
