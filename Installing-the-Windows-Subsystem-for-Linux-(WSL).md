@@ -13,6 +13,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 
    On some versions of Windows 11, you may see a `Terminal (Admin)` option when you right click on the Start button.  This will also launch a PowerShell in administrator mode.
 
+
 2. Install WSL with Ubuntu Linux.
     - NOTE: `your-windows-username` in the PowerShell prompt will be replaced by your Windows login name.
    ```console
@@ -48,45 +49,54 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    The most recent version of Windows Subsystem for Linux is already installed.
    ```
 
-5. Reboot your system so that the changes will take effect.  When you log back in, you may see an Ubuntu window pop up with the message:
+5. Reboot your system so that the changes will take effect.  When you log back in, you may see a window pop up with the message:
    ```
    Ubuntu is already installed.
    Launching Ubuntu...
    Installing, this may take a few minutes.
    ```
-   Let Ubuntu finish initializing before proceeding.
- 
-6. Open a Windows PowerShell window (Run as administrator) as in step 1.
+   If you don't see this window, then open a new PowerShell window (as administrator) and type `wsl` at the prompt.  This should start updating Ubuntu and you should see the above message.
 
-7. Activate WSL.  You will be prompted to answer some questions (i.e. specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  
+
+6. You will be prompted to specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  After typing those in you will see the Linux prompt instead of the PowerShell prompt. 
    ```console 
-   PS C:\Users\you> wsl
    your-linux-username@localhost~#
-   ```
-    - NOTE: You should notice that the prompt will change from the PowerShell prompt to the Linux prompt.  
-    - NOTE: `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
+   ```   
+    - `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
+    - `localhost` will be the name of your computer.
+   This indicates that you are now in a Linux session rather than in Windows.
 
-6. Now that you are in a local Ubuntu Linux session, you will want to install some software.  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
+7. Install several common  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
     - NOTE: For clarity, we have omitted the Linux prompts below.  
     - NOTE: Comments beginning with `#` after each command are listed, but you don't have to type these.
-```console
-    sudo apt update -y && sudo apt upgrade -y     # Get the latest packages from Ubuntu
-    sudo apt install -y git-gui                   # Git GUI (NOTE: Git is installed by default)
-    sudo apt install -y gitk                      # GitK browser
-    sudo apt install -y xserver-xorg              # X11 server
-    sudo apt install -y xserver-xorg-core         # X11 server core files
-    sudo apt install -y x11-apps                  # Basic X11 applications (e.g. xeyes)
-    sudo apt install -y xfonts-75dpi              # Fonts for X11
-    sudo apt install -y xfonts-100dpi             # Fonts for X11
-    sudo apt install -y xorg-x11-fonts            # Fonts for X11
-    sudo apt install -y fonts-dejavu              # DejaVu fonts (used by several apps)
-    sudo apt install -y emacs                     # Emacs editor (useful for editing configuration files)
-```
+   ```console
+   sudo apt update -y && sudo apt upgrade -y     # Get the latest packages from Ubuntu
+   sudo apt install -y git-gui                   # Git GUI (NOTE: Git is installed by default)
+   sudo apt install -y gitk                      # GitK browser
+   sudo apt install -y xserver-xorg              # X11 server
+   sudo apt install -y xserver-xorg-core         # X11 server core files
+   sudo apt install -y x11-apps                  # Basic X11 applications (e.g. xeyes)
+   sudo apt install -y xfonts-75dpi              # Fonts for X11
+   sudo apt install -y xfonts-100dpi             # Fonts for X11
+   sudo apt install -y xorg-x11-fonts            # Fonts for X11
+   sudo apt install -y fonts-dejavu              # DejaVu fonts (used by several apps)
+   sudo apt install -y emacs                     # Emacs editor (useful for editing configuration files)
+   sudo apt install -y bzip2                     # File zip/unzip utility
+   sudo apt install -y evince                    # PDF viewer
+   ```
+
+8. (Optional) Install the MicroMamba Python package manager.  
+   ```console
+   mkdir python/mamba
+   cd python/mamba
+   curl 
+   ```
+curl micro.mamba.pm/install.sh | bash
 
 7. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
-```console
+   ```console
    xeyes
-```
+   ```
 
 8. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
 
