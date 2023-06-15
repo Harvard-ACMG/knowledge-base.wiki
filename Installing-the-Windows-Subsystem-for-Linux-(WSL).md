@@ -1,4 +1,4 @@
-The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install) allows you to run a Linux session from within your Windows environment. 
+The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install) allows you to run a Linux session from within your Windows environment.  You can then connect to other machines (like Cannon) from this Linux session.
 
 ## Prerequisites
 - Windows 11 (or later)
