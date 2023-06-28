@@ -98,7 +98,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y emacs                     # Emacs editor (useful for editing configuration files)
    sudo apt install -y bzip2                     # File zip/unzip utility
    sudo apt install -y evince                    # PDF viewer
-   sudo apt install -y gnu-gfortran              # gfortran (for building code locally)
+   sudo apt install -y gfortran                  # gfortran (for building code locally)
    ```
 
 8. (Optional) Install the MicroMamba Python package manager.  
