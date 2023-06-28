@@ -62,7 +62,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    ```console 
    your-linux-username@localhost~#
    ```   
-    - `your-linux-username` will be replaced by what you specified for your Linux username. See the [WSL best practices guide]
+    - `your-linux-username` will be replaced by what you specified for your Linux username.
     - `localhost` will be the name of your computer.
    This indicates that you are now in a Linux session rather than in Windows.
 
