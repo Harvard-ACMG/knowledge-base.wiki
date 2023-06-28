@@ -56,7 +56,8 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    Installing, this may take a few minutes.
    ```
    If you don't see this window, then open a new PowerShell window (as administrator) and type `wsl` at the prompt.  This should start updating Ubuntu and you should see the above message.
-   If it seems like the above step is taking a long time, then hit ENTER, which will take you to the next step.
+   
+   If it seems like this step is taking a long time, hit ENTER to proceed.
 
 6. You will be prompted to specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  You will see this prompt:
    ```console
@@ -77,7 +78,12 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
     - `localhost` will be the name of your computer.
    This indicates that you are now in a Linux session rather than in Windows.
 
-7. Install several common  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
+7. Change to your Linux home directory by typing
+   ```console
+   your-linux-username@localhost~# cd $HOME
+   ```
+
+8. Install several common  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
     - NOTE: For clarity, we have omitted the Linux prompts below.  
     - NOTE: Comments beginning with `#` after each command are listed, but you don't have to type these.
    ```console
