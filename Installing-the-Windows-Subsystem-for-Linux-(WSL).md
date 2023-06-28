@@ -56,9 +56,20 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    Installing, this may take a few minutes.
    ```
    If you don't see this window, then open a new PowerShell window (as administrator) and type `wsl` at the prompt.  This should start updating Ubuntu and you should see the above message.
+   If it seems like the above step is taking a long time, then hit ENTER, which will take you to the next step.
 
-
-6. You will be prompted to specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  After typing those in you will see the Linux prompt instead of the PowerShell prompt. 
+6. You will be prompted to specify your [Linux username and password](https://learn.microsoft.com/en-us/windows/wsl/setup/environment#set-up-your-linux-username-and-password).  You will see this prompt:
+   ```console
+   Please create a default UNIX user account. The username does not need to match your Windows username.
+   For more information visit: https://aka.ms/wslusers
+   Enter new UNIX username:
+   ```
+   Then it will ask you to type a password.  This can be different than your Windows password.
+   ```console
+   New password:
+   Retype new password:
+   ```
+   After typing those in you will see the Linux prompt instead of the PowerShell prompt. 
    ```console 
    your-linux-username@localhost~#
    ```   
