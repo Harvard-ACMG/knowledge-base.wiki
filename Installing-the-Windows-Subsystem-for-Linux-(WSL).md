@@ -85,7 +85,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 
 8. Install several common  You will do this with the `apt` package manager.  Type the following commands at the Linux prompt.  
     - NOTE: For clarity, we have omitted the Linux prompts below.  
-    - NOTE: Comments beginning with `#` after each command are listed, but you don't have to type these.
+    - NOTE: Comments beginning with `#` are provided, but you don't have to type these.
    ```console
    sudo apt update -y && sudo apt upgrade -y     # Get the latest packages from Ubuntu
    sudo apt install -y git-gui                   # Git GUI (NOTE: Git is installed by default)
