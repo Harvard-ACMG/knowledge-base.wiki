@@ -7,7 +7,7 @@ We have collated a few resources for getting started with Linux.
   - [Summary of Unix commands (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
   - [A Brief Introduction to Unix (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
   - [The 15 Essential Unix commands (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
-  - [Installing the Windows Subystem for Linux](#Installing-the-Windows-Subsystem-for-Linux-(WSL))
+  - [Installing the Windows Subystem for Linux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Installing-the-Windows-Subsystem-for-Linux-(WSL))
 
 You can also find a lot of third-party information online with information about Linux (including Youtube videos).
 
