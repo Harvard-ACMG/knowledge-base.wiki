@@ -17,7 +17,7 @@ Q. Some of the links above refer to **Linux** and others to **Unix**.  What's go
 
 A. **Unix** was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  For many years, the Unix license was held by AT&T.  Over time, a number of licensed Unix flavors (e.g. *IRIX* for Silicon Graphics machines, *Solaris* for Sun machines, *AIX* for IBM machines, *UNICOS* for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
 
-In the early 1990's, Linus Torvalds reverse-engineered the Unix kernel (i.e. the "heart" of the operating system) and made it freely available.  This new kernel was named the **Linux kernel** after its inventory.  Also, the GNU project at MIT had created several "Unix-like" utilities (i.e. `ls`', 'cp`, 'mv`', 'grep`, etc).  The combination of the Linux kernel and the GNU utilities resulted in what is commonly called **GNU/Linux**.  There are several GNU/Linux distributions available today.
+In the early 1990's, Linus Torvalds reverse-engineered the Unix kernel (i.e. the "heart" of the operating system) and made it freely available.  This new kernel was named the **Linux kernel** after its inventor.  At about the same time, the GNU project at MIT had created several "Unix-like" utilities (i.e. `ls`', 'cp`, 'mv`', 'grep`, etc).  The combination of the Linux kernel and the GNU utilities resulted in what is commonly called **GNU/Linux**.  There are several GNU/Linux distributions available today.
 
 In common usage Linux and Unix are bandied about interchangeably, even though they are in effect different operating systems.
 
