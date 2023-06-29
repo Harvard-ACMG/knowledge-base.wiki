@@ -19,7 +19,7 @@ A. **Unix** was originally one of the first time-sharing operating systems, orig
 
 In the early 1990's, Linus Torvalds reverse-engineered the Unix kernel (i.e. the "heart" of the operating system) and made it freely available.  This new kernel was named the **Linux kernel** after its inventor.  At about the same time, the GNU project at MIT had created several "Unix-like" utilities (i.e. `ls`', 'cp`, 'mv`', 'grep`, etc).  The combination of the Linux kernel and the GNU utilities resulted in what is commonly called **GNU/Linux**.  There are several GNU/Linux distributions available today.
 
-In common usage Linux and Unix are bandied about interchangeably, even though they are in effect different operating systems.
+In common usage Linux and Unix are bandied about interchangeably, even though they refer to different operating systems.  Unix (except for some derivatives like FreeBSD) has largely been superseded by Linux.
 
 ## The bash shell and bash scripting
 
