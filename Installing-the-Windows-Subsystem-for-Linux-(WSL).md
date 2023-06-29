@@ -101,15 +101,16 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y gfortran                  # gfortran (for building code locally)
    ```
 
-8. (Optional) Install the MicroMamba Python package manager.  
+8. (Optional) Install the MicroMamba Python package manager to your `$HOME/bin` folder.  (Also make sure to add `$HOME/bin` to your `PATH` variable in your `/.bash_profile` or `~/.bashrc` file.)
    ```console
    curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba
    ./bin/micromamba shell init -s bash -p ~/micromamba  # This writes init info to your .bashrc file
    source ~/.bashrc                                     # This applies the init info
    ```
+
    You can then create Python environments as you would with Anaconda/Miniconda by typing:
    ```console
-   mamba env create -n <env-name> --file=<env-file>
+   micromamba env create -n <env-name> --file=<env-file>
    ```
    where `<env-name>` is the name of your Python environment and `<env-file>` is a YAML file containing the packages to include in the environment.
 
