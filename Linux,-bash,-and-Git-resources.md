@@ -15,9 +15,11 @@ You can also find a lot of third-party information online with information about
 
 Q. Some of the links above refer to **Linux** and others to **Unix**.  What's going on?
 
-A. **Unix** was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  Over time, a number of Unix flavors (e.g. *IRIX* for Silicon Graphics machines, *Solaris* for Sun machines, *AIX* for IBM machines, *UNICOS* for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
+A. **Unix** was originally one of the first time-sharing operating systems, originally developed for the Digital PDP-11 computer.  The Unix license was held by AT&.  Over time, a number of licensed Unix flavors (e.g. *IRIX* for Silicon Graphics machines, *Solaris* for Sun machines, *AIX* for IBM machines, *UNICOS* for Cray machines, etc.) have come and gone. So you can think of Unix as more of a family of operating systems than as a single operating system.
 
-**Linux** refers to any Unix-like operating system that specifically uses the Linux kernel (named for its inventor, Linus Torvalds).  Thus, Linux is technially a subset of Unix. But in common usage the terms Linux and Unix are bandied about interchangeably.
+In the early 1990's, Linus Torvalds reverse-engineered the Unix kernel (i.e. the "heart" of the operating system) and made it freely available.  This new kernel was named the **Linux kernel** after its inventory.  Also, the GNU project at MIT had created several "Unix-like" utilities (i.e. `ls`', 'cp`, 'mv`', 'grep`, etc).  The combination of the Linux kernel and the GNU utilities resulted in what is commonly called **GNU/Linux**.  There are several GNU/Linux distributions available today.
+
+In common usage Linux and Unix are bandied about interchangeably, even though they are in effect different operating systems.
 
 ## The bash shell and bash scripting
 
