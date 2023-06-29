@@ -1,13 +1,13 @@
 ## Linux
 We have collated a few resources for getting started with Linux.
 
-  - [Linux resources for Harvard-ACMG users](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
-  - [Basic Linux commands](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
-  - [Linux commnand cheat sheet](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
-  - [Summary of Unix commands (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
-  - [A Brief Introduction to Unix (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
-  - [The 15 Essential Unix commands (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
-  - [Installing the Windows Subystem for Linux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Installing-the-Windows-Subsystem-for-Linux-(WSL))
+  - [_Linux resources for Harvard-ACMG users_](https://docs.google.com/document/d/1-533KBWb-ojG2SDoWXXi1RjiaU3Ks3TRlpm-DFHkCcM/edit?usp=sharing)
+  - [_Basic Linux commands_](https://drive.google.com/file/d/10FeZ1z3rdLqgRUMaV_3UjfpyE-irOu3z/view?usp=sharing)
+  - [_Linux commnand cheat sheet_](https://drive.google.com/file/d/1QAcDb3av9RyogqSyPIkQ4Bl8oqtiGMUo/view?usp=sharing)
+  - [_Summary of Unix commands_ (PDF doc)](http://www.csd.uoc.gr/~hy255/refcards/unix-command-summary.pdf)
+  - [_A Brief Introduction to Unix_ (by Corey Satten)](http://staff.washington.edu/corey/unix-intro%2Bman.html)
+  - [_The 15 Essential Unix commands_ (by Pete Freitag)](http://www.petefreitag.com/item/426.cfm)
+  - [_Installing the Windows Subystem for Linux_](https://github.com/Harvard-ACMG/knowledge-base/wiki/Installing-the-Windows-Subsystem-for-Linux-(WSL))
 
 You can also find a lot of third-party information online with information about Linux (including Youtube videos).
 
