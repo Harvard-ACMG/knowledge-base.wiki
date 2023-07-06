@@ -95,6 +95,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y xfonts-75dpi              # Fonts for X11
    sudo apt install -y xfonts-100dpi             # Fonts for X11
    sudo apt install -y fonts-dejavu              # DejaVu fonts (used by several apps)
+   sudo apt install -y libtool                   # Dependency for emacs (vterm module)
    sudo apt install -y emacs                     # Emacs editor (useful for editing configuration files)
    sudo apt install -y bzip2                     # File zip/unzip utility
    sudo apt install -y evince                    # PDF viewer
