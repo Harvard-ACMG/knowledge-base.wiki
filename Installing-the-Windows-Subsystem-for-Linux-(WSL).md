@@ -100,6 +100,8 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y bzip2                     # File zip/unzip utility
    sudo apt install -y evince                    # PDF viewer
    sudo apt install -y gfortran                  # gfortran (for building code locally)
+   sudo apt install -y libtool                   # Needed to build emacs vterm module
+   sudo apt install -y libtool-bin               # Needed to build emacs vterm module
    ```
 
 8. (Optional) Install the MicroMamba Python package manager to your `$HOME/bin` folder.  (Also make sure to add `$HOME/bin` to your `PATH` variable in your `/.bash_profile` or `~/.bashrc` file.)
