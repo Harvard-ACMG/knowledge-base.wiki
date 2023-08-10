@@ -32,7 +32,7 @@ introduce carriage returns into the key the public key entry in authorized\_keys
 Placing a private key on a public system increases the risk of a compromise and should be avoided. In particular, if your private key became readable by others for some reason, or if a system containing your private key were ever compromised, your private key could be stolen and used to access any account on which you had installed the
 corresponding public key.
 
-Avoid storing private keys anyplace other than your PC or Mac. If you have to store a private key on Cannon (e.g. to allow [SSH forwarding from Cannon interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#accessing-sites-via-ssh-from-cannon-interactive-jobs), please create a new keypair and keep only the new private key on Cannon.
+Avoid storing private keys anyplace other than your PC or Mac. If you have to store a private key on Cannon (e.g. to [set up SSH forwarding from within a Cannon interactive job](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#accessing-sites-via-ssh-from-cannon-interactive-jobs)), please create a new keypair and keep only the new private key on Cannon.
 
 ## Generating public and private keys
 
