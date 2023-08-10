@@ -129,8 +129,8 @@ Before logging out of the interactive session, terminate the tmux session by typ
 $ exit
 ```
 
-### Accessing GitHub and other 
-We have found that [forwarding your SSH private key from your PC or Mac](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#ssh-agent-and-agent-forwarding) does not propagate to Cannon interactive sessions properly.  We recommend [setting up another keypair](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#for-linux-or-mac-users-1) on Cannon and adding the corresponding public key to any sites (such that you need to access via ssh (e.g. GitHub).  Once your Cannon interactive job starts, run the `ssh-agent` with these commands:
+### Accessing sites via SSH from Cannon interactive jobs
+We have found that [forwarding your SSH private key from your PC or Mac](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#ssh-agent-and-agent-forwarding) does not propagate to Cannon interactive sessions properly.  We recommend [setting up another keypair](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#for-linux-or-mac-users-1) on Cannon and adding the corresponding public key to any sites that you need to access via ssh (such as GitHub).  Once your Cannon interactive job starts, run the `ssh-agent` with these commands:
 
 ```console
 $ eval $(ssh-agent -s)
