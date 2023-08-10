@@ -137,4 +137,4 @@ $ eval $(ssh-agent -s)
 $ ssh-add ~/.ssh/YOUR-PRIVATE-KEY-ON-CANNON
 ```
 
-Note that `YOUR-PRIVATE-KEY-ON-CANNON` must be readable and editable only by you (i.e. with  `rw-------`, aka `chmod 600`).  For more information, please see the [_Set up SSH keys_](#Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines) page.
+Note that `YOUR-PRIVATE-KEY-ON-CANNON` must be readable and editable only by you (i.e. with  `rw-------`, aka `chmod 600`).  For more information, please see the [_Set up SSH keys_](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines) page.
