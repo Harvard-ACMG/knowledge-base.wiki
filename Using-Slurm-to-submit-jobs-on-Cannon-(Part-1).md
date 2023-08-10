@@ -39,7 +39,7 @@ As of Jan 1, 2023, all of the computational cores in the [Harvard University Cen
 
 have now been folded into **seas_compute**.  You should use **seas_compute** in your run scripts instead of the huce_partitions listed above.
 
-There is a 6 month grace period to allow Cannon users to modify their job scripts.  After June 2023, the HUCE partitions will no longer accept jobs; use **seas_compute** instead.
+The nodes that comprise the **huce_intel** partition are old and will be decommissioned by the end of 2023.
 
 ## Useful SLURM commands
 
