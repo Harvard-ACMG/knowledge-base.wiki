@@ -114,5 +114,22 @@ If for some reason you wanted to change the value of `$OMP_NUM_THREADS` within a
 where `<NUMBER-OF-CORES>` is the new number of cores that you want to use.
 
 ### Problem with Cannon interactive sessions freezing up
+Cannon interactive sessions will freeze if left idle for more than an hour.  An easy way to prevent this from happening is to open a new tmux session once your interactive job starts.  Use this command:
 
-Cannon interactive sessions tend to freeze if you do not type anything at the Unix prompt for a long time.  [Follow these steps]( https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#create-a-ssh-configuration-file) to prevent this behavior.
+```console
+$ tmux -a -t my_session
+```
+Before logging out of the interactive session, terminate the tmux session by typing:
+```console
+$ exit
+```
+
+### Accessing GitHub and other 
+We have found that [forwarding your SSH private key from your PC or Mac](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#ssh-agent-and-agent-forwarding) does not propagate to Cannon interactive sessions properly.  We recommend [setting up another keypair](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines#for-linux-or-mac-users-1) on Cannon and adding the corresponding public key to any sites (such that you need to access via ssh (e.g. GitHub).  Once your Cannon interactive job starts, run the `ssh-agent` with these commands:
+
+```console
+$ eval $(ssh-agent -s)
+$ ssh-add ~/.ssh/YOUR-PRIVATE-KEY-ON-CANNON
+```
+
+Note that `YOUR-PRIVATE-KEY-ON-CANNON` must be readable and editable only by you (i.e. with  `rw-------`, aka `chmod 600`).  For more information, please see the [_Set up SSH keys_](#Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines) page.
