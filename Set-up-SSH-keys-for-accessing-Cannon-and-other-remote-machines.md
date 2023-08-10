@@ -2,9 +2,7 @@
 
 ### Overview
 
-The ssh software (which consists of `ssh`, `scp`, and `sftp`) that we (and almost all Linux systems) use supports authentication by passwords or key pairs. Key pairs have the following advantages over simple passwords:
-
-Using ssh keys is not difficult if you understand the basic concepts and available tools. There is a command to generate an asymmetric key pair. A key pair consists of a private key and public key.
+The ssh software (which consists of `ssh`, `scp`, and `sftp`) that almost all Linux systems use supports authentication by passwords or key pairs.  Using ssh keys is not difficult if you understand the basic concepts and available tools. There is a command to generate an asymmetric key pair. A key pair consists of a private key and public key.
 
 ### Private keys
 
@@ -14,7 +12,7 @@ Private means just that. The private key should never be exposed for any reason 
 
 ### Public keys
 
-Public keys will be installed on the Unix environnent(s) that you are trying to connect to.**
+Public keys will be installed on the Unix environnent(s) that you are trying to connect to.
 
 The public key can be installed anywhere and can even be sent via email if necessary. All you have to do is to cut-n-paste the each public key into the file `/home/.ssh/YOUR_LOGIN_ID/.ssh/authorized_keys` in your Unix environment.
 
