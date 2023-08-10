@@ -17,7 +17,12 @@ For more information, please see the [SEAS compute resources](https://docs.rc.fa
 
 You can submit [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)#requesting-interactive-jobs) (i.e. a command-line window on a computational node) to any partition.  Interactive jobs are particularly useful for compiling GEOS-Chem and/or GCHP, or for running interative data analysis/plotting code. 
 
-Submitting your interactive jobs to the **seas_compute** partition might result in long wait times, and might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/). For this reason, we recommend using the **test** partition for all interactive sessions.  The **test** partition allows you to use up to 8 computational cores for up to 6 hours at a time.
+Submitting your interactive jobs to the **seas_compute** partition might result in long wait times, and might also increase your [fairshare score](https://docs.rc.fas.harvard.edu/kb/fairshare/). For this reason, we recommend using the **test** partition for all interactive sessions.  The **test** partition allows you to
+use the following resources:
+- Up to 5 simultaneous interactive sessions
+- Up to 12 hours of requested time
+- 96 cores per user
+- 384 GB memory per user
 
 ### Other available partitions
 
