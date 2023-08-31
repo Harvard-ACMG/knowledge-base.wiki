@@ -31,7 +31,7 @@ You can tell mamba to install to a different location.  We recommend installing 
    If python is not loaded, then type:
    ```console
    $ module load python/3.10.9-fasrc01
-   ```d
+   ```
 
 2. Create the following directory:
    ```console
