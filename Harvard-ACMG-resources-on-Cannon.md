@@ -129,5 +129,7 @@ The first time you create a GEOS-Chem run directory, you will be asked to supply
 
 ### Spack libraries for RockyLinux
 
+Please see our *[Loading software packages into your Cannon login enviroment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)* page for more information.
+
 ### Python environments
 
