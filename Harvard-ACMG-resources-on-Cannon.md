@@ -16,10 +16,11 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 - `serial_requeue`
   - 8 cores max per job (good for short simulations like testing and debugging)
   - Jobs can be halted if a higher-priority job needs the cores
+  - *CAVEAT: Only use this queue for short jobs, or for jobs that can be easily restarted from a checkpoint!*
 
 You can request multiple partitions by adding a command such as this into your run script:
 ```bash
-#SBATCH -p huce_intel,seas_compute,shared
+#SBATCH -p seas_compute,shared
 ```
 Your job will start in whichever partition first has free resources.
 
