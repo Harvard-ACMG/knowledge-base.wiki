@@ -40,9 +40,7 @@ Please see our _[FASRC core software packages for RockyLinux](https://github.com
 Please see our _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section.
 
 ### Python environments
-We have built Python environments for both [GCPy](https://gcpy.readthedocs.io) and the [Integrated Methane Inversion](https://imi.readthedocs.io) that you can use.  Please see our *[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)* section for more information.
-
-You may also choose to build Python environments for your own research applications.  See our _[Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments)_ section for more information.
+Please see our _[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)_ and _[Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments)_ sections.
 
 ## What to know after the switchover to RockyLinux happens
 
