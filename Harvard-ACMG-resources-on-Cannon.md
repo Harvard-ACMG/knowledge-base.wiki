@@ -18,9 +18,10 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
   - Jobs can be halted if a higher-priority job needs the cores
   - *CAVEAT: Only use this queue for short jobs, or for jobs that can be easily restarted from a checkpoint!*
 
-You can request multiple partitions by adding a command such as this into your run script:
+You can request multiple partitions by adding a command such as these into your run script:
 ```bash
-#SBATCH -p seas_compute,shared
+#SBATCH -p seas_compute,shared                     # or
+#SBATCH -p seas_compute,shared,serial_requeue
 ```
 Your job will start in whichever partition first has free resources.
 
