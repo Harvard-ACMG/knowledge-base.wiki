@@ -18,7 +18,7 @@ We use GCPy and other Python code to analyze and visualize output from GEOS-Chem
 
 By default `mamba` (a fast replacement for the `conda` package manager) installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
 
-You can tell mamba to install to a different location.  We recommend using your holylabs directory space (e.g. `/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME`) as it should have very low latency.  Follow these steps:
+You can tell mamba to install to a different location.  We recommend installing Python environments to your `/n/jacob_lab/Users/$USER` directory (where `$USER` is the environment variable that stores your Cannon username).
 
 1. Make sure that the Python 3.10.9 module is loaded into your Linux environment.  This also loads the `mamba` package manager.
 
@@ -31,20 +31,20 @@ You can tell mamba to install to a different location.  We recommend using your 
    If python is not loaded, then type:
    ```console
    $ module load python/3.10.9-fasrc01
-   ```
+   ```d
 
 2. Create the following directory:
    ```console
-   $ cd /n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME
+   $ cd /n/jacob_lab/Users/$USER
    $ mkdir -p mamba
    ```
 3. Add the following environment variables to your `~/.my_personal_settings` or `~/.bash_aliases` file (whichever one you have):
 
    ```bash
    # Specify installation path for Python packages and environments
-   export CONDA_PREFIX="/n/jacob_lab/Lab/seasfs01/Users/YOUR-USERNAME/mamba"
-   export CONDA_ENVS_PATH="${CONDA_PREFIX}/envs"
-   export CONDA_PKGS_DIRS="${CONDA_PREFIX}/pkgs"
+   export MAMBA_PREFIX="/n/jacob_lab/Users/$USER/mamba"
+   export MAMBA_ENVS_PATH="${MAMBA_PREFIX}/envs"
+   export MAMBA_PKGS_DIRS="${MAMBA_PREFIX}/pkgs"
    ```
 
 4. Apply the changes by typing one of these commands:
@@ -63,34 +63,34 @@ You can tell mamba to install to a different location.  We recommend using your 
 6. To activate the environment, type:
 
    ```console
-   $ conda activate ENV-NAME
+   $ mamba activate ENV-NAME
    ```
    and to deactivate the environment, type:
    ```console
-   $ conda deactivate
+   $ mamba deactivate
    ``` 
 
-### Recreating a Conda environment
+### Recreating a Conda/Mamba environment
 
-Follow these instructions to recreate a Conda environment on a new machine.
+Follow these instructions to recreate a Conda or Mamba environment on a new machine.
 
 1. Activate your current Conda environment and export the package list to a YAML file:
    ```console
-   $ conda activate my-env
-   $ conda env export > my-environment.yml
-   $ conda deactivate
+   $ mamba activate my-env
+   $ mamba env export > my-environment.yml
+   $ mamba deactivate
    ```
 
 2. Log into the new machine and transfer the `my-environment.yml` file there.  Then use the following commands:
    ```console
-   $ conda create --name my-env
-   $ conda activate my-env
-   $ conda env update --name root --file my-environment.yml
-   $ conda deactivate my-env
+   $ mamba create --name my-env
+   $ mamba activate my-env
+   $ mamba env update --name root --file my-environment.yml
+   $ mamba deactivate my-env
    ```
 3. Delete your original conda environment on the old machine (if necessary):
    ```console
-   $ conda remove --name my-env --all
+   $ mamba remove --name my-env --all
    ```
 
 ## Matlab
