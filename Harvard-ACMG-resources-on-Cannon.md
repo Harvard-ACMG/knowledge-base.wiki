@@ -132,4 +132,33 @@ The first time you create a GEOS-Chem run directory, you will be asked to supply
 Please see our *[Loading software packages into your Cannon login enviroment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)* page for more information.
 
 ### Python environments
+We encourage users to create their own Python environments for RockyLinux, [following these instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments).
 
+We also have built the following Python environments in (`/n/jacob_lab/Lab/mamba/envs`):
+
+|  Environment   | Used with                                                         | 
+| -------------- | ---------                                                         |
+| `gcpy_140_env` | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
+| `imi_2_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
+
+If you wish to use these environments, add the following lines to your `~/.bashrc` or `~/.bash_aliases` file:
+
+```bash
+# Specify installation path for Python packages and environments
+export MAMBA_PREFIX="/n/jacob_lab/Lab/RockyLinux/mamba"
+export MAMBA_ENVS_PATH="${MAMBA_PREFIX}/envs"
+export MAMBA_PKGS_DIRS="${MAMBA_PREFIX}/pkgs"
+```
+then do `source ~/.bashrc` to apply the changes.
+
+You can then activate/deactivate these environments with:
+
+```console
+$ mamba activate gcpy_140_env
+$ mamba deactivate
+```
+or
+$ mamba activate imi_2_env
+$ mamba deactivate
+
+NOTE: The `imi_2_env` has all of the required packages for GCPy, plus some additional packages not used by GCPy.  So you can use `imi_2_env` for both the IMI and GCPy.
