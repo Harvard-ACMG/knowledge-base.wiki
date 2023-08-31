@@ -69,11 +69,11 @@ You can tell mamba to install to a different location.  We recommend installing 
    $ mamba deactivate
    ``` 
 
-### Recreating a Conda/Mamba environment
+### Recreating a Mamba environment
 
-Follow these instructions to recreate a Conda or Mamba environment on a new machine.
+Follow these instructions to recreate a Mamba environment on a new machine.
 
-1. Activate your current Conda environment and export the package list to a YAML file:
+1. Activate your current Mamba environment and export the package list to a YAML file:
    ```console
    $ mamba activate my-env
    $ mamba env export > my-environment.yml
@@ -87,7 +87,7 @@ Follow these instructions to recreate a Conda or Mamba environment on a new mach
    $ mamba env update --name root --file my-environment.yml
    $ mamba deactivate my-env
    ```
-3. Delete your original conda environment on the old machine (if necessary):
+3. Delete your original Mamba environment on the old machine (if necessary):
    ```console
    $ mamba remove --name my-env --all
    ```
