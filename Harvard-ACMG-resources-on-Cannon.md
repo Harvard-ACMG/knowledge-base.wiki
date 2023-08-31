@@ -129,12 +129,12 @@ The first time you create a GEOS-Chem run directory, you will be asked to supply
 
 ### Spack libraries for RockyLinux
 
-Please see our *[Loading software packages into your Cannon login enviroment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)* page for more information.
+Please see our _[Loading software packages into your Cannon login enviroment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ section for more information.
 
 ### Python environments
 We encourage users to create their own Python environments for RockyLinux, [following these instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments).  You can install Python environments into your `/n/jacob_lab/Users/$USER` directory tree (where `$USER` is an environment variable that stores your Cannon username).
 
-We also have built the following coommon Python environments in `/n/jacob_lab/Lab/mamba/envs`:
+We also have built the following common Python environments in `/n/jacob_lab/Lab/mamba/envs`:
 
 |  Environment   | Used with                                                         | 
 | -------------- | ---------                                                         |
