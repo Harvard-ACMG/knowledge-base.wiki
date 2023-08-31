@@ -26,9 +26,10 @@ You can request multiple partitions by adding a command such as these into your 
 Your job will start in whichever partition first has free resources.
 
 For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1)) (i.e. compiling, plotting, etc.), we recommend using the `test` partition.  You can use up to:
-- 5 concurrent jobs per user
-- 96 total cores per user
-- 384 total GB memory per user.
+- Up to 5 concurrent jobs per user
+- Up to 12 hours time.
+- Up to 96 total cores per user
+- Up to 384 total GB memory per user.
 
 ## Storage space
 
