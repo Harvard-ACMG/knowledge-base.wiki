@@ -40,14 +40,9 @@ This section has been migrated to the _[FASRC core software packages for RockyLi
 This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
 
 ### Python environments
-We encourage users to create their own Python environments for RockyLinux, [following these instructions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments).
+We have built Python environments for both [GCPy](https://gcpy.readthedocs.io) and the Integrated Methane Inversion](https://imi.readthedocs.io) that you can use.  Please see our *[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)* section for more information.
 
-We also have built the following Python environments in (`/n/jacob_lab/Lab/seasfs01/Lab/RockyLinux/python/mamba/envs'):
-
-|  Environment | Used with                                                         | 
-| ------------ | ---------                                                         |
-| `gcpy_env`   | [GCPy, the GEOS-Chem Python toolkit](https://gcpy.readthedocs.io) |
-| `imi_env`    | [Integrated Methane Inversion](https://imi.readthedocs.io)        |
+You may also choose to build Python environments for your own research applications.  See our [Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments) section for more information.
 
 ## What to know after the switchover to RockyLinux happens
 
