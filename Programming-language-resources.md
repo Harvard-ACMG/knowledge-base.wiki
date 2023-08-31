@@ -47,10 +47,9 @@ You can tell mamba to install to a different location.  We recommend installing 
    export MAMBA_PKGS_DIRS="${MAMBA_PREFIX}/pkgs"
    ```
 
-4. Apply the changes by typing one of these commands:
+4. Apply the changes by typing:
    ```console
-   $ source ~/.my_personal_settings   # If you have a ~/.my_personal_settings file
-   $ source ~/.bash_aliases           # If you have a ~/.bash_aliases file
+   $ source ~/.bashrc
    ```
   
 5. Create the environment.  We recommend using a YAML configuration file (such as 
