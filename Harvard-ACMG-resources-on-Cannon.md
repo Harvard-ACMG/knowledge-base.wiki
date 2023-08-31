@@ -4,19 +4,8 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
 - [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
-  - No memory or time limits
-  - `seas_compute` should be used for GEOS-Chem simulations
-  - `seas_gpu` can be used for GPU-appropriate tasks, such as machine learning or big-data analysis
-
 - `shared`
-  - 48 cores per node
-  - 184 GB memory per node
-  - 3 days max per job
-
-- `serial_requeue`
-  - 8 cores max per job (good for short simulations like testing and debugging)
-  - Jobs can be halted if a higher-priority job needs the cores
-  - *CAVEAT: Only use this queue for short jobs, or for jobs that can be easily restarted from a checkpoint!*
+- `serial_requeue` ([see description on this page (scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
 
 You can request multiple partitions by adding a command such as these into your run script:
 ```bash
