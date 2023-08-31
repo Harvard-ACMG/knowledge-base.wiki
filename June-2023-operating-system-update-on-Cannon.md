@@ -31,18 +31,18 @@ The key things that you should know are:
 ## Software information for RockyLinux
 
 ### Environment files
-This section has been migrated to the _[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
+Please see our _[Environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux)_ section.
 
 ### FASRC core software packages
-This section has been migrated to the _[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
+Please see our _[FASRC core software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#fasrc-core-software-packages-for-rockylinux)_ section.
 
 ### Locally-built software packages
-This section has been migrated to the _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section of the _[Loading software into your Cannon Login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)_ page.
+Please see our _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section.
 
 ### Python environments
-We have built Python environments for both [GCPy](https://gcpy.readthedocs.io) and the Integrated Methane Inversion](https://imi.readthedocs.io) that you can use.  Please see our *[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)* section for more information.
+We have built Python environments for both [GCPy](https://gcpy.readthedocs.io) and the [Integrated Methane Inversion](https://imi.readthedocs.io) that you can use.  Please see our *[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)* section for more information.
 
-You may also choose to build Python environments for your own research applications.  See our [Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments) section for more information.
+You may also choose to build Python environments for your own research applications.  See our _[Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments)_ section for more information.
 
 ## What to know after the switchover to RockyLinux happens
 
