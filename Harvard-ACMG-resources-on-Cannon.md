@@ -114,7 +114,7 @@ which may also be reached by these paths:
 ```
 Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up. 
 
-**NOTE: You should only use the `/n/jacob_lab/Lab/seasasfs02` disk for storage.**  Because this space is on an Dell/EMC Isilon disk, it is significantly slower to access than your home directory or scratch directories (which are on faster Lustre disks).  
+**NOTE: You should only use the `/n/jacob_lab/` directories for storage.**  Because this space is on an Dell/EMC Isilon disk, it is significantly slower to access than your home directory or scratch directories (which are on faster Lustre disks).  
 
 ## Shared data directories
 
@@ -123,3 +123,10 @@ The GEOS-Chem data directories are located at:
 /n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
 The first time you create a GEOS-Chem run directory, you will be asked to supply this path.  It will be stored in your `~/.geoschem/config` file for subsequent use.
+
+## Common software
+
+### Spack libraries for RockyLinux
+
+### Python environments
+
