@@ -158,7 +158,8 @@ $ mamba activate gcpy_140_env
 $ mamba deactivate
 ```
 or
+```console
 $ mamba activate imi_2_env
 $ mamba deactivate
-
+```
 NOTE: The `imi_2_env` has all of the required packages for GCPy, plus some additional packages not used by GCPy.  So you can use `imi_2_env` for both the IMI and GCPy.
