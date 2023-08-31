@@ -3,9 +3,6 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 ## Partitions on Cannon
 
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
-- [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) (`huce_intel`)
-  - No memory or time limits
-
 - [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
   - No memory or time limits
   - `seas_compute` should be used for GEOS-Chem simulations
@@ -101,11 +98,11 @@ $ du -sh *
 
 ACMG members have access to 40 TB of long-term storage space in:
 ```console
-/n/jacob_lab/Lab/seasasfs02
+/n/jacob_lab/Users
 ```
 which may also be reached by this path:
 ```console
-/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab/seasasfs02/
+/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Users
 ```
 Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up. 
 
