@@ -102,11 +102,15 @@ $ du -sh *
 
 ACMG members have access to 40 TB of long-term storage space in:
 ```console
-/n/jacob_lab/Users
+/n/jacob_lab/Users       # For your private research files 
+/n/jacob_lab/Lab         # For files that need to be shared w/ other ACMG members
+/n/jacob_lab/Everyone    # For files that can be shared publicly
 ```
-which may also be reached by this path:
+which may also be reached by these paths:
 ```console
-/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Users
+/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Users    
+/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab
+/net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Everyone
 ```
 Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up. 
 
