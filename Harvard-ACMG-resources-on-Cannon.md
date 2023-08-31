@@ -5,7 +5,8 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
 - [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
 - `shared`
-- `serial_requeue` ([see description on this page (scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
+- `serial_requeue` ([description here, be sure to scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
+  - But note, your job in `serial_requeue` can only use up to 8 cores and may be pre-empted at any time.
 
 You can request multiple partitions by adding a command such as these into your run script:
 ```bash
