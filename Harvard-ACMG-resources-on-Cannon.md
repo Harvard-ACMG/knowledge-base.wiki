@@ -103,9 +103,9 @@ $ du -sh *
 
 ACMG members have access to 40 TB of long-term storage space in:
 ```console
-/n/jacob_lab/Users       # For your private research files 
-/n/jacob_lab/Lab         # For files that need to be shared w/ other ACMG members
-/n/jacob_lab/Everyone    # For files that can be shared publicly
+/n/jacob_lab/Users     # For your private research files 
+/n/jacob_lab/Lab       # For data to be shared w/ other ACMG members
+/n/jacob_lab/Everyone  # For data to be shared publicly
 ```
 which may also be reached by these paths:
 ```console
