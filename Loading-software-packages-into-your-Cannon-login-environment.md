@@ -72,9 +72,9 @@ where `<env-file-name>` refers to one of the files listed above.
 
 ### Tips for using environment files.
 
-1. For **interactive login sessions**, use one of the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files.  This will load the complete set of packages into your Linux environment.
+1. For **[interactive login sessions](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1))**, use one of the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files.  This will load the complete set of packages into your Linux environment.
 
-2. For **batch jobs**, use one of the `*rocky+gnu10.minimal.env`, `*rocky+gnu12.minimal.env`, or `*rocky+intel23.minimal.env` environment files.  This will load only the essential software packages needed to run GEOS-Chem Classic or GCHP (omitting the Spack-built packages).
+2. For **[batch jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2))**, use one of the `*rocky+gnu10.minimal.env`, `*rocky+gnu12.minimal.env`, or `*rocky+intel23.minimal.env` environment files.  This will load only the essential software packages needed to run GEOS-Chem Classic or GCHP (omitting the Spack-built packages).
 
 3. **Copy or link** these environment files to a convenient location (such as your home directory) for convenient access.  
 
