@@ -14,9 +14,13 @@ Many numerically-intensive science applications (such as GEOS-Chem) are written 
 
 We use GCPy and other Python code to analyze and visualize output from GEOS-Chem simulations.  Python, which is open-source, contains many packages that are suitable for scientific applications.  Please also see our [list of Python tools for GEOS-Chem](http://wiki.geos-chem.org/Python_tools_for_use_with_GEOS-Chem).
 
+### Using the common Python environments
+
+We have created Python environments for GCPy and the IMI with the `mamba` package manager, which is a fast replacement for `conda`).  For more information, please see our **[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments) section.
+
 ### Installing your own Python environments
 
-By default `mamba` (a fast replacement for the `conda` package manager) installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
+You can also use `mamba` to install custom Python environments for your research applications. By default `mamba` installs your packages in your home directory under `~/.conda`. While a safe place to keep this data it is also very low performance due to filesystem latency. It also makes it hard to share your Python environments with other people on the cluster.
 
 You can tell mamba to install to a different location.  We recommend installing Python environments to your `/n/jacob_lab/Users/$USER` directory (where `$USER` is the environment variable that stores your Cannon username).
 
