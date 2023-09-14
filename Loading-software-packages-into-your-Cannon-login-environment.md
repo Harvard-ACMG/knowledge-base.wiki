@@ -200,7 +200,9 @@ Spack-built packages can be loaded with the same `module load` commands as the F
 
 If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will probably use most frequently with GEOS-Chem are:
 
-Packages built with GNU Compiler Collection version 8.5.0 (the compiler that ships with RockyLinux).  These packages do not depend on MPI or netCDF.
+#### Packages built with GNU Compiler Collection version 8.5.0 
+
+These packages do not depend on MPI or netCDF, and thus can be built with the compiler that ships with Rocky Linux (GNU 8.5.0).
 
 | Package     | Description                  | Load package for GNU 8.5.0                 | 
 | -------     | -----------                  | ---------------------------                | 
@@ -211,7 +213,9 @@ Packages built with GNU Compiler Collection version 8.5.0 (the compiler that shi
 | `perl`      | The Perl scripting language  | `module load perl/5.26.3-gcc-8.5.0`        |
 | `parallel`  | GNU Parallel                 | `module load parallel/20220522-gcc-8.5.0`  |
 
-Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0.  These packages had to be built with the same compiler that was used to build MPI and netCDF.  This is why we have two versions of thesee packages for GNU 10.2.0 and 12.2.0.
+### Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0.  
+
+These packages had to be built with the same compiler that was used to build MPI and netCDF.  Thus we have built two sets of these packages, one for GNU 10.2.0 and one for GNU 12.2.0.
 
 | Package     | Description            | Load package for GNU 8.5.0            | Load package for GNU 12.2.0           |
 | -------     | -----------            | ---------------------------           | ---------------------------           |
