@@ -44,7 +44,7 @@ These environment files contain commands to load [core packages](https://github.
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1220-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 12.2.0.
 
-**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the "Core" compiler (aka the compiler that ships with RockyLinux), which is the GNU Compiler Collection 8.5.0.  This lets us just keep one set of these packages.
+**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with RockyLinux. This allows us to keep a single copy of these packages, instead of having to build copies for GNU 10.2.0 and 12.2.0.
 
 | Environment file                    | Loads packages for | With these compilers              | Software packages |
 | ----------------                    | ------------------ | -------------------------         | ----------------- |
@@ -77,8 +77,6 @@ where `<env-file-name>` refers to one of the files listed above.
 2. Use the `*rocky+gnu10.minimal.env` or `*rocky+gnu12.minimal.env` environment files in run scripts that will be submitted to Cannon queues.  These environment files will only load the essential software packages needed to run GEOS-Chem Classic or GCHP, without any of the interactive utilities that have been built with Spack.
 
 3. We recommend that you copy or link these files to a convenient location (such as your home directory) for convenient access.  
-
-4. We have built ESMF 8.4.2 and ESMF 8.5.0 with the GNU compilers (versiosns 10.2.0 and 12.2.0), and the Intel compilers (version 2023).
 
 ## FASRC core software packages for RockyLinux
 
@@ -202,7 +200,7 @@ Spack-built packages can be loaded with the same `module load` commands as the F
 
 If you type `module list`, you may see many Spack-built packages in the printout. Several of these are dependencies for other packages, and these can be ignored.  The Spack-built packages that you will probably use most frequently with GEOS-Chem are:
 
-Packages built with GNU Compiler Collection version 8.5.0 (the compiler that ships with RockyLinux):
+Packages built with GNU Compiler Collection version 8.5.0 (the compiler that ships with RockyLinux).  These packages do not depend on MPI or netCDF.
 
 | Package     | Description                  | Load package for GNU 8.5.0                 | 
 | -------     | -----------                  | ---------------------------                | 
@@ -213,13 +211,13 @@ Packages built with GNU Compiler Collection version 8.5.0 (the compiler that shi
 | `perl`      | The Perl scripting language  | `module load perl/5.26.3-gcc-8.5.0`        |
 | `parallel`  | GNU Parallel                 | `module load parallel/20220522-gcc-8.5.0`  |
 
-Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0:
+Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0.  These packages had to be built with the same compiler that was used to build MPI and netCDF.  This is why we have two versions of thesee packages for GNU 10.2.0 and 12.2.0.
 
-| Package     | Description            | Load package for GNU 8.5.0            | Load package for GNU 12.2.0                |
-| -------     | -----------            | ---------------------------           | ---------------------------                |
-| `cdo`       | Climate Data Operators | `spack  load cdo%gcc@10.2.0`          | `spack  load cdo%gcc@12.2.0`               |
-| `nco`       | The netCDF operators   | `module load nco/5.1.4-gcc-10.2.0`    | `module load cdo/5.1.4-gcc-12.2.0`         |
-| `ncview`    | netCDF file viewer     | `module load ncview/2.1.8-gcc-10.2.0` | `module load ncview/2.1.8-gcc-12.2.0`      |
+| Package     | Description            | Load package for GNU 8.5.0            | Load package for GNU 12.2.0           |
+| -------     | -----------            | ---------------------------           | ---------------------------           |
+| `cdo`       | Climate Data Operators | `spack  load cdo%gcc@10.2.0`          | `spack  load cdo%gcc@12.2.0`          |
+| `nco`       | The netCDF operators   | `module load nco/5.1.4-gcc-10.2.0`    | `module load cdo/5.1.4-gcc-12.2.0`    |
+| `ncview`    | netCDF file viewer     | `module load ncview/2.1.8-gcc-10.2.0` | `module load ncview/2.1.8-gcc-12.2.0` |
 
 Note that the Spack-built packages use this naming scheme:
 
