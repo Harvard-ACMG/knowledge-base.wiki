@@ -16,7 +16,7 @@ We use GCPy and other Python code to analyze and visualize output from GEOS-Chem
 
 ### Using the common Python environments
 
-We have created Python environments for GCPy and the IMI with the `mamba` package manager, which is a fast replacement for `conda`).  For more information, please see our **[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments) section.
+We have created Python environments for GCPy and the IMI with the `mamba` package manager, which is a fast replacement for `conda`).  For more information, please see our **[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)** section.
 
 ### Installing your own Python environments
 
