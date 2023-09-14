@@ -31,23 +31,27 @@ _TIP: Consider watching the cannon-env repository.  Point your browser to https:
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1020-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 10.2.0.
 
-| Environment file                    | Loads packages for | With these compilers      | Software packages |
-| ----------------                    | ------------------ | ------------------------- | ----------------- |
-| `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
-| `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0 | FASRC only        |
-| `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC + Spack     |
-| `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0 | FASRC only        |
+**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the "Core" compiler (aka the compiler that ships with RockyLinux), which is the GNU Compiler Collection 8.5.0.  This lets us just keep one set of these packages.
+
+| Environment file                    | Loads packages for | With these compilers               | Software packages |
+| ----------------                    | ------------------ | -------------------------          | ----------------- |
+| `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 8.5.0 &  10.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0          | FASRC only        |
+| `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 8.5.0 & 10.2.0  | FASRC + Spack     |
+| `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0          | FASRC only        |
 
 ### The `envs/gnu12` folder
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1220-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 12.2.0.
 
-| Environment file                    | Loads packages for | With these compilers      | Software packages |
-| ----------------                    | ------------------ | ------------------------- | ----------------- |
-| `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
-| `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 | FASRC only        |
-| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC + Spack     |
-| `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0 | FASRC only        |
+**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the "Core" compiler (aka the compiler that ships with RockyLinux), which is the GNU Compiler Collection 8.5.0.  This lets us just keep one set of these packages.
+
+| Environment file                    | Loads packages for | With these compilers              | Software packages |
+| ----------------                    | ------------------ | -------------------------         | ----------------- |
+| `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 8.5.0 & 12.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0         | FASRC only        |
+| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 8.5.0 & 12.2.0 | FASRC + Spack     |
+| `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0         | FASRC only        |
 
 ### The `envs/intel23` folder
 
@@ -72,9 +76,9 @@ where `<env-file-name>` refers to one of the files listed above.
 
 2. Use the `*rocky+gnu10.minimal.env` or `*rocky+gnu12.minimal.env` environment files in run scripts that will be submitted to Cannon queues.  These environment files will only load the essential software packages needed to run GEOS-Chem Classic or GCHP, without any of the interactive utilities that have been built with Spack.
 
-3. We recommend that you copy or link these files to a convenient location (such as your home directory).  
+3. We recommend that you copy or link these files to a convenient location (such as your home directory) for convenient access.  
 
-4. As of 14 Jun 2023, we have not been able to build ESMF 8.4.2 with Intel 23.0.0 compilers.  We are still looking into a workaround.
+4. We have built ESMF 8.4.2 and ESMF 8.5.0 with the GNU compilers (versiosns 10.2.0 and 12.2.0), and the Intel compilers (version 2023).
 
 ## FASRC core software packages for RockyLinux
 
@@ -181,8 +185,9 @@ The Earth System Modeling Framework (ESMF) is a library required by GCHP.  See t
 | ESMF    | 8.4.2   | GNU 10.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu10_openmpi4`       | GCHP       |
 | ESMF    | 8.4.2   | GNU 12.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu12_openmpi4`       | GCHP       |
 | ESMF    | 8.4.2   | Intel 23.0.0 | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_intel23_intelmpi2020` | GCHP       |
-
-__NOTE: ESMF 8.4.2 currently does not build with Intel 23.0.0 compilers.  We are looking into a fix.__
+| ESMF    | 8.5.0   | GNU 10.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu10_openmpi4`       | GCHP       |
+| ESMF    | 8.5.0   | GNU 12.2.0   | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_gnu12_openmpi4`       | GCHP       |
+| ESMF    | 8.5.0   | Intel 23.0.0 | `<ROOT>/ESMF/ESMF_8_4_2/INSTALL_intel23_intelmpi2020` | GCHP       |
 
 When you source one of the [GCHP environment files for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#environment-files-for-rockylinux), several environment variables will be defined that will tell GCHP where to find ESMF.
 
