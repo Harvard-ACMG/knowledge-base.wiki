@@ -31,7 +31,7 @@ _TIP: Consider watching the cannon-env repository.  Point your browser to https:
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1020-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 10.2.0.
 
-**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with RockyLinux. This allows us to keep a single copy of these packages, instead of having to build copies for GNU 10.2.0 and 12.2.0.
+**NOTE:** Some software packages that do not use MPI and netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with Rocky Linux 8.7. This allows us to keep a single copy of these packages, instead of having to build separate copies for GNU 10.2.0 and 12.2.0.
 
 | Environment file                    | Loads packages for | With these compilers              | Software packages |
 | ----------------                    | ------------------ | -------------------------         | ----------------- |
@@ -44,7 +44,7 @@ These environment files contain commands to load [core packages](https://github.
 
 These environment files contain commands to load [core packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#core-packages-for-gnu-1220-compilers) and [locally built packages](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux) built with the GNU Compiler Collection version 12.2.0.
 
-**NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with RockyLinux. This allows us to keep a single copy of these packages, instead of having to build copies for GNU 10.2.0 and 12.2.0.
+**NOTE:** Some software packages that do not use MPI and netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with Rocky Linux 8.7. This allows us to keep a single copy of these packages, instead of having to build separate copies for GNU 10.2.0 and 12.2.0.
 
 | Environment file                    | Loads packages for | With these compilers              | Software packages |
 | ----------------                    | ------------------ | -------------------------         | ----------------- |
@@ -70,13 +70,13 @@ $ source <env-file-name>
 ```
 where `<env-file-name>` refers to one of the files listed above.
 
-### Notes for environment files
+### Tips for using environment files.
 
-1. Use the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files in interactive login sessions.  These environment files will load the complete set of software packages into your Linux environment.
+1. For **interactive login sessions**, use one of the `*rocky+gnu10.env` or `*rocky+gnu12.env` environment files.  This will load the complete set of packages into your Linux environment.
 
-2. Use the `*rocky+gnu10.minimal.env` or `*rocky+gnu12.minimal.env` environment files in run scripts that will be submitted to Cannon queues.  These environment files will only load the essential software packages needed to run GEOS-Chem Classic or GCHP, without any of the interactive utilities that have been built with Spack.
+2. For **batch jobs**, use one of the `*rocky+gnu10.minimal.env`, `*rocky+gnu12.minimal.env`, or `*rocky+intel23.minimal.env` environment files.  This will load only the essential software packages needed to run GEOS-Chem Classic or GCHP (omitting the Spack-built packages).
 
-3. We recommend that you copy or link these files to a convenient location (such as your home directory) for convenient access.  
+3. **Copy or link** these environment files to a convenient location (such as your home directory) for convenient access.  
 
 ## FASRC core software packages for RockyLinux
 
