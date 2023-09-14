@@ -33,12 +33,12 @@ These environment files contain commands to load [core packages](https://github.
 
 **NOTE:** Some software packages that do not depend on either MPI or netCDF have been built with the GNU Compiler Collection 8.5.0, which comes pre-installed with RockyLinux. This allows us to keep a single copy of these packages, instead of having to build copies for GNU 10.2.0 and 12.2.0.
 
-| Environment file                    | Loads packages for | With these compilers               | Software packages |
-| ----------------                    | ------------------ | -------------------------          | ----------------- |
-| `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 8.5.0 &  10.2.0 | FASRC + Spack     |
-| `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0          | FASRC only        |
-| `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 8.5.0 & 10.2.0  | FASRC + Spack     |
-| `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0          | FASRC only        |
+| Environment file                    | Loads packages for | With these compilers              | Software packages |
+| ----------------                    | ------------------ | -------------------------         | ----------------- |
+| `gcclassic.rocky+gnu10.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 10.2.0 & 8.5.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu10.minimal.env` | GEOS-Chem Classic  | gcc, g++. gfortran 10.2.0         | FASRC only        |
+| `gchp.rocky+gnu10.env`              | GCHP               | gcc, g++, gfortran 10.2.0 & 8.5.0 | FASRC + Spack     |
+| `gchp.rocky+gnu10.minimal.env`      | GCHP               | gcc, g++, gfortran 10.2.0         | FASRC only        |
 
 ### The `envs/gnu12` folder
 
@@ -48,9 +48,9 @@ These environment files contain commands to load [core packages](https://github.
 
 | Environment file                    | Loads packages for | With these compilers              | Software packages |
 | ----------------                    | ------------------ | -------------------------         | ----------------- |
-| `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 8.5.0 & 12.2.0 | FASRC + Spack     |
+| `gcclassic.rocky+gnu12.env`         | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0 & 8.5.0 | FASRC + Spack     |
 | `gcclassic.rocky+gnu12.minimal.env` | GEOS-Chem Classic  | gcc, g++, gfortran 12.2.0         | FASRC only        |
-| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 8.5.0 & 12.2.0 | FASRC + Spack     |
+| `gchp.rocky+gnu12.env`              | GCHP               | gcc, g++, gfortran 12.2.0 & 8.5.0 | FASRC + Spack     |
 | `gchp.rocky+gnu12.minimal.env`      | GCHP               | gcc, g++, gfortran 12.2.0         | FASRC only        |
 
 ### The `envs/intel23` folder
