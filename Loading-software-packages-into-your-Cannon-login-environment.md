@@ -213,7 +213,7 @@ These packages do not depend on MPI or netCDF, and thus can be built with the co
 | `perl`      | The Perl scripting language  | `module load perl/5.26.3-gcc-8.5.0`        |
 | `parallel`  | GNU Parallel                 | `module load parallel/20220522-gcc-8.5.0`  |
 
-### Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0.  
+#### Packages built with GNU Compiler Collection versions 10.2.0 and 12.2.0.  
 
 These packages had to be built with the same compiler that was used to build MPI and netCDF.  Thus we have built two sets of these packages, one for GNU 10.2.0 and one for GNU 12.2.0.
 
@@ -222,6 +222,8 @@ These packages had to be built with the same compiler that was used to build MPI
 | `cdo`       | Climate Data Operators | `spack  load cdo%gcc@10.2.0`          | `spack  load cdo%gcc@12.2.0`          |
 | `nco`       | The netCDF operators   | `module load nco/5.1.4-gcc-10.2.0`    | `module load cdo/5.1.4-gcc-12.2.0`    |
 | `ncview`    | netCDF file viewer     | `module load ncview/2.1.8-gcc-10.2.0` | `module load ncview/2.1.8-gcc-12.2.0` |
+
+#### Naming scheme for locally-built software packages
 
 Note that the Spack-built packages use this naming scheme:
 
