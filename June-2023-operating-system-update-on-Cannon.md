@@ -40,7 +40,7 @@ Please see our _[FASRC core software packages for RockyLinux](https://github.com
 Please see our _[Locally-built software packages for RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment#locally-built-software-packages-built-for-rockylinux)_ section.
 
 ### Python environments
-Please see our _[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)_ and _[Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments)_ sections.
+Please see our _[Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#python-environments)_ and _[Installing your own Python environments](https://github.com/Harvard-ACMG/knowledge-base/wiki/Programming-language-resources#installing-your-own-python-environments)_ section.
 
 ## What to know after the switchover to RockyLinux happens
 
