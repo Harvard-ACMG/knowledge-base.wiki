@@ -104,7 +104,12 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y cmake                     # Needed to build emacs vterm module
    ```
 
-8. (Optional) Install the MicroMamba Python package manager to your `$HOME/bin` folder.  (Also make sure to add `$HOME/bin` to your `PATH` variable in your `/.bash_profile` or `~/.bashrc` file.)
+8. Set your locale to `en_US` with:
+   ```console
+   sudo update-locale LANG=LANG=en_US.UTF-8 LANGUAGE
+   ```
+
+9. (Optional) Install the MicroMamba Python package manager to your `$HOME/bin` folder.  (Also make sure to add `$HOME/bin` to your `PATH` variable in your `/.bash_profile` or `~/.bashrc` file.)
    ```console
    curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba
    ./bin/micromamba shell init -s bash -p ~/micromamba  # This writes init info to your .bashrc file
@@ -117,27 +122,20 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    ```
    where `<env-name>` is the name of your Python environment and `<env-file>` is a YAML file containing the packages to include in the environment.
 
-8. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
+10. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
    ```console
    xeyes
    ```
 
-9. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
+11. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
 
-10. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
+12. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
 ```console
 wsl --shutdown
 ```
 ## Additional setup steps
 
-1. Define the `LANG` environment variable in your `C:\Linux\Ubuntu\home\YOUR-LINUX-USERNAME\.bash_profile` system startup file.  For example, if you are in the US, you would use:
-```bash
-    # Also set the language to be persistent
-    export LANG=en_US
-```
-See <https://www.tecmint.com/set-system-locales-in-linux/> for more examples.
-
-2. Tell Windows that it should do the graphical rendering locally.  Otherwise the rendering will be done on the remote machine, which will incur a noticeable latency.  Add these lines to your `.bash_profile` file:
+1. Tell Windows that it should do the graphical rendering locally.  Otherwise the rendering will be done on the remote machine, which will incur a noticeable latency.  Add these lines to your `.bash_profile` file:
 
 ```bash
     # Tell X11 programs to render on Windows, not linux, side
@@ -145,7 +143,7 @@ See <https://www.tecmint.com/set-system-locales-in-linux/> for more examples.
     export LIBGL_ALWAYS_INDIRECT=1
 ```
 
-3. Add an exception to your antivirus software for WSL.  Otherwise, your antivirus software will attempt to continually scan data packets flowing into and out of your Linux session, which can cause heavy latency.  [See this post for more information](https://medium.com/@leandrocrs/speeding-up-wsl-i-o-up-than-5x-fast-saving-a-lot-of-battery-life-cpu-usage-c3537dd03c74).
+2. Add an exception to your antivirus software for WSL.  Otherwise, your antivirus software will attempt to continually scan data packets flowing into and out of your Linux session, which can cause heavy latency.  [See this post for more information](https://medium.com/@leandrocrs/speeding-up-wsl-i-o-up-than-5x-fast-saving-a-lot-of-battery-life-cpu-usage-c3537dd03c74).
 
 ## Connection instructions
 
