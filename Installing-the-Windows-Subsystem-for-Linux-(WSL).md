@@ -104,23 +104,10 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    sudo apt install -y cmake                     # Needed to build emacs vterm module
    ```
 
-8. Set your locale to `en_US` with:
+9. Set your locale to `en_US` with:
    ```console
    sudo update-locale LANG=LANG=en_US.UTF-8 LANGUAGE
    ```
-
-9. (Optional) Install the MicroMamba Python package manager to your `$HOME/bin` folder.  (Also make sure to add `$HOME/bin` to your `PATH` variable in your `/.bash_profile` or `~/.bashrc` file.)
-   ```console
-   curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xvj bin/micromamba
-   ./bin/micromamba shell init -s bash -p ~/micromamba  # This writes init info to your .bashrc file
-   source ~/.bashrc                                     # This applies the init info
-   ```
-
-   You can then create Python environments as you would with Anaconda/Miniconda by typing:
-   ```console
-   micromamba env create -n <env-name> --file=<env-file>
-   ```
-   where `<env-name>` is the name of your Python environment and `<env-file>` is a YAML file containing the packages to include in the environment.
 
 10. Try opening the `xeyes` program to test if the X11 server is working.  If successful, you will see a pair of eyes on the screen.  (Don't laugh, this is the standard tool used to test if X11 forwarding is happening.)
    ```console
@@ -128,6 +115,7 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
    ```
 
 11. Copy your [private keys](https://docs.rc.fas.harvard.edu/kb/terminal-access/) to the `~/.ssh` folder.
+
 
 12. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
 ```console
@@ -144,6 +132,8 @@ wsl --shutdown
 ```
 
 2. Add an exception to your antivirus software for WSL.  Otherwise, your antivirus software will attempt to continually scan data packets flowing into and out of your Linux session, which can cause heavy latency.  [See this post for more information](https://medium.com/@leandrocrs/speeding-up-wsl-i-o-up-than-5x-fast-saving-a-lot-of-battery-life-cpu-usage-c3537dd03c74).
+
+3. Install GCPy and its Python environment.  See [these instructions](https://gcpy.readthedocs.io/Getting-Started-with_GCPy.html) for more information.
 
 ## Connection instructions
 
