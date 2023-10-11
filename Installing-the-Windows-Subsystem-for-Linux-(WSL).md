@@ -118,18 +118,18 @@ The [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/
 
 
 12. Shutdown WSL so that all of the settings can be saved.  This will return you to the PowerShell prompt.
-```console
-wsl --shutdown
-```
+   ```console
+   wsl --shutdown
+   ```
 ## Additional setup steps
 
 1. Tell Windows that it should do the graphical rendering locally.  Otherwise the rendering will be done on the remote machine, which will incur a noticeable latency.  Add these lines to your `.bash_profile` file:
 
-```bash
-    # Tell X11 programs to render on Windows, not linux, side
-    # (cf https://docs.mesa3d.org/envvars.html)
-    export LIBGL_ALWAYS_INDIRECT=1
-```
+   ```bash
+   # Tell X11 programs to render on Windows, not linux, side
+   # (cf https://docs.mesa3d.org/envvars.html)
+   export LIBGL_ALWAYS_INDIRECT=1
+   ```
 
 2. Add an exception to your antivirus software for WSL.  Otherwise, your antivirus software will attempt to continually scan data packets flowing into and out of your Linux session, which can cause heavy latency.  [See this post for more information](https://medium.com/@leandrocrs/speeding-up-wsl-i-o-up-than-5x-fast-saving-a-lot-of-battery-life-cpu-usage-c3537dd03c74).
 
