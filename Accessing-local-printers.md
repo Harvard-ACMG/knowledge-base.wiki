@@ -2,7 +2,7 @@ Local printers are no longer supported.  You can now use the Crimson Print app i
 
 - https://harvard.service-now.com/ithelp?id=kb_article&sys_id=c8ebe9a1dbd7401096ab5682ca961934
 
-Once you have installed Crimson Print app, follow this procedure:
+Once you have installed the Crimson Print app, follow this procedure:
 
 - From Word, PowerPoint, etc, send your job to the Crimson Print queue that you selected at installation
 - Go to any printer or copier and and scan your ID in the card reader
