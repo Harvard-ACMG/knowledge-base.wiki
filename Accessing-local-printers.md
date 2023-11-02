@@ -4,7 +4,7 @@ Local printers are no longer supported.  You can now use the Crimson Print app i
 
 Once you have installed the Crimson Print app, follow this procedure:
 
-- From Word, PowerPoint, etc, select the Crimson Print queue in the Print dialog box
+- From Word, PowerPoint, Acrobat, etc., select the Crimson Print queue in the Print dialog box
 - Go to any printer or copier and and scan your ID in the card reader
 - Use the touchscreen to release your job from the queue (this will print it).
 
