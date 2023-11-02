@@ -4,11 +4,15 @@ Local printers are no longer supported.  You can now use the Crimson Print app i
 
 Once you have installed the Crimson Print app, follow this procedure:
 
-- From Word, PowerPoint, Acrobat, etc., select the Crimson Print queue in the Print dialog box
-- Go to any printer or copier and and scan your ID in the card reader
-- Use the touchscreen to release your job from the queue (this will print it).
+1. From Word, PowerPoint, Acrobat, etc., select the Crimson Print queue in the Print dialog box
 
-NOTE: In case you haven't used the copier for a while, you will be prompted for your Harvard Key login.  Bring your smartphone with you in case you are asked to accept a Duo push.
+2. Go to any printer or copier and and scan your ID in the card reader.  Bring your smartphone with you, as you might be prompted to accept a Duo push (especially if you haven't used the printer/copier for a while).
+
+3. Use the touchscreen to release your job from the queue (this will print it).
+
+
+
+
 
 
 
