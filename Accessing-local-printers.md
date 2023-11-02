@@ -8,3 +8,18 @@ Once you have installed the Crimson Print app, follow this procedure:
 - Go to any printer or copier and and scan your ID in the card reader
 - Use the touchscreen to release your job from the queue (this will print it).
 
+NOTE: In case you haven't used the copier for a while, you will be prompted for your Harvard Key login.  Bring your smartphone with you in case you are asked to accept a Duo push.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
