@@ -51,19 +51,19 @@ When you log into Cannon, you will be placed into a login node.  The login nodes
 
 ### Example: Interactive job (4 cores, 8GB memory, 2 hours)
 ``` 
-salloc --x11=all -c 4 -N 1 --mem=8000 -t 0-02:00 -p test && ssh -CY $SLURM_JOB_NODELIST                 
+salloc --x11=all -c 4 -N 1 --mem=8000 -t 0-02:00 -p test            
 source ~/envs/gcc_cmake.gfortran102_cannon.env
 ```
 ### Example: Interactive job (8 cores, 12GB memory, 8 hours)
 ```
-salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p test && ssh -CY $SLURM_JOB_NODELIST 
+salloc --x11=all -c 8 -N 1 --mem=12000 -t 0-08:00 -p test
 source ~/envs/gcc_cmake.gfortran102_cannon.env                               
 ```
 ### salloc command syntax
 
 The SLURM `salloc` command takes these arguments:
 ``` 
-salloc --x11=all -c <NUMBER-OF-CORES> -N <NUMBER-OF-NODES> --mem=<MEM> -t <TIME> -p <PARTITION> && ssh -CY $SLURM_JOB_NODELIST 
+salloc --x11=all -c <NUMBER-OF-CORES> -N <NUMBER-OF-NODES> --mem=<MEM> -t <TIME> -p <PARTITION>
 ```
 
 where:
@@ -87,9 +87,6 @@ where:
 
 `-t <TIME>`
   - Specifies the time limit for the interactive job in minutes. Acceptable formats for time are `minutes`, `hours:minutes:seconds`, and `days-hours:minutes`.
-
-`ssh -CY $SLURM_JOB_NODELIST`
-  - Logs in to the requested computational resources.  The node name is given by `$SLURM_JOB_NODELIST`.
 
 After you request an interactive session, you may notice that your login prompt may change. For example, when you log into cannon using `login.rc.fas.harvard.edu`, your unix prompt may have looked like this:
 
