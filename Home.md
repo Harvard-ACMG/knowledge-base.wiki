@@ -37,6 +37,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Subscribe to email lists](https://github.com/Harvard-ACMG/knowledge-base/wiki/Subscribe-to-email-lists)
     - [Book the Jacob-group conference Room (P110E)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Book-a-meeting-in-the-Jacob-group-conference-room-(Pierce-110E))
     - [Book a classroom in SEAS](https://www.seas.harvard.edu/service-center/room-reservations)
+    - [Update content on the group website](https://github.com/Harvard-ACMG/knowledge-base/wiki/Update-content-on-the-group-website)
     - [Add new links to external documents on this wiki](https://github.com/Harvard-ACMG/knowledge-base/wiki/Adding-links-to-external-documents)
 
   - Education materials for mentoring undergraduates
