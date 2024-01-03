@@ -3,6 +3,7 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 ## Partitions on Cannon
 
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
+- [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) (`huce_cascade`)
 - [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
 - `shared`
 - `serial_requeue` ([description here, be sure to scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
@@ -10,8 +11,8 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 
 You can request multiple partitions by adding a command such as these into your run script:
 ```bash
-#SBATCH -p seas_compute,shared                     # or
-#SBATCH -p seas_compute,shared,serial_requeue
+#SBATCH -p huce_cascade,seas_compute,shared                     # or
+#SBATCH -p huce_cascade,seas_compute,shared,serial_requeue
 ```
 Your job will start in whichever partition first has free resources.
 
