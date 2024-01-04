@@ -29,17 +29,6 @@ use the following resources:
 
 Cannon has other partitions [(described here in detail)](<https://docs.rc.fas.harvard.edu/kb/running-jobs/#Slurm_partitions>) that you can use.  However, your job will be competing for resources with users across the entire Cannon cluster.
 
-### IMPORTANT: The HUCE partitions are now obsolete!
-
-As of Jan 1, 2023, all of the computational cores in the [Harvard University Center for the Environment (HUCE) partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/]), including
-
-- **huce_intel**
-- **huce_intel_priority**
-- **huce_cascade**
-- **huce_cascade_priority**
-
-have now been folded into **seas_compute**.  You should use **seas_compute** in your run scripts instead of the huce_partitions listed above.
-
 The nodes that comprise the **huce_intel** partition are old and will be decommissioned by the end of 2023.
 
 ## Useful SLURM commands
