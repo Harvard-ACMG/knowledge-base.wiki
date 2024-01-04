@@ -29,8 +29,6 @@ use the following resources:
 
 Cannon has other partitions [(described here in detail)](<https://docs.rc.fas.harvard.edu/kb/running-jobs/#Slurm_partitions>) that you can use.  However, your job will be competing for resources with users across the entire Cannon cluster.
 
-The nodes that comprise the **huce_intel** partition are old and will be decommissioned by the end of 2023.
-
 ## Useful SLURM commands
 
 Before we go too much further, please take a moment to [review some of the more commonly used SLURM commands](<https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/>)
