@@ -6,6 +6,7 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 - [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) (`huce_cascade`)
 - [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
 - `shared`
+- `sapphire`
 - `serial_requeue` ([description here, be sure to scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
   - But note, your job in `serial_requeue` can only use up to 8 cores and may be pre-empted at any time.
 
