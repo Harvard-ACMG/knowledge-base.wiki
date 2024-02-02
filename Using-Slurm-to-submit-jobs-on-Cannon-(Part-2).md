@@ -30,6 +30,7 @@ The `seas_compute` partition consists of nodes with different CPU types.  Normal
 #SBATCH --constraint=cascadelake
 #SBATCH --constraint=skylake
 #SBATCH --constraint=icelake
+#SBATCH --constraint=sapphirerapids
 ```
 This will tell SLURM not to run your job until a node with your desired CPU type frees up. This may result in longer wait times. Also, if there are no nodes of a given CPU type in the `seas_compute` partition, your job will not run.  
 
