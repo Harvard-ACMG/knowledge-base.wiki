@@ -12,8 +12,8 @@ Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon
 
 You can request multiple partitions by adding a command such as these into your run script:
 ```bash
-#SBATCH -p huce_cascade,seas_compute,shared                     # or
-#SBATCH -p huce_cascade,seas_compute,shared,serial_requeue
+#SBATCH -p sapphire,huce_cascade,seas_compute,shared                     # or
+#SBATCH -p sapphire,huce_cascade,seas_compute,shared,serial_requeue
 ```
 Your job will start in whichever partition first has free resources.
 
