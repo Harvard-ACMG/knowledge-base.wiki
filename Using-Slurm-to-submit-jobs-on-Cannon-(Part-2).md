@@ -14,7 +14,7 @@ Each GEOS-Chem Classic or GCHP run directory that you create will contain sample
 We recommend specifying multiple partitions by adding this command to the top of your run script:
 
 ```console
-#SBATCH -p huce_intel,seas_compute,shared,serial_requeue
+#SBATCH -p sapphire,huce_cascade,seas_compute,shared,serial_requeue
 ```
 Your job will start executing in the partition that has availability first.
 
