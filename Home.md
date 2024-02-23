@@ -27,6 +27,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
      - [Machine learning and data assimilation](https://github.com/Harvard-ACMG/knowledge-base/wiki/Machine-learning-and-data-assimilation-resources)
      - [Inverse modeling and methods](https://github.com/Harvard-ACMG/knowledge-base/wiki/Inverse-modeling-and-methods)
      - [Introduction to Python, NumPy, SciPy, and more](https://github.com/Harvard-ACMG/knowledge-base/tree/main/ACMG%20python%20tutorial)
+     - [Tutorial on plotting in Python (three mapping packages, subplots, and more)](https://github.com/Harvard-ACMG/knowledge-base/tree/main/plotting_tutorial)
      - [Viewing and editing netCDF files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Resources-for-viewing-and-editing-netCDF-files)
 
   - Harvard-ACMG local resources
