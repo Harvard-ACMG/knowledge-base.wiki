@@ -29,6 +29,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
      - [Introduction to Python, NumPy, SciPy, and more](https://github.com/Harvard-ACMG/knowledge-base/tree/main/ACMG%20python%20tutorial)
      - [Tutorial on plotting in Python (three mapping packages, subplots, and more)](https://github.com/Harvard-ACMG/knowledge-base/tree/main/plotting_tutorial)
      - [Viewing and editing netCDF files](https://github.com/Harvard-ACMG/knowledge-base/wiki/Resources-for-viewing-and-editing-netCDF-files)
+     - [Transferring data from Cannon to/from Google Drive with rclone](https://docs.rc.fas.harvard.edu/kb/rclone/)
 
   - Harvard-ACMG local resources
     - [View the specialties of Harvard-ACMG group members](https://docs.google.com/spreadsheets/d/1hNeDrXif7bLBb0P8A-KaCl_bkLzujrUXHR0egrZblEM/edit?usp=sharing) (and add your specialties here!)
