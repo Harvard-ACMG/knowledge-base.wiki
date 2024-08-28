@@ -34,7 +34,7 @@ You can also use the following useful aliases to check your fairshare. Add these
 
 `alias jacobfs="sshare -A jacob_lab -a"`
 
-### Statistics displayed on login screen
+### SLURM statistics displayed upon login
 
 As of August 2024, your SLURM statistics will be displayed when you log in to Cannon.  You will see a screen similar to this:
 ```console
