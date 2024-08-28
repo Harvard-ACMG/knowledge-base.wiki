@@ -33,3 +33,31 @@ You can also use the following useful aliases to check your fairshare. Add these
   - Display your [Fair-Share factor and other Slurm share information](https://slurm.schedmd.com/sshare.html) (replace `<Username>` with your username)
 
 `alias jacobfs="sshare -A jacob_lab -a"`
+
+### Statistics displayed on login screen
+
+As of August 2024, your SLURM statistics will be displayed when you log in to Cannon.  You will see a screen similar to this:
+```console
+
++---------------- Slurm Stats for Aug 27 -----------------------+
+|                  End of Day Fairshare                         |
+|                   jacob_lab: 0.000262                         |
++-------------------- Jobs By State ----------------------------+
+|       Total | Completed | Canceled | Failed | Out of |  Timed |
+|             |           |          |        | Memory |    Out |
+| CPU:     10 |         7 |        1 |      1 |      0 |      1 |
+| GPU:      0 |         0 |        0 |      0 |      0 |      0 |
++---------------------- Job Stats ------------------------------+
+|        | Average | Average   | Average    | Total Usage /     |
+|        | Used    | Allocated | Efficiency | Ave. Wait Time    |
+| Cores  |     8.3 |      13.8 |      54.4% |    180.72 CPU Hrs |
+| Memory |   19.4G |     88.3G |      33.8% |                   |
+| GPUS   |     N/A |       0.0 |        N/A |      0.00 GPU Hrs |
+| Time   |   1.51h |     4.06h |      22.7% |             0.11h |
++---------------------------------------------------------------+
+| https://docs.rc.fas.harvard.edu/kb/slurm-stats                |
++---------------------------------------------------------------+
+```
+The statistics are personalized for you, but the fairshare value in the top row is for the entire `jacob_lab` group.
+
+For more information, see FASRC's [Slurm Stats](https://docs.rc.fas.harvard.edu/kb/slurm-stats) documentation.
