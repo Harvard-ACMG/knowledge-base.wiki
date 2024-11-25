@@ -114,9 +114,44 @@ Each Jacob Group user has a folder (or can create a folder) in that location wit
 
 The GEOS-Chem data directories are located at:
 ```console
+/n/holylfs06/LABS/jacob_lab/Everyone/GEOS-CHEM/gcgrid/gcdata/ExtData
+```
+
+The first time you create a GEOS-Chem run directory, you will be asked to supply this path.  It will be stored in your `~/.geoschem/config` file for subsequent use.
+
+### GEOS-Chem data directories switch (Dec 2024)
+
+Prior to December 2024, the GEOS-Chem data directories were stored at this path:
+```console
 /n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
-The first time you create a GEOS-Chem run directory, you will be asked to supply this path.  It will be stored in your `~/.geoschem/config` file for subsequent use.
+However, this disk system is being retired.  In December 2024 this directory path will become read-only, before being removed in February 2025.
+
+The GEOS-Chem Support Team has migrated the contents of the GEOS-Chem data directories to the new location:
+```console
+/n/holylfs06/LABS/jacob_lab/Everyone/GEOS-CHEM/gcgrid/gcdata/ExtData
+```
+Follow these steps to begin using the new GEOS-Chem data directories
+
+1. Open the file `~/.geoschem/config` in your favorite editor
+
+2. Edit the file accordingly
+  ```bash
+  # CHANGE THIS LINE FROM:
+  export GC_DATA_ROOT=/n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/data/ExtData
+  
+  # TO:
+  export GC_DATA_ROOT=/n/holylfs06/LABS/jacob_lab/Everyone/GEOS-CHEM/gcgrid/gcdata/ExtData
+  ```
+
+3. Save the `~/.geoschem/config` file
+
+4. Apply the changes by running this command:
+  ```console
+  $ source ~/.geoschem/config
+  ```
+
+The new path to the GEOS-Chem data directories will be inserted into configuration files when you create new run directories.
 
 ## Common software
 
