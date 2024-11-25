@@ -125,9 +125,9 @@ Prior to December 2024, the GEOS-Chem data directories were stored at this path:
 ```console
 /n/holyscratch01/external_repos/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
-However, this disk system is being retired.  In December 2024 this directory path will become read-only, before being removed in February 2025.
+However, this disk system is being retired.  You will still be able to read data from this disk until its removal in February 2025.
 
-The GEOS-Chem Support Team has migrated the contents of the GEOS-Chem data directories to the new location:
+The GEOS-Chem Support Team has copied the contents of the GEOS-Chem data directories to a new permanent location:
 ```console
 /n/holylfs06/LABS/jacob_lab/Everyone/GEOS-CHEM/gcgrid/gcdata/ExtData
 ```
