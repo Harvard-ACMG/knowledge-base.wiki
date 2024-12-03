@@ -4,7 +4,7 @@ This page summarizes resources available to Harvard-ACMG group members on the FA
 
 Harvard-ACMG group members can [submit computational jobs](using-slurm-on-cannon-2.md) to the following partitions:
 - [HUCE partitions](https://docs.rc.fas.harvard.edu/kb/huce-partitions/) (`huce_cascade`)
-- [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) ( `seas_compute`, `seas_gpu`)
+- [SEAS partitions](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) (`seas_compute`, `seas_gpu`)
 - `shared`
 - `sapphire`
 - `serial_requeue` ([description here, be sure to scroll down)](https://docs.rc.fas.harvard.edu/kb/responsibilities/)
@@ -25,7 +25,7 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 ## Storage space
 
-### Home directory
+### Home directory 
 
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
 home directory by typing 
@@ -49,22 +49,18 @@ ACMG members have access to 50 TB (total) of shared scratch space in the directo
 $SCRATCH/jacob_lab/
 ```
 
-where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of Jan 2023, `$SCRATCH` points to `/n/holyscratch01`, but this could change in the future. We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of Jan 2023, `$SCRATCH` points to `/n/netscratch`, but this could change in the future. We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
 
-****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
+****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
 $ lfs quota -hg jacob_lab $SCRATCH
 ```
-
 If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
 ```bash
 $ du -sh *
 ```
-
-NOTE: If the `$SCRATCH` disk fills up to ~95% of full, FASRC will start removing older files in order to prevent degradation of performance.  Therefore, consider moving all files off `$SCRATCH` into storage as soon as you can.
-
 You can use this command at the Unix prompt to check the age of a file or directory:
 ```bash
 $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
