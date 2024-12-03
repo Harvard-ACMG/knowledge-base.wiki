@@ -123,7 +123,7 @@ ACMG members have access to 250 TB of shared scratch and/or storage space in the
 /n/holylfs06/LABS/jacob_lab2/
 ```
 
-The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
+The `/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
 | Directory                                | Contents are visible to      | Purpose                                 | Is data purged? |
 | ---------------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
