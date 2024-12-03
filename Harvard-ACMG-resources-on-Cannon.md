@@ -143,7 +143,10 @@ $ mkdir -p /n/holylfs06/LABS/jacob_lab2/Lab/$USER
 ```
 where the `$USER` environment variable contains your Cannon username.
 
-If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+The `/n/holylfs06/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+```bash
+$ lfs quota -hg jacob_lab2 /n/holylfs06
+```
 
 If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
 ```bash
