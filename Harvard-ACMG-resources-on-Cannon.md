@@ -27,10 +27,11 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 ### Summary of storage locations
 
-| Location | Description | Quota | Use for IMI | Use for long simulations | Purged after |
-| -------- | ----------- | ----- | ---------------- | -------------------------------- |
-| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | no | no | never |
-| `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | no | yes | 90 days |
+| Location | Description | Quota | Use for IMI | Use for GCClassic/GCHP  | Is data purged? |
+| -------- | ----------- | ----- | ---------------- | -------------------------------- | ------------ |
+| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | no | no | no |
+| `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | no | yes | after 90 days |
+| `/n/holylfs05/LABS/
 
 
 ### Home directory 
@@ -49,18 +50,30 @@ $ df -h ~
 
 ### Shared scratch storage (/n/netscratch/jacob_lab)
 
-The [home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs.
-
 ACMG members have access to 50 TB (total) of shared scratch space in the directory:
 
 ```console
 $SCRATCH/jacob_lab/
 ```
 
-where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of 
-December 2024, `$SCRATCH` points to `/n/netscratch`, but this could change in the future. 
+This space is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
-****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
+| Directory                      | Contents will be visible to | Purpose                                 | Purged after |
+| ------------------------------ | --------------------------- | --------------------------------------- | ------------ |
+| `$SCRATCH/jacob_lab/Everyone`  | All Cannon users            | Sharing data with other users on Cannon | 90 days      |
+| `$SCRATCH/jacob_lab/Lab`       | Only to `jacob_lab` users   | Generating your own research data       | 90 days      |
+
+Create your own folders under `Everyone` and `Lab` using these commands:
+
+```console
+$ mkdir -p $SCRATCH/jacob_lab/Everyone/$USER
+$ mkdir -p $SCRATCH/jacob_lab/Lab/$USER
+```
+where the `$USER` environment variable contains your Cannon username.
+
+We recommend to store any research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
+
+****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 50 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 
@@ -72,7 +85,7 @@ You can use this command at the Unix prompt to check the age of a file or direct
 ```bash
 $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
-where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
+where `FILENAME` is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
 ### Private scratch and/or storage space (on /n/holylfs05)
 
