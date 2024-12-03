@@ -58,9 +58,7 @@ ACMG members have access to 50 TB (total) of shared scratch space in the directo
 /n/netscratch/jacob_lab
 ```
 
-Which is also known as
-
-reachable via:
+Which is also reachable via:
 ```console
 $SCRATCH/jacob_lab/
 ```
