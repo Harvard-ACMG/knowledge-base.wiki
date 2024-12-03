@@ -29,11 +29,11 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 | Location | Description | Quota | Suitable for | Is data purged? |
 | -------- | ----------- | ----- | ---------------- | ------------ |
-| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | Editing, data processing, storage, tasks that do not generate large amounts of data | no |
-| `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | Running GCClassic or GCHP, Data analysis, Temporary storage | after 90 days |
-| `/n/holylfs05/LABS/jacob_lab` | | 245 TB total | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
-
-
+| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB / user | Editing, data processing, storage, tasks that do not generate large amounts of data | no |
+| `/n/netscratch/jacob_lab` | [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#netscratch) | 50 TB | Running GCClassic or GCHP, Data analysis, Temporary storage | after 90 days |
+| `/n/holylfs05/LABS/jacob_lab` | [Holylfs05](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#holylfs05) | 245 TB  | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
+| `/n/holylfs06/LABS/jacob_lab2` | [Holylfs05](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#holylfs05) | 245 TB  | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
+| /
 
 
 ### Home directory
@@ -119,8 +119,40 @@ If you want to check how much space you are currently using you can use the unix
 ```bash
 $ du -sh *
 ```
+### Holylfs06
 
-### Long-term storage
+ACMG members have access to 250 TB (total) of shared scratch space in the directory:
+
+```console
+/n/holylfs06/LABS/jacob_lab2/
+```
+
+This space is suitable for running inversions with the IMI and storing the data temporarily while analysis is performed.
+
+The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
+
+| Directory                       | Contents will be visible to  | Purpose                                 | Is data purged? |
+| ------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
+| `$SCRATCH/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
+| `$SCRATCH/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
+
+We recommend to store research in progress under in your `$SCRATCH/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
+
+Create your own folders under `Everyone` and `Lab` using these commands:
+
+```console
+$ mkdir -p $SCRATCH/jacob_lab/Everyone/$USER
+$ mkdir -p $SCRATCH/jacob_lab/Lab/$USER
+```
+where the `$USER` environment variable contains your Cannon username.
+
+If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+
+If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
+```bash
+$ du -sh *
+```
+### Archival storage
 
 ACMG members have access to 40 TB of long-term storage space in:
 ```console
