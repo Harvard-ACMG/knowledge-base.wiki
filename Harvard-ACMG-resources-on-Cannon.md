@@ -128,7 +128,7 @@ This space is suitable for running inversions with the IMI and storing the data 
 
 The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
-| Directory                       | Contents will be visible to  | Purpose                                 | Is data purged? |
+| Directory                       | Contents are visible to      | Purpose                                 | Is data purged? |
 | ------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
 | `$SCRATCH/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
 | `$SCRATCH/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
