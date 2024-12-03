@@ -52,12 +52,12 @@ $ df -h ~
 
 ACMG members have access to 50 TB (total) of shared scratch space in the directory:
 
-```console
+```
 /n/netscratch/jacob_lab
 ```
 
 Which is also reachable via:
-```console
+```
 $SCRATCH/jacob_lab/
 ```
 
@@ -97,8 +97,8 @@ where `FILENAME` is the file or directory that you wish to test.  This may help 
 
 ACMG members have access to 145 TB of scratch and/or storage space in the directory:
 
-```console
-$ /n/holylfs05/LABS/jacob_lab
+```
+/n/holylfs05/LABS/jacob_lab
 ```
 We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/$USER` in which to run your simulations and/or do your data analysis.
 
@@ -116,7 +116,7 @@ $ du -sh *
 
 ### Holylfs06
 
-ACMG members have access to 250 TB (total) of shared scratch space in the directory:
+ACMG members have access to 250 TB of shared scratch and/or storage space in the directory:
 
 ```console
 /n/holylfs06/LABS/jacob_lab2/
@@ -143,30 +143,32 @@ Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-
 
 Before starting a job, check how much space is available with this command:
 
-```bash
+```console
 $ lfs quota -hg jacob_lab2 /n/holylfs06
+```
 
 You also can check the disk usage of an individual directory (and its subdirectories) with this command:
 ```console
 $ du -sh *
 ```
+
 ### Archival storage
 
 ACMG members have access to 40 TB of long-term storage space in:
-```console
+```
 /n/jacob_lab/Users     # For your private research files 
 /n/jacob_lab/Lab       # For data to be shared w/ other ACMG members
 /n/jacob_lab/Everyone  # For data to be shared publicly
 ```
 which may also be reached by these paths:
-```console
+```
 /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Users    
 /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Lab
 /net/holy-nfsisilon/ifs/rc_labs/jacob_lab/Everyone
 ```
 Each Jacob Group user has a folder (or can create a folder) in that location with a quota of 500 GB. There is also a `share` folder which can be used to share files with other group members. This space is backed up. 
 
-**NOTE: You should only use the `/n/jacob_lab/` directories for storage.**  Because this space is on an Dell/EMC Isilon disk, it is significantly slower to access than your home directory or scratch directories (which are on faster Lustre disks).  
+**NOTE: You should only use the `/n/jacob_lab/` directories for archival storage.**  Because this space is on an Dell/EMC Isilon disk, it is significantly slower to access than your home directory or scratch directories (which are on faster disks).  
 
 ## Shared data directories
 
