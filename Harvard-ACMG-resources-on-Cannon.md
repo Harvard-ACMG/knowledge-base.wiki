@@ -47,7 +47,6 @@ You can check the quota for your home directory, including how much space you ar
 ```bash
 $ df -h ~
 ```
-The home directory is suitable for
 
 ### Netscratch 
 
