@@ -61,16 +61,14 @@ Which is also reachable via:
 $SCRATCH/jacob_lab/
 ```
 
-where as of December 2024 the system-defined environment variable `$SCRATCH` points to `/n/netscratch/`.  This could change in the future, so we recommend using `$SCRATCH` in your data paths for consistency.
+As of December 2024, the system-defined environment variable `$SCRATCH` points to `/n/netscratch/`.  This could change in the future, so we recommend using `$SCRATCH` in your data paths for consistency.
 
-The `$SCRATCh/jacob_lab` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
+The `$SCRATCH/jacob_lab` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
 | Directory                      | Contents are visible to     | Purpose                                 | Purged after |
 | ------------------------------ | --------------------------- | --------------------------------------- | ------------ |
 | `$SCRATCH/jacob_lab/Everyone`  | All Cannon users            | Sharing data with other users on Cannon | 90 days      |
 | `$SCRATCH/jacob_lab/Lab`       | Only to `jacob_lab` users   | Generating your own research data       | 90 days      |
-
-We recommend to store research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 Create your own folders under `Everyone` and `Lab` using these commands:
 
@@ -78,17 +76,20 @@ Create your own folders under `Everyone` and `Lab` using these commands:
 $ mkdir -p $SCRATCH/jacob_lab/Everyone/$USER
 $ mkdir -p $SCRATCH/jacob_lab/Lab/$USER
 ```
-where the `$USER` environment variable contains your Cannon username.
+where the `$USER` environment variable contains your Cannon username.  
+
+We recommend to store research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 50 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
-If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+Currently there is not a user-facing command to check the quota on the `$SCRATCH/jacob_lab` directory structure.  We hope this tool will be available in the future.
 
-If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
-```bash
+Use the `du` command to generate a summary of disk usage for the current directory (including subdirectories):
+```console
 $ du -sh *
 ```
-You can use this command at the Unix prompt to check the age of a file or directory:
+
+Use this command to check the age of a file or directory:
 ```bash
 $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
@@ -103,7 +104,7 @@ $ /n/holylfs05/LABS/jacob_lab
 ```
 We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/$USER` in which to run your simulations and/or do your data analysis.
 
-Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
+Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Netscratch) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
 
 The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
