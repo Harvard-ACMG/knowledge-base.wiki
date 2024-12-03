@@ -37,8 +37,7 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 ### Home directory
 
-The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
-home directory by typing 
+The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~` or `cd $HOME`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's home directory by typing 
 ```console
 $ file ~username
 ```
