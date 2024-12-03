@@ -29,7 +29,8 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 | Location | Description | Quota | Suitable for IMI | Suitable for long GC simulations |
 | -------- | ----------- | ----- | ---------------- | -------------------------------- |
-| `$HOME ` | Home directory | 100 GB/user | no | no |
+| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | no | no |
+
 
 ### Home directory 
 
