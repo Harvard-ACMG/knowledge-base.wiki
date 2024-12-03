@@ -82,14 +82,12 @@ We recommend to store research in progress under in your `$SCRATCH/jacob_lab/Lab
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 50 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
-Currently there is not a user-facing command to check the quota on the `$SCRATCH/jacob_lab` directory structure.  We hope this tool will be available in the future.
-
-Use the `du` command to generate a summary of disk usage for the current directory (including subdirectories):
+Currently there is not a user-facing command to check the quota on the `$SCRATCH/jacob_lab` directory structure.  We hope this tool will be available in the future.  But you can check the disk usage of an individual directory (and its subdirectories) with this command:
 ```console
 $ du -sh *
 ```
 
-Use this command to check the age of a file or directory:
+You can determine the age of a file or directory with this command:
 ```bash
 $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
@@ -104,17 +102,18 @@ $ /n/holylfs05/LABS/jacob_lab
 ```
 We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/$USER` in which to run your simulations and/or do your data analysis.
 
-Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Netscratch) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
+Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Netscratch), **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  This makes `/n/holylfs05/LABS/jacob_lab` ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  But it also means that the disk space can fill up if you are not careful.
 
-The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+Before starting a job, check how much space is available with this command:
+
 ```bash
 $ lfs quota -hg jacob_lab /n/holylfs05
-```
 
-If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
-```bash
+You also can check the disk usage of an individual directory (and its subdirectories) with this command:
+```console
 $ du -sh *
 ```
+
 ### Holylfs06
 
 ACMG members have access to 250 TB (total) of shared scratch space in the directory:
@@ -123,16 +122,12 @@ ACMG members have access to 250 TB (total) of shared scratch space in the direct
 /n/holylfs06/LABS/jacob_lab2/
 ```
 
-This space is suitable for running inversions with the IMI and storing the data temporarily while analysis is performed.
-
 The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
 | Directory                                | Contents are visible to      | Purpose                                 | Is data purged? |
 | ---------------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
 | `/n/holylfs06/LABS/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
 | `/n/holylfs06/LABS/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
-
-We recommend to store research in progress under in your `/n/holylfs06/LABS/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 Create your own folders under `Everyone` and `Lab` using these commands:
 
@@ -142,13 +137,17 @@ $ mkdir -p /n/holylfs06/LABS/jacob_lab2/Lab/$USER
 ```
 where the `$USER` environment variable contains your Cannon username.
 
-The `/n/holylfs06/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+We recommend to store research in progress under in your `/n/holylfs06/LABS/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab2` only.  This will provide an extra measure of security for your unpublished research.
+
+Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#Netscratch), **data files placed in `/n/holylfs06/LABS/jacob_lab2` WILL NOT be removed if they are older than 90 days**.  This makes `/n/holylfs06/LABS/jacob_lab2` ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  But it also means that the disk space can fill up if you are not careful.
+
+Before starting a job, check how much space is available with this command:
+
 ```bash
 $ lfs quota -hg jacob_lab2 /n/holylfs06
-```
 
-If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
-```bash
+You also can check the disk usage of an individual directory (and its subdirectories) with this command:
+```console
 $ du -sh *
 ```
 ### Archival storage
