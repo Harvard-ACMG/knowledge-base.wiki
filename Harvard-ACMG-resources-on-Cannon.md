@@ -31,7 +31,7 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 | -------- | ----------- | ----- | ---------------- | -------------------------------- | ------------ |
 | `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | no | no | no |
 | `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | no | yes | after 90 days |
-| `/n/holylfs05/LABS/
+| `/n/holylfs05/LABS/`
 
 
 ### Home directory 
