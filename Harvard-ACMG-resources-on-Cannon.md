@@ -133,7 +133,7 @@ The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Every
 | `/n/holylfs06/LABS/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
 | `/n/holylfs06/LABS/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
 
-We recommend to store research in progress under in your `$SCRATCH/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
+We recommend to store research in progress under in your `/n/holylfs06/LABS/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 Create your own folders under `Everyone` and `Lab` using these commands:
 
