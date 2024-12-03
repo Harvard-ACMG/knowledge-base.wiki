@@ -27,14 +27,16 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 ### Summary of storage locations
 
-| Location | Description | Quota | Use for IMI | Use for GCClassic/GCHP  | Is data purged? |
-| -------- | ----------- | ----- | ---------------- | -------------------------------- | ------------ |
-| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | no | no | no |
-| `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | no | yes | after 90 days |
-| `/n/holylfs05/LABS/`
+| Location | Description | Quota | Suitable for | Is data purged? |
+| -------- | ----------- | ----- | ---------------- | ------------ |
+| `$HOME ` | [Home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) | 100 GB/user | Editing, data processing, storage, tasks that do not generate large amounts of data | no |
+| `/n/netscratch/jacob_lab` | [Shared scratch space](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage-nnetscratchjacob_lab) | 50 TB total | Running GCClassic or GCHP, Data analysis, Temporary storage | after 90 days |
+| `/n/holylfs05/LABS/jacob_lab` | | 245 TB total | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
 
 
-### Home directory 
+
+
+### Home directory ($HOME)
 
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
 home directory by typing 
@@ -47,6 +49,7 @@ You can check the quota for your home directory, including how much space you ar
 ```bash
 $ df -h ~
 ```
+The home directory is suitable for
 
 ### Shared scratch storage (/n/netscratch/jacob_lab)
 
