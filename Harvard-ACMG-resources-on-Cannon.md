@@ -36,7 +36,7 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 
 
-### Home directory ($HOME)
+### Home directory
 
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
 home directory by typing 
@@ -51,20 +51,31 @@ $ df -h ~
 ```
 The home directory is suitable for
 
-### Shared scratch storage (/n/netscratch/jacob_lab)
+### Netscratch 
 
 ACMG members have access to 50 TB (total) of shared scratch space in the directory:
 
 ```console
+/n/netscratch/jacob_lab
+```
+
+Which is also known as
+
+reachable via:
+```console
 $SCRATCH/jacob_lab/
 ```
 
-This space is subdivided into two folders, `Everyone` and `Lab`, as described below:
+where as of December 2024 the system-defined environment variable `$SCRATCH` points to `/n/netscratch/`.  This could change in the future, so we recommend using `$SCRATCH` in your data paths for consistency.
+
+The `$SCRATCh/jacob_lab` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
 | Directory                      | Contents will be visible to | Purpose                                 | Purged after |
 | ------------------------------ | --------------------------- | --------------------------------------- | ------------ |
 | `$SCRATCH/jacob_lab/Everyone`  | All Cannon users            | Sharing data with other users on Cannon | 90 days      |
 | `$SCRATCH/jacob_lab/Lab`       | Only to `jacob_lab` users   | Generating your own research data       | 90 days      |
+
+We recommend to store research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 Create your own folders under `Everyone` and `Lab` using these commands:
 
@@ -73,8 +84,6 @@ $ mkdir -p $SCRATCH/jacob_lab/Everyone/$USER
 $ mkdir -p $SCRATCH/jacob_lab/Lab/$USER
 ```
 where the `$USER` environment variable contains your Cannon username.
-
-We recommend to store any research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 50 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
@@ -90,14 +99,14 @@ $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where `FILENAME` is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
-### Private scratch and/or storage space (on /n/holylfs05)
+### Holylfs05
 
 ACMG members have an additional 145 TB of scratch and/or storage space in the directory:
 
 ```console
 $ /n/holylfs05/LABS/jacob_lab
 ```
-We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/$USER` in which to run your simulations and/or do your data analysis.
 
 Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
 
