@@ -25,6 +25,12 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 
 ## Storage space
 
+### Summary of storage locations
+
+| Location | Description | Quota | Suitable for IMI | Suitable for long GC simulations |
+| -------- | ----------- | ----- | ---------------- | -------------------------------- |
+| `$HOME ` | Home directory | 100 GB/user | no | no |
+
 ### Home directory 
 
 The `/n/home*` directories are your primary storage location for analysis and data processing. Your home directory is the initial working directory upon login and can always be returned to by typing `cd ~`. Every Cannon user has a 100 GB size limit in their home directory. This directory is backed up daily. You can find the address of another user's
@@ -49,14 +55,13 @@ ACMG members have access to 50 TB (total) of shared scratch space in the directo
 $SCRATCH/jacob_lab/
 ```
 
-where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of Jan 2023, `$SCRATCH` points to `/n/netscratch`, but this could change in the future. We recommend that you create the subdirectory `$SCRATCH/jacob_lab/YOUR-USERNAME` in which to run your simulations and/or do your data analysis.
+where `$SCRATCH` is a system-defined environment variable that points to the root scratch disk directory. As of 
+December 2024, `$SCRATCH` points to `/n/netscratch`, but this could change in the future. 
 
 ****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 150 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
-```bash
-$ lfs quota -hg jacob_lab $SCRATCH
-```
+
 If you want to check how much space you are currently using you can use the unix command for checking disk usage `du`. Below is an example of using this tool to print a human-readable summary for all subdirectories in the directory you are currently in.
 ```bash
 $ du -sh *
@@ -67,7 +72,7 @@ $ echo $((($(date +%s) - $(date +%s -r "FILENAME")) / 86400)) days
 ```
 where FILENAME is the file or directory that you wish to test.  This may help you to know when your files on scratch are getting close to the 90-day limit.
 
-### Private scratch and/or storage space
+### Private scratch and/or storage space (on /n/holylfs05)
 
 ACMG members have an additional 145 TB of scratch and/or storage space in the directory:
 
@@ -78,7 +83,7 @@ We recommend that you create the subdirectory `/n/holylfs05/LABS/jacob_lab/YOUR-
 
 Unlike the [main scratch disk](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#shared-scratch-storage) described above, **data files placed in `/n/holylfs05/LABS/jacob_lab` WILL NOT be removed if they are older than 90 days**.  Whatever data you place in this directory structure will remain in place until you manually remove it.
 
-The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
+The `/n/holylfs05/LABS/jacob_lab` disk is therefore ideal for running long GEOS-Chem simulations, running inversions with the IMI, or storing data that you need for more than 90 days.  However, please be aware that it is possible to fill up this disk, as the contents are not automatically removed.  If you plan on storing large amounts of data, even for just a short time period, you should first check how much space is available for the group. Run the following command to view the quota status of the group's scratch space:
 ```bash
 $ lfs quota -hg jacob_lab /n/holylfs05
 ```
