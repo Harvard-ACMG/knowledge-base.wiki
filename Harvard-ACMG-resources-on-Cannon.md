@@ -108,6 +108,7 @@ Before starting a job, check how much space is available with this command:
 
 ```bash
 $ lfs quota -hg jacob_lab /n/holylfs05
+```
 
 You also can check the disk usage of an individual directory (and its subdirectories) with this command:
 ```console
