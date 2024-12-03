@@ -67,7 +67,7 @@ where as of December 2024 the system-defined environment variable `$SCRATCH` poi
 
 The `$SCRATCh/jacob_lab` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
-| Directory                      | Contents will be visible to | Purpose                                 | Purged after |
+| Directory                      | Contents are visible to     | Purpose                                 | Purged after |
 | ------------------------------ | --------------------------- | --------------------------------------- | ------------ |
 | `$SCRATCH/jacob_lab/Everyone`  | All Cannon users            | Sharing data with other users on Cannon | 90 days      |
 | `$SCRATCH/jacob_lab/Lab`       | Only to `jacob_lab` users   | Generating your own research data       | 90 days      |
