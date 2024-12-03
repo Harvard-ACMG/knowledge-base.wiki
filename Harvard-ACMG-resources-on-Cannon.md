@@ -80,7 +80,7 @@ where the `$USER` environment variable contains your Cannon username.
 
 We recommend to store research in progress under in your `$SCRATCH/jacob_lab/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
-****There is a 90 day time limit for files on the `$SCRATCH` disk space and a 50 TB limit per group.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
+****There is a 90 day time limit for files on the `$SCRATCH` disk space.**** However, if the `$SCRATCH` disk starts to approach 95% of its storage capacity, Research Computing will begin deleting files that are older than 90 days. This space is not backed up.
 
 Currently there is not a user-facing command to check the quota on the `$SCRATCH/jacob_lab` directory structure.  We hope this tool will be available in the future.  But you can check the disk usage of an individual directory (and its subdirectories) with this command:
 ```console
@@ -95,7 +95,7 @@ where `FILENAME` is the file or directory that you wish to test.  This may help 
 
 ### Holylfs05
 
-ACMG members have an additional 145 TB of scratch and/or storage space in the directory:
+ACMG members have access to 145 TB of scratch and/or storage space in the directory:
 
 ```console
 $ /n/holylfs05/LABS/jacob_lab
