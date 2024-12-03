@@ -128,18 +128,18 @@ This space is suitable for running inversions with the IMI and storing the data 
 
 The `$/n/holylfs06/LABS/jacob_lab2/` disk is subdivided into two folders, `Everyone` and `Lab`, as described below:
 
-| Directory                       | Contents are visible to      | Purpose                                 | Is data purged? |
-| ------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
-| `$SCRATCH/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
-| `$SCRATCH/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
+| Directory                                | Contents are visible to      | Purpose                                 | Is data purged? |
+| ---------------------------------------- | ---------------------------- | --------------------------------------- | --------------- |
+| `/n/holylfs06/LABS/jacob_lab2/Everyone`  | All Cannon users             | Sharing data with other users on Cannon | no              |
+| `/n/holylfs06/LABS/jacob_lab2/Lab`       | Only to `jacob_lab2` users   | Generating your own research data       | no              |
 
 We recommend to store research in progress under in your `$SCRATCH/jacob_lab2/Lab/$USER` folder, which is restricted to members of `jacob_lab` only.  This will provide an extra measure of security for your unpublished research.
 
 Create your own folders under `Everyone` and `Lab` using these commands:
 
 ```console
-$ mkdir -p $SCRATCH/jacob_lab/Everyone/$USER
-$ mkdir -p $SCRATCH/jacob_lab/Lab/$USER
+$ mkdir -p /n/holylfs06/LABS/jacob_lab2/Everyone/$USER
+$ mkdir -p /n/holylfs06/LABS/jacob_lab2/Lab/$USER
 ```
 where the `$USER` environment variable contains your Cannon username.
 
