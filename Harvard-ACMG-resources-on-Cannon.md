@@ -106,7 +106,7 @@ Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-
 
 Before starting a job, check how much space is available with this command:
 
-```bash
+```console
 $ lfs quota -hg jacob_lab /n/holylfs05
 ```
 
@@ -119,7 +119,7 @@ $ du -sh *
 
 ACMG members have access to 250 TB of shared scratch and/or storage space in the directory:
 
-```console
+```
 /n/holylfs06/LABS/jacob_lab2/
 ```
 
