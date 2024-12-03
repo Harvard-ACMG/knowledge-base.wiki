@@ -39,11 +39,11 @@ You can check the quota for your home directory, including how much space you ar
 $ df -h ~
 ```
 
-### Shared scratch storage
+### Shared scratch storage (/n/netscratch/jacob_lab)
 
 The [home directory](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#home-directory) may be sufficient for most tasks. However, if your job will produce many files and/or large files, then we recommend using the scratch filesystems offered on Cannon. The scratch filesystem is ideal for I/O intensive jobs.
 
-ACMG members have access to 150 TB (total) of shared scratch space in the directory:
+ACMG members have access to 50 TB (total) of shared scratch space in the directory:
 
 ```console
 $SCRATCH/jacob_lab/
