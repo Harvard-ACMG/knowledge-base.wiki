@@ -33,8 +33,7 @@ For [interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using
 | `/n/netscratch/jacob_lab` | [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#netscratch) | 50 TB | Running GCClassic or GCHP, Data analysis, Temporary storage | after 90 days |
 | `/n/holylfs05/LABS/jacob_lab` | [Holylfs05](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#holylfs05) | 245 TB  | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
 | `/n/holylfs06/LABS/jacob_lab2` | [Holylfs05](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#holylfs05) | 245 TB  | Running GCClassic or GCHP, Inversions with the IMI, Data analysis, Longer-term storage | no |
-| /
-
+| `/n/jacob_lab` | [Archival storage](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon#archival-storage) | Long-term data storage for completed projects | no
 
 ### Home directory
 
