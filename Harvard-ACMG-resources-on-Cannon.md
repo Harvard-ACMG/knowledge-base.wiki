@@ -145,7 +145,7 @@ Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-
 Before starting a job, check how much space is available with this command:
 
 ```console
-$ lfs quota -hg jacob_lab2 /n/holylfs06
+$ lfs quota -hg jacob_lab /n/holylfs06/LABS/jacob_lab2
 ```
 
 You also can check the disk usage of an individual directory (and its subdirectories) with this command:
