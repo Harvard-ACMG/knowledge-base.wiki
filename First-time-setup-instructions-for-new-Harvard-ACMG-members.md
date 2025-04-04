@@ -17,8 +17,8 @@ Here are the steps that you will need to take in order to get an computer accoun
 2. Claim your Harvard Key. 
     - See <http://reference.iam.harvard.edu/>.
 
-3. Get the DUO smartphone app for two-step verification. 
-    - See <http://huit.harvard.edu/twostep>.
+3. Get the Okta Verify smartphone app for two-step verification. 
+    - See <https://harvard.service-now.com/ithelp?id=kb_article&sys_id=93e0b60493102a10bf14bbcd1dba10c4>.
 
 4. Connect to the Harvard Secure network. 
     - See <https://getonline.harvard.edu>.
