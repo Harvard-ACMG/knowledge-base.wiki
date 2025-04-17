@@ -3,7 +3,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 ## Table of Contents
 
   - [First time setup instructions for new Harvard ACMG members](https://github.com/Harvard-ACMG/knowledge-base/wiki/First-time-setup-instructions-for-new-Harvard-ACMG-members)
-  - [Group FAQs](https://raw.githubusercontent.com/Harvard-ACMG/knowledge-base/blob/main/faqs_ACMG_20221208_pwd.pdf). In this document, Daniel and Loretta answer questions about everything including work expectations, remote work policies, and more. This document is password protected; for the password, you can message Drew Pendergrass or Bob Yantosca. It is the same password as for the group meeting Zoom, all lowercase.
+  - [Group FAQs](https://raw.githubusercontent.com/Harvard-ACMG/knowledge-base/main/faqs_ACMG_20221208_pwd.pdf). In this document, Daniel and Loretta answer questions about everything including work expectations, remote work policies, and more. This document is password protected; for the password, you can message Drew Pendergrass or Bob Yantosca. It is the same password as for the group meeting Zoom, all lowercase.
 
   - Getting started on the FASRC Cannon cluster
     - [What to know about the 2023 OS update to RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon)
