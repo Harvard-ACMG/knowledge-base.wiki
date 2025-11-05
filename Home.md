@@ -12,6 +12,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Load software packages into your Cannon login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)
     - [List of local resources on Cannon (partitions & storage)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-ACMG-resources-on-Cannon)
     - [Cannon cluster etiquette](https://github.com/Harvard-ACMG/knowledge-base/wiki/Cannon-cluster-etiquette)
+    - [Connecting VSCode to a Cannon compute node using tunneling](https://github.com/Harvard-ACMG/knowledge-base/wiki/Connecting-VSCode-to-a-compute-node-using-tunneling)
     - [Know how to prevent RSI injury](https://github.com/Harvard-ACMG/knowledge-base/wiki/Know-how-to-prevent-repetitive-strain-injury)
 
   - Using the Slurm scheduler to submit jobs on Cannon
