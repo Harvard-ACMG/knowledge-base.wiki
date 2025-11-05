@@ -11,5 +11,3 @@ To edit the group web page, follow these steps:
 5. Navigate to the page you want to update.
 
 6. Hover over the section you want to update. A gear icon should appear in the top right corner of that section.  Click the gear and then click **Edit**.
- 
-Also see the [OpenScholar documentation](https://docs.openscholar.harvard.edu) for further information. 
