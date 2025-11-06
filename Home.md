@@ -14,7 +14,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Cannon cluster etiquette](https://github.com/Harvard-ACMG/knowledge-base/wiki/Cannon-cluster-etiquette)
     - [Know how to prevent RSI injury](https://github.com/Harvard-ACMG/knowledge-base/wiki/Know-how-to-prevent-repetitive-strain-injury)
 
-  - Using the Slurm scheduler to submit jobs on Cannon
+  - Using the Slurm scheduler to submit interactive and batch jobs on Cannon
     - [Part 1: Partitions, Interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1))
     - [Part 2: Batch jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2))
     - [Part 3: Check the status of jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-3))
@@ -40,6 +40,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
     - [Book a classroom in SEAS](https://www.seas.harvard.edu/service-center/room-reservations)
     - [Update content on the group website](https://github.com/Harvard-ACMG/knowledge-base/wiki/Update-content-on-the-group-website)
     - [Add new links to external documents on this wiki](https://github.com/Harvard-ACMG/knowledge-base/wiki/Adding-links-to-external-documents)
+    - [Manage your research data on Cannon](https://docs.rc.fas.harvard.edu/wp-content/uploads/2013/10/2024_07_rdm-presentation.pdf)
 
   - Education materials for mentoring undergraduates
 
