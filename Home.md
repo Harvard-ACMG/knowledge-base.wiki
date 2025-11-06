@@ -16,10 +16,11 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 
   - Using the Slurm scheduler to submit interactive and batch jobs on Cannon
     - [Part 1: Partitions, Interactive jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-1))
+      - [Connecting VSCode to a Cannon compute node using tunneling](https://github.com/Harvard-ACMG/knowledge-base/wiki/Connecting-VSCode-to-a-compute-node-using-tunneling)
     - [Part 2: Batch jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-2))
     - [Part 3: Check the status of jobs](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(Part-3))
     - [Part 4: Requesting time & memory, Fairshare](https://github.com/Harvard-ACMG/knowledge-base/wiki/Using-Slurm-to-submit-jobs-on-Cannon-(part-4))
-    - [Connecting VSCode to a Cannon compute node using tunneling](https://github.com/Harvard-ACMG/knowledge-base/wiki/Connecting-VSCode-to-a-compute-node-using-tunneling)
+   
   - Resources for modeling and data analysis
      - [Linux, bash, and Git (The big three!)](https://github.com/Harvard-ACMG/knowledge-base/wiki/Linux,-bash,-and-Git-resources)
      - [AWS cloud](https://github.com/Harvard-ACMG/knowledge-base/wiki/AWS-cloud-computing-resources)
