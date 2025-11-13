@@ -6,7 +6,7 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
   - [Group FAQs](https://raw.githubusercontent.com/Harvard-ACMG/knowledge-base/main/faqs_ACMG_20221208_pwd.pdf). In this document, Daniel and Loretta answer questions about everything including work expectations, remote work policies, and more. This document is password protected; for the password, you can message Drew Pendergrass or Bob Yantosca. It is the same password as for the group meeting Zoom, all lowercase.
 
   - Getting started on the FASRC Cannon cluster
-    - [What to know about the 2023 OS update to RockyLinux](https://github.com/Harvard-ACMG/knowledge-base/wiki/June-2023-operating-system-update-on-Cannon)
+    - **[IMPORTANT! FASRC will be modernizing Cannon Storage starting in 2026.](https://www.rc.fas.harvard.edu/data-storage/)**
     - [Set up SSH keys for accessing Cannon and other remote machines](https://github.com/Harvard-ACMG/knowledge-base/wiki/Set-up-SSH-keys-for-accessing-Cannon-and-other-remote-machines)
     - [Install configuration files from our `cannon-env` repository](https://github.com/Harvard-ACMG/knowledge-base/wiki/Install-configuration-files-from-our-cannon-env-repository)
     - [Load software packages into your Cannon login environment](https://github.com/Harvard-ACMG/knowledge-base/wiki/Loading-software-packages-into-your-Cannon-login-environment)
