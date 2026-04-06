@@ -34,17 +34,17 @@ Avoid storing private keys anyplace other than your PC or Mac. If you have to st
 
 ## Generating public and private keys
 
+### For Linux or Mac users (including Windows Subsystem for Linux)
+
+On Linux and MacOSX systems, the command to generate a key pair is called `ssh-keygen`. It uses RSA encryption by default. `ssh-keygen` can be called as follows:
+
+    ssh-keygen -t rsa -b 2048
+
 ### For PC Users
 
 We recommend that you use the [MobaXterm terminal software](https://mobaxterm.mobatek.net/) and the [FileZilla file transfer software](https://filezilla-project.org/Filezilla).
 
 You can use MobaXterm to create your public/private key pair. For detailed instructions, [please watch this video](https://www.youtube.com/watch?v=sVdbJcX2B10).  Also see the [MobaXterm documentation](https://mobaxterm.mobatek.net/documentation.html) page.
-
-### For Linux or Mac users
-
-On Linux and MacOSX systems, the command to generate a key pair is called `ssh-keygen`. It uses RSA encryption by default. `ssh-keygen` can be called as follows:
-
-    ssh-keygen -t rsa -b 2048
 
 The private key will be named `id_rsa` and the public key will be named `id_rsa.pub`. These files will be stored in your `~/.ssh` directory.  `id_rsa` is the private key, and it should be read-protected against anyone but you (`chmod 600 /path/to/id_rsa`), and it should never reside anyplace where it can be read by anyone else. It is yours, exclusively. `id_rsa.pub` contains the public key that is used to give you permission
 to log into other systems.
