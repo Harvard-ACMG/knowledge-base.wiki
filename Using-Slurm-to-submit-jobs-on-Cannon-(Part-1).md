@@ -96,7 +96,7 @@ NOTE: if you are on the one of the `holy*` nodes on cannon, then this means you 
 
 ### Make sure to set OMP\_NUM\_THREADS properly
 
-Note that SLURM only requests a number of CPUs from the system, but it will not actually tell GEOS-Chem how many cores to use. Parallelized GEOS-Chem simulations will use the number of cores specified by the environment variable `$OMP_NUM_THREADS`.
+Note that SLURM only requests a number of CPUs from the system, but it will not actually tell GEOS-Chem how many cores to use. Parallelized GEOS-Chem Classic simulations will use the number of cores specified by the environment variable `$OMP_NUM_THREADS`.
 
 `$OMP_NUM_THREADS` will be set automatically for you when you source one of the [GEOS-Chem environment files](cannon-environment-files.md).  This will set `$OMP_NUM_THREADS` to the same number of CPUs that you requested in your
 interactive session.
