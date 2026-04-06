@@ -49,6 +49,8 @@ The Harvard-ACMG Knowledge Base contains information about getting started with 
 
   - [Additional resources](https://github.com/Harvard-ACMG/knowledge-base/wiki/Additional-resources)
 
+  - [Congratulations, you graduated or got a new job!  Be sure to follow these steps before you leave Harvard.](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=9ce46d5fdbe77280d6d5ff851d961995)
+
 ## Reporting incorrect or outdated content
 
 Please use the [Harvard-ACMG issue tracker](https://github.com/Harvard-ACMG/knowledge-base/issues) to report any typos or outdated content.  We strive to keep this information as current as possible.
