@@ -8,10 +8,13 @@ We also recommend that you read the [Running Jobs](https://docs.rc.fas.harvard.e
 
 As of Jan 1, 2023, all of the hardware owned by PIs in Harvard-SEAS has been pooled together into the following partitions:
 
-- **huce_cascade**: Approximately 6400 compute cores.  Suitable for GEOS-Chem and/or GCHP simulations.
-- **seas_compute**: Approximately 5000 compute cores.  Suitable for GEOS-Chem and/or GCHP simulations.
-- **sapphire**: Approximately 21,500 compute cores.  Suitable for GEOS-Chem and/or GCHP simulations.
-- **seas_gpu**: Approximately 2500 Graphical Processor Units (GPUs).  Suitable for Machine Learning and related applications.
+| Partition | # Cores | CPU Type | Description |
+| --------- | ------- | -------- | ----------- |
+| huce_cascade | ~6400 | Intel "Cascade Lake" |  Suitable for GEOS-Chem and/or GCHP simulations |
+| huce_ice | 2432 | Intel "Ice Lake" | Suitable for GEOS-Chem and/or GCHP simulations |
+| sapphire | ~21,500 | Intel "Sapphire Rapids" | Suitable for GEOS-Chem and/or GCHP simulations |
+| seas_compute | ~5000 | various | Suitable for GEOS-Chem and/or GCHP simulations |
+| seas_gpu |  ~4100 GPUs | AMD, Intel, Nvidia | Suitable for machine learning applications |
 
 For more information, please see the [SEAS compute resources](https://docs.rc.fas.harvard.edu/kb/seas-compute-resources/) page at the FASRC documentation site.
 
