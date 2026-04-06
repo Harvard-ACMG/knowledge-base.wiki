@@ -99,5 +99,3 @@ We recommend that you install the following applications on your PC or Mac.  All
   2. [Harvard Dropbox](https://harvard.service-now.com/ithelp?id=kb_article&sys_id=f486cdc1db54d34483a2f3f7bf961928), also available via HUIT.  You can install Harvard Dropbox on up to 3 devices, and you can store much more data than the free personal Dropbox version.
 
   3. [Filezilla](https://docs.rc.fas.harvard.edu/kb/sftp-file-transfer/).  You can easily transfer data between your PC or Mac and Cannon with this program.
-
-  4. [Xerox printer driver](https://github.com/Harvard-ACMG/knowledge-base/wiki/Accessing-local-printers) for the jacobsgroup-prn.seas.harvard.edu printer.
