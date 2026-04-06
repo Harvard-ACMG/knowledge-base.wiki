@@ -45,12 +45,12 @@ filling in the username of the person whose directory you are looking for.
 
 You can check the quota for your home directory, including how much space you are using, with the following command from anywhere on Cannon:
 ```bash
-$ df -h ~
+$ quota .
 ```
 
 ### Netscratch 
 
-ACMG members have access to 50 TB (total) of shared scratch space in the directory:
+ACMG members have access to 150 TB (total) of shared scratch space in the directory:
 
 ```
 /n/netscratch/jacob_lab
@@ -107,7 +107,7 @@ Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-
 Before starting a job, check how much space is available with this command:
 
 ```console
-$ lfs quota -hg jacob_lab /n/holylfs05
+$ quota /n/holylfs05
 ```
 
 You also can check the disk usage of an individual directory (and its subdirectories) with this command:
@@ -145,7 +145,7 @@ Unlike [Netscratch](https://github.com/Harvard-ACMG/knowledge-base/wiki/Harvard-
 Before starting a job, check how much space is available with this command:
 
 ```console
-$ lfs quota -hg jacob_lab /n/holylfs06/LABS/jacob_lab2
+$ quota /n/holylfs06/LABS/jacob_lab2
 ```
 
 You also can check the disk usage of an individual directory (and its subdirectories) with this command:
